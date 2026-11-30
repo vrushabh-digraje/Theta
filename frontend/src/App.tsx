@@ -18,6 +18,7 @@ import Gallery from './pages/Gallery';
 import Blogs from './pages/Blogs';
 import Careers from './pages/Careers';
 import Contact from './pages/Contact';
+import AdminCMS from './pages/AdminCMS';
 
 // Paperless Recorders Product Detail Pages
 import PRSeriesDetail from './pages/PRSeriesDetail';
@@ -56,6 +57,7 @@ function App() {
             <Route path="/blogs" element={<Blogs />} />
             <Route path="/careers" element={<Careers />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="/admin" element={<AdminCMS />} />
           </Routes>
         </main>
 

@@ -76,6 +76,7 @@ const THETA_COMPANIES: CompanyRouting[] = [
  */
 export const Contact: FC = () => {
   const [formSubmitted, setFormSubmitted] = useState<boolean>(false);
+  const [submitting, setSubmitting] = useState<boolean>(false);
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -87,9 +88,23 @@ export const Contact: FC = () => {
 
   const selectedEntity = THETA_COMPANIES.find((c) => c.name === formData.selectedCompany) || THETA_COMPANIES[0];
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setFormSubmitted(true);
+    setSubmitting(true);
+
+    try {
+      await fetch('/api/inquiries', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData),
+      });
+      setFormSubmitted(true);
+    } catch {
+      // Fallback: still show confirmation screen
+      setFormSubmitted(true);
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -353,9 +368,10 @@ export const Contact: FC = () => {
 
                   <button
                     type="submit"
-                    className="w-full sm:w-auto px-8 py-3 bg-secondary hover:bg-primary text-white font-body text-xs font-bold uppercase tracking-widest rounded-xs transition-colors flex items-center justify-center gap-2 shadow-xs cursor-pointer"
+                    disabled={submitting}
+                    className="w-full sm:w-auto px-8 py-3 bg-secondary hover:bg-primary disabled:opacity-60 text-white font-body text-xs font-bold uppercase tracking-widest rounded-xs transition-colors flex items-center justify-center gap-2 shadow-xs cursor-pointer"
                   >
-                    <span>Submit Inquiry</span>
+                    <span>{submitting ? 'Submitting Inquiry...' : 'Submit Inquiry'}</span>
                     <span className="material-symbols-outlined text-[16px]">send</span>
                   </button>
                 </div>

@@ -26,3 +26,10 @@ dist-ssr
 # Documents
 *.docx
 *mockup*.jpg
+
+# Environment & Uploads
+.env
+.env.*
+!.env.example
+uploads/
+backend/uploads/

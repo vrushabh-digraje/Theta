@@ -197,9 +197,9 @@ export const Footer: FC = () => {
             <Link to="/contact" className="hover:text-secondary transition-colors">
               Terms of Service
             </Link>
-            <a href="#faq" className="hover:text-secondary transition-colors">
-              FAQs
-            </a>
+            <Link to="/admin" className="hover:text-secondary transition-colors font-medium">
+              CMS Portal
+            </Link>
           </div>
         </div>
 

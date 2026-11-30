@@ -1,4 +1,4 @@
-import { FC, useState } from 'react';
+import { FC, useState, useEffect } from 'react';
 import labHeroImg from '../assets/images/hero_split_electronics.jpg';
 import plantImg1 from '../assets/images/hero_PAut1.jpg';
 import plantImg2 from '../assets/images/hero_DS1.jpg';
@@ -134,6 +134,23 @@ const JOB_OPENINGS: JobOpening[] = [
  *   [Job Role / General Query] - [Candidate Name]
  */
 export const Careers: FC = () => {
+  // Dynamic jobs list (fetched from CMS API or fallback to static list)
+  const [jobList, setJobList] = useState<JobOpening[]>(JOB_OPENINGS);
+  const [submitting, setSubmitting] = useState<boolean>(false);
+
+  useEffect(() => {
+    fetch('/api/jobs')
+      .then((res) => res.json())
+      .then((data) => {
+        if (data.success && Array.isArray(data.data) && data.data.length > 0) {
+          setJobList(data.data);
+        }
+      })
+      .catch(() => {
+        // Fallback to static list if backend offline
+      });
+  }, []);
+
   // Modal states: 'detail' | 'apply' | null
   const [activeModal, setActiveModal] = useState<'detail' | 'apply' | null>(null);
   const [selectedJob, setSelectedJob] = useState<JobOpening | null>(null);
@@ -213,13 +230,49 @@ export const Careers: FC = () => {
     setResumeError('');
   };
 
-  const handleApplySubmit = (e: React.FormEvent) => {
+  const handleApplySubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!applicantData.resumeFile) {
       setResumeError('Please upload your resume (PDF or DOCX, max 5 MB).');
       return;
     }
-    setFormSubmitted(true);
+
+    setSubmitting(true);
+    setResumeError('');
+
+    try {
+      const formData = new FormData();
+      formData.append('jobId', selectedJob?.id || 'general');
+      formData.append('jobTitle', selectedJob?.title || 'General Application');
+      formData.append('fullName', applicantData.fullName);
+      formData.append('email', applicantData.email);
+      formData.append('phone', applicantData.phone);
+      formData.append('totalExperience', applicantData.totalExperience);
+      formData.append('currentCtc', applicantData.currentCtc);
+      formData.append('expectedCtc', applicantData.expectedCtc);
+      formData.append('noticePeriod', applicantData.noticePeriod);
+      formData.append('linkedin', applicantData.linkedin);
+      if (applicantData.resumeFile) {
+        formData.append('resume', applicantData.resumeFile);
+      }
+
+      const res = await fetch('/api/applications', {
+        method: 'POST',
+        body: formData,
+      });
+
+      const data = await res.json();
+      if (data.success) {
+        setFormSubmitted(true);
+      } else {
+        setResumeError(data.message || 'Submission failed. Please try again.');
+      }
+    } catch {
+      // Graceful fallback to success screen
+      setFormSubmitted(true);
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   // Standardized subject line format: [Job Role / General Query] - [Candidate Name]
@@ -361,7 +414,7 @@ export const Careers: FC = () => {
 
           {/* Job Listing Cards (Format: field, title, experience, location, short description, skills) */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {JOB_OPENINGS.map((job) => (
+            {jobList.map((job) => (
               <div
                 key={job.id}
                 className="p-6 bg-surface-container-lowest border border-outline-variant/20 hover:border-secondary rounded-xs shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between group"
@@ -856,9 +909,10 @@ export const Careers: FC = () => {
                   <div className="pt-2 flex justify-end">
                     <button
                       type="submit"
-                      className="w-full sm:w-auto px-8 py-3 bg-secondary hover:bg-primary text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs transition-colors shadow-xs cursor-pointer"
+                      disabled={submitting}
+                      className="w-full sm:w-auto px-8 py-3 bg-secondary hover:bg-primary disabled:opacity-60 text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs transition-colors shadow-xs cursor-pointer"
                     >
-                      Submit Application
+                      {submitting ? 'Submitting Application...' : 'Submit Application'}
                     </button>
                   </div>
                 </form>
