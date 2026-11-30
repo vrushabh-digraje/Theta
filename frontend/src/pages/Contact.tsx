@@ -378,24 +378,38 @@ export const Contact: FC = () => {
               </form>
             )}
           </div>
-
-          {/* GOOGLE MAP CARD DIRECTLY AFTER FORM */}
-          <div className="bg-surface-container-lowest border border-outline-variant/20 rounded-xs overflow-hidden shadow-xs">
-            <div className="h-72 sm:h-80 w-full relative">
-              <iframe
-                title="THETA Controls Location Map"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3783.565882672332!2d73.8567!3d18.4905!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c00a651a5555%3A0x6b1c769ff00b1234!2sElectronic%20Estate%2C%20Pune-Satara%20Rd%2C%20Pune%2C%20Maharashtra%20411009!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
-                className="w-full h-full border-0"
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-              />
-            </div>
-          </div>
-
         </div>
 
-        {/* RIGHT COLUMN (Cols 8-12): FACILITY & GROUP COMPANIES PANEL */}
+        {/* RIGHT COLUMN (Cols 8-12): MAP, FACILITY & GROUP COMPANIES PANEL */}
         <div className="lg:col-span-5 space-y-6">
+
+            {/* 1. Google Map Card (Before Facility Card) */}
+            <div className="bg-surface-container-lowest border border-outline-variant/20 rounded-xs overflow-hidden shadow-xs">
+              <div className="p-3.5 bg-surface-container-low border-b border-outline-variant/15 flex items-center justify-between">
+                <div className="flex items-center gap-2 text-xs font-bold text-primary font-display">
+                  <span className="material-symbols-outlined text-secondary text-[18px]">location_on</span>
+                  <span>Plant & Corporate Location</span>
+                </div>
+                <a
+                  href="https://maps.app.goo.gl/1DfGK2ze3hKxDLUu5"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[11px] text-secondary hover:text-primary font-bold flex items-center gap-1 hover:underline transition-colors"
+                >
+                  <span>Open in Google Maps</span>
+                  <span className="material-symbols-outlined text-[14px]">open_in_new</span>
+                </a>
+              </div>
+              <div className="h-64 sm:h-72 w-full relative">
+                <iframe
+                  title="THETA Controls Location Map"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3783.595701977937!2d73.85181137599557!3d18.49467228257008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c0e72b8c5555%3A0x6b4ac030a2f5f123!2sElectronic%20Estate%2C%20Pune%20-%20Satara%20Rd%2C%20Parvati%20Paytha%2C%20Pune%2C%20Maharashtra%20411009!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                  className="w-full h-full border-0"
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                />
+              </div>
+            </div>
 
             {/* 2. Facility Card */}
             <div className="bg-surface-container-lowest border border-outline-variant/20 rounded-xs p-4 sm:p-5 shadow-xs flex items-center gap-4">
