@@ -959,13 +959,6 @@ export const AdminCMS: FC = () => {
                       </span>
                     </div>
                   </div>
-
-                  <div className="p-3 bg-surface-container-low border border-outline-variant/15 rounded-xs text-[11px] text-on-surface-variant flex items-start gap-2">
-                    <span className="material-symbols-outlined text-secondary text-[16px] shrink-0 mt-0.5">verified</span>
-                    <span>
-                      Dispatched securely via verified One.com SMTP infrastructure (<code>noreply@thetacontrols.com</code>).
-                    </span>
-                  </div>
                 </div>
 
                 {/* 2. Email Subject & Body Editor Card */}
