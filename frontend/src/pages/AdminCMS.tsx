@@ -431,7 +431,6 @@ export const AdminCMS: FC = () => {
             <span className="material-symbols-outlined text-secondary text-[24px]">tune</span>
             <div>
               <h1 className="font-display text-base font-bold tracking-tight">THETA Controls CMS</h1>
-              <span className="text-[10px] text-white/70 block -mt-0.5">MongoDB Connected (theta_db) • SMTP Live</span>
             </div>
           </div>
 
