@@ -409,15 +409,10 @@ export const AdminCMS: FC = () => {
           </form>
 
           <div className="mt-6 pt-4 border-t border-outline-variant/20 text-center">
-            <p className="text-[11px] text-outline">
-              Default Credentials: <strong className="text-primary font-mono">admin@thetacontrols.com</strong> / <strong className="text-primary font-mono">admin123</strong>
-            </p>
-            <div className="mt-3">
-              <Link to="/" className="text-xs text-secondary hover:underline inline-flex items-center gap-1">
-                <span className="material-symbols-outlined text-[14px]">arrow_back</span>
-                <span>Return to Public Website</span>
-              </Link>
-            </div>
+            <Link to="/" className="text-xs text-secondary hover:underline inline-flex items-center gap-1">
+              <span className="material-symbols-outlined text-[14px]">arrow_back</span>
+              <span>Return to Public Website</span>
+            </Link>
           </div>
         </div>
       </div>
