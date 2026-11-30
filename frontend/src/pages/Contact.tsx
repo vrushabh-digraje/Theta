@@ -439,36 +439,36 @@ export const Contact: FC = () => {
         </div>
 
         {/* THETA GROUP SUB-COMPANIES - HORIZONTAL FORMAT (AFTER FORM) */}
-        <div className="mt-12 bg-surface-container-lowest border border-outline-variant/20 rounded-xs p-6 sm:p-8 shadow-xs">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-4 mb-6 border-b border-outline-variant/15 gap-2">
-            <h3 className="font-display text-lg sm:text-xl font-bold text-primary flex items-center gap-2.5">
-              <span className="material-symbols-outlined text-secondary text-[24px]">corporate_fare</span>
+        <div className="mt-8 sm:mt-10 bg-surface-container-lowest border border-outline-variant/20 rounded-xs p-5 sm:p-6 shadow-xs">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-3 mb-4 border-b border-outline-variant/15 gap-2">
+            <h3 className="font-display text-base sm:text-lg font-bold text-primary flex items-center gap-2">
+              <span className="material-symbols-outlined text-secondary text-[22px]">corporate_fare</span>
               <span>Theta Group Sub-Companies</span>
             </h3>
-            <span className="text-xs font-bold text-outline uppercase tracking-wider bg-surface-container-low px-3 py-1 rounded-2xs border border-outline-variant/20 self-start sm:self-auto">
+            <span className="text-[11px] font-bold text-outline uppercase tracking-wider bg-surface-container-low px-2.5 py-0.5 rounded-2xs border border-outline-variant/20 self-start sm:self-auto">
               5 Operating Companies
             </span>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-3.5">
             {THETA_COMPANIES.slice(0, 5).map((comp) => (
               <div
                 key={comp.id}
-                className="p-4 bg-surface-container-low border border-outline-variant/20 hover:border-secondary hover:shadow-xs rounded-xs flex flex-col justify-between gap-3 transition-all duration-200"
+                className="p-3 sm:p-3.5 bg-surface-container-low border border-outline-variant/20 hover:border-secondary hover:shadow-2xs rounded-xs flex flex-col justify-between gap-2.5 transition-all duration-200"
               >
                 <div>
-                  <div className="flex items-start gap-2.5 mb-2">
-                    <span className="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5">
+                  <div className="flex items-start gap-2 mb-1.5">
+                    <span className="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">
                       {comp.icon || 'corporate_fare'}
                     </span>
-                    <h4 className="font-display text-xs sm:text-sm font-bold text-primary leading-snug">
+                    <h4 className="font-display text-xs font-bold text-primary leading-snug">
                       {comp.name}
                     </h4>
                   </div>
 
                   <div className="text-[11px] text-on-surface-variant flex items-start gap-1.5 pl-0.5 leading-relaxed">
-                    <span className="material-symbols-outlined text-[14px] text-outline shrink-0 mt-0.5">location_on</span>
-                    <span>{comp.address}</span>
+                    <span className="material-symbols-outlined text-[13px] text-outline shrink-0 mt-0.5">location_on</span>
+                    <span className="line-clamp-2">{comp.address}</span>
                   </div>
                 </div>
 
@@ -499,23 +499,23 @@ export const Contact: FC = () => {
             ))}
 
             {/* 6th Card: Theta Group Central Desk */}
-            <div className="p-4 bg-primary/5 border border-primary/20 hover:border-primary/40 rounded-xs flex flex-col justify-between gap-3 transition-all duration-200">
+            <div className="p-3 sm:p-3.5 bg-primary/5 border border-primary/20 hover:border-primary/40 rounded-xs flex flex-col justify-between gap-2.5 transition-all duration-200">
               <div>
-                <div className="flex items-start gap-2.5 mb-2">
-                  <span className="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">domain</span>
+                <div className="flex items-start gap-2 mb-1.5">
+                  <span className="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">domain</span>
                   <div>
-                    <h4 className="font-display text-xs sm:text-sm font-bold text-primary">
+                    <h4 className="font-display text-xs font-bold text-primary">
                       Theta Group Central Desk
                     </h4>
-                    <p className="text-[11px] text-outline mt-0.5">
+                    <p className="text-[10px] text-outline mt-0.5">
                       General inquiries, corporate matters & partnerships
                     </p>
                   </div>
                 </div>
 
                 <div className="text-[11px] text-on-surface-variant flex items-start gap-1.5 pl-0.5">
-                  <span className="material-symbols-outlined text-[14px] text-outline shrink-0 mt-0.5">location_on</span>
-                  <span>Electronic Estate, Pune - Satara Road, Pune, Maharashtra, India.</span>
+                  <span className="material-symbols-outlined text-[13px] text-outline shrink-0 mt-0.5">location_on</span>
+                  <span className="line-clamp-2">Electronic Estate, Pune - Satara Road, Pune, Maharashtra, India.</span>
                 </div>
               </div>
 
