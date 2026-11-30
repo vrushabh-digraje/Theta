@@ -1,4 +1,5 @@
 import nodemailer from 'nodemailer';
+import { EmailSetting } from '../models/EmailSetting.js';
 
 const createTransporter = () => {
   return nodemailer.createTransport({
@@ -183,29 +184,68 @@ export const sendApplicationEmails = async (application, file) => {
       `,
     };
 
-    // 2. Auto-Reply to Candidate
-    const candidateReplyOptions = {
-      from: `"THETA Careers" <${process.env.SMTP_USER || 'noreply@thetacontrols.com'}>`,
-      to: application.email,
-      subject: `Application Received - ${application.jobTitle} | THETA Controls`,
-      html: `
-        <div style="font-family: Arial, sans-serif; max-width: 600px; margin: auto; border: 1px solid #e0e0e0; border-radius: 6px; overflow: hidden;">
-          <div style="background-color: #002244; color: #ffffff; padding: 20px 24px;">
-            <h2 style="margin: 0; font-size: 18px;">Application Received: ${application.jobTitle}</h2>
-          </div>
-          <div style="padding: 24px; font-size: 14px; color: #333; line-height: 1.6;">
-            <p>Dear <strong>${application.fullName}</strong>,</p>
-            <p>Thank you for your interest in joining THETA Controls & Systems. We have safely received your profile and resume for the role of <strong>${application.jobTitle}</strong>.</p>
-            <p>Our talent acquisition team will review your qualifications against our engineering benchmarks. If shortlisted, we will reach out to schedule an interview.</p>
-            <p style="margin-bottom: 0;">Best of luck with your application!<br/><strong>THETA Controls HR Team</strong><br/>Pune, India</p>
-          </div>
-        </div>
-      `,
-    };
-
+    // 1. Send Email with Resume to HR Desk
     await transporter.sendMail(hrMailOptions);
-    await transporter.sendMail(candidateReplyOptions);
-    console.log(`[Email] Application emails dispatched for ${application.fullName} -> careers@thetacontrols.com`);
+    console.log(`[Email] Application delivered to HR for ${application.fullName} -> careers@thetacontrols.com`);
+
+    // 2. Candidate Auto-Reply Email (Controlled via CMS)
+    try {
+      const setting = await EmailSetting.findOne({ key: 'application_auto_reply' });
+
+      // Check if disabled by administrator
+      if (setting && setting.isEnabled === false) {
+        console.log(`[Email] Candidate auto-reply is DISABLED in CMS. Skipping confirmation email to ${application.email}`);
+        return;
+      }
+
+      const senderName = setting?.senderName || 'THETA HR Department';
+      const replyToEmail = setting?.replyTo || 'careers@thetacontrols.com';
+      
+      // Dynamic placeholder replacements
+      let subject = setting?.subject || 'Application Received - {job_title} | THETA Controls';
+      subject = subject
+        .replace(/{job_title}/gi, application.jobTitle || 'Role')
+        .replace(/{candidate_name}/gi, application.fullName || 'Candidate')
+        .replace(/{company_name}/gi, 'THETA Controls & Systems');
+
+      let bodyText = setting?.body || `Dear {candidate_name},\n\nThank you for your interest in joining THETA Controls & Systems. We have safely received your profile and resume for the role of {job_title}.\n\nOur talent acquisition team will review your qualifications against our engineering benchmarks. If shortlisted, we will reach out to schedule an interview.\n\nBest regards,\nTHETA Controls HR Team\nPune, India`;
+      
+      bodyText = bodyText
+        .replace(/{candidate_name}/gi, application.fullName || 'Candidate')
+        .replace(/{job_title}/gi, application.jobTitle || 'Applied Role')
+        .replace(/{company_name}/gi, 'THETA Controls & Systems');
+
+      const bodyHtmlFormatted = bodyText
+        .split('\n\n')
+        .map((p) => `<p style="margin-bottom: 14px;">${p.replace(/\n/g, '<br/>')}</p>`)
+        .join('');
+
+      const candidateReplyOptions = {
+        from: `"${senderName}" <${process.env.SMTP_USER || 'noreply@thetacontrols.com'}>`,
+        replyTo: replyToEmail,
+        to: application.email,
+        subject: subject,
+        html: `
+          <div style="font-family: Arial, sans-serif; max-width: 600px; margin: auto; border: 1px solid #e0e0e0; border-radius: 6px; overflow: hidden;">
+            <div style="background-color: #002244; color: #ffffff; padding: 20px 24px;">
+              <h2 style="margin: 0; font-size: 18px;">Application Received: ${application.jobTitle}</h2>
+              <p style="margin: 4px 0 0 0; font-size: 12px; color: #a0c0e0;">THETA Controls & Systems Careers</p>
+            </div>
+            <div style="padding: 24px; font-size: 14px; color: #333; line-height: 1.6;">
+              ${bodyHtmlFormatted}
+            </div>
+            <div style="background-color: #f7f9fc; padding: 12px 24px; border-top: 1px solid #eeeeee; font-size: 11px; color: #666; text-align: center;">
+              This is an automated confirmation from THETA Controls Talent Acquisition Team. Direct inquiries to <a href="mailto:${replyToEmail}">${replyToEmail}</a>.
+            </div>
+          </div>
+        `,
+      };
+
+      await transporter.sendMail(candidateReplyOptions);
+      console.log(`[Email] Candidate auto-reply dispatched to ${application.email}`);
+    } catch (autoReplyErr) {
+      console.error(`[Email] Failed to send candidate auto-reply: ${autoReplyErr.message}`);
+    }
   } catch (error) {
     console.error(`[Email] Failed to send application email: ${error.message}`);
   }
