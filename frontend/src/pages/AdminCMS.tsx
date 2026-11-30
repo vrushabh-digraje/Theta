@@ -893,17 +893,6 @@ export const AdminCMS: FC = () => {
 
               {/* Master Toggle */}
               <div className="flex items-center gap-3 shrink-0">
-                <span
-                  className={`px-3 py-1 text-xs font-bold rounded-xs flex items-center gap-1.5 ${
-                    emailSetting.isEnabled
-                      ? 'bg-emerald-100 text-emerald-800 border border-emerald-300'
-                      : 'bg-red-100 text-red-800 border border-red-300'
-                  }`}
-                >
-                  <span className="w-2 h-2 rounded-full bg-current animate-pulse" />
-                  <span>{emailSetting.isEnabled ? 'Auto-Reply: ENABLED' : 'Auto-Reply: DISABLED'}</span>
-                </span>
-
                 <button
                   type="button"
                   onClick={() =>
