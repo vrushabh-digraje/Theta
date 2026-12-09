@@ -450,7 +450,7 @@ export const Contact: FC = () => {
             </span>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-3.5">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2 sm:gap-2.5">
             {THETA_COMPANIES.slice(0, 5).map((comp) => (
               <div
                 key={comp.id}
