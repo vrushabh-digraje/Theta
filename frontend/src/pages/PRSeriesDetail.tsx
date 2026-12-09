@@ -2,9 +2,11 @@ import { FC, useState } from 'react';
 import { Link } from 'react-router-dom';
 import recorderImg from '../assets/images/recorders/pr_series_banner.jpg';
 import brainchildLogo from '../assets/images/principals/brainchild.png';
+import { ProductQuoteModal } from '../components/ProductQuoteModal';
 
 export const PRSeriesDetail: FC = () => {
   const [activeModelTab, setActiveModelTab] = useState<'all' | 'PR10' | 'PR20' | 'PR30'>('all');
+  const [isQuoteOpen, setIsQuoteOpen] = useState(false);
 
   return (
     <div className="w-full pb-20">
@@ -78,13 +80,14 @@ export const PRSeriesDetail: FC = () => {
                   <span className="material-symbols-outlined text-[18px]">table_chart</span>
                   Model Comparison
                 </a>
-                <Link
-                  to="/contact?subject=Quote Request - BrainChild PR Series"
-                  className="px-5 py-2.5 bg-primary hover:bg-primary/90 text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-xs hover:shadow-md transition-all flex items-center gap-2"
+                <button
+                  type="button"
+                  onClick={() => setIsQuoteOpen(true)}
+                  className="px-5 py-2.5 bg-primary hover:bg-primary/90 text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-xs hover:shadow-md transition-all flex items-center gap-2 cursor-pointer"
                 >
                   <span className="material-symbols-outlined text-[18px]">request_quote</span>
                   Request a Quote
-                </Link>
+                </button>
                 <a
                   href="/documents/recorders/BrainChild_PR_Series_Brochure.pdf"
                   target="_blank"
@@ -577,13 +580,14 @@ export const PRSeriesDetail: FC = () => {
             </p>
 
             <div className="flex flex-wrap items-center justify-center gap-4">
-              <Link
-                to="/contact?subject=Request a Quote - BrainChild PR Series"
-                className="px-6 py-3 bg-secondary hover:bg-[#1d489c] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-md transition-colors flex items-center gap-2"
+              <button
+                type="button"
+                onClick={() => setIsQuoteOpen(true)}
+                className="px-6 py-3 bg-secondary hover:bg-[#1d489c] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-md transition-colors flex items-center gap-2 cursor-pointer"
               >
                 <span className="material-symbols-outlined text-[18px]">request_quote</span>
                 Request a Quote
-              </Link>
+              </button>
               <Link
                 to="/contact?subject=Technical Consultation - BrainChild PR Series"
                 className="px-6 py-3 bg-[#525863] hover:bg-[#636a76] border border-white/25 text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs transition-colors flex items-center gap-2"
@@ -612,13 +616,14 @@ export const PRSeriesDetail: FC = () => {
             </p>
 
             <div className="flex flex-wrap items-center justify-center gap-4">
-              <Link
-                to="/contact?subject=Request a Quote - BrainChild PR Series"
-                className="px-6 py-3 bg-secondary hover:bg-[#1d489c] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-sm transition-colors flex items-center gap-2"
+              <button
+                type="button"
+                onClick={() => setIsQuoteOpen(true)}
+                className="px-6 py-3 bg-secondary hover:bg-[#1d489c] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-sm transition-colors flex items-center gap-2 cursor-pointer"
               >
                 <span className="material-symbols-outlined text-[18px]">request_quote</span>
                 Request a Quote
-              </Link>
+              </button>
               <Link
                 to="/contact?subject=Technical Consultation - BrainChild PR Series"
                 className="px-6 py-3 bg-[#3C4149] hover:bg-[#2d3138] border border-[#3C4149] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-xs transition-colors flex items-center gap-2"
@@ -647,13 +652,14 @@ export const PRSeriesDetail: FC = () => {
             </p>
 
             <div className="flex flex-wrap items-center justify-center gap-4">
-              <Link
-                to="/contact?subject=Request a Quote - BrainChild PR Series"
-                className="px-6 py-3 bg-secondary hover:bg-[#1d489c] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-md transition-colors flex items-center gap-2"
+              <button
+                type="button"
+                onClick={() => setIsQuoteOpen(true)}
+                className="px-6 py-3 bg-secondary hover:bg-[#1d489c] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-md transition-colors flex items-center gap-2 cursor-pointer"
               >
                 <span className="material-symbols-outlined text-[18px]">request_quote</span>
                 Request a Quote
-              </Link>
+              </button>
               <Link
                 to="/contact?subject=Technical Consultation - BrainChild PR Series"
                 className="px-6 py-3 bg-[#000101] hover:bg-[#1f2428] border border-[#000101] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-sm transition-colors flex items-center gap-2"
@@ -683,13 +689,14 @@ export const PRSeriesDetail: FC = () => {
               </p>
 
               <div className="flex flex-wrap items-center justify-center gap-4">
-                <Link
-                  to="/contact?subject=Request a Quote - BrainChild PR Series"
-                  className="px-6 py-3 bg-secondary hover:bg-[#1d489c] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-md transition-colors flex items-center gap-2"
+                <button
+                  type="button"
+                  onClick={() => setIsQuoteOpen(true)}
+                  className="px-6 py-3 bg-secondary hover:bg-[#1d489c] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-md transition-colors flex items-center gap-2 cursor-pointer"
                 >
                   <span className="material-symbols-outlined text-[18px]">request_quote</span>
                   Request a Quote
-                </Link>
+                </button>
                 <Link
                   to="/contact?subject=Technical Consultation - BrainChild PR Series"
                   className="px-6 py-3 bg-[#3C4149] hover:bg-[#2d3138] border border-white/25 text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-sm transition-colors flex items-center gap-2"
@@ -702,6 +709,14 @@ export const PRSeriesDetail: FC = () => {
           </div>
         </div>
       </section>
+
+      <ProductQuoteModal
+        isOpen={isQuoteOpen}
+        onClose={() => setIsQuoteOpen(false)}
+        productName="BrainChild PR Series (Paperless Recorders)"
+        selectedCompany="Theta Controls and Systems Private Limited"
+        targetEmail="webleads@thetacosys.com"
+      />
     </div>
   );
 };

@@ -10,6 +10,7 @@ const COMPANY_EMAIL_MAP = {
   'Theta Controls Private Limited': 'webleads@thetacontrols.com',
   'Theta Networking Solutions Private Limited': 'webleads@thetanetworking.in',
   'Theta Controls and Systems Private Limited': 'webleads@thetacosys.com',
+  'Theta Controls & Systems Pvt Ltd': 'webleads@thetacosys.com',
   'Kontrelek Instruments': 'webleads@kontrelek.com',
   'Theta Measurement and Control Solutions Private Limited': 'Sales@tmcs.in',
   'I Don’t Know': 'info@thetacontrols.com',
