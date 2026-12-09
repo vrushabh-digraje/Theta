@@ -558,32 +558,110 @@ export const PRSeriesDetail: FC = () => {
       </section>
 
 
-      {/* Product Enquiry Section */}
-      <section className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-frame-margin mt-14">
-        <div className="bg-primary text-white rounded-xs p-8 sm:p-10 shadow-lg text-center max-w-4xl mx-auto">
-          <span className="material-symbols-outlined text-secondary-fixed text-4xl mb-3">help_outline</span>
-          <h2 className="font-display text-2xl sm:text-3xl font-bold mb-3">
-            Need Help Selecting the Right Paperless Recorder?
-          </h2>
-          <p className="font-body text-xs sm:text-sm text-white/85 leading-relaxed max-w-2xl mx-auto mb-8">
-            Choosing the right recorder depends on the number of input channels, sensor types, recording requirements and communication interfaces needed for your application. Our team can help you select between the PR10, PR20 and PR30 based on your process requirements.
-          </p>
+      {/* Product Enquiry Section - 3 Color Comparison Copies */}
+      <section className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-frame-margin mt-14 space-y-10">
+        {/* Option 1: Gray Color */}
+        <div className="max-w-4xl mx-auto">
+          <div className="mb-2 flex items-center justify-between">
+            <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-on-surface-variant bg-surface-container px-2.5 py-1 rounded-xs border border-outline-variant/30">
+              Option 1: Gray Color
+            </span>
+          </div>
+          <div className="bg-[#3c4149] text-white border border-[#525862] rounded-xs p-8 sm:p-10 shadow-lg text-center">
+            <span className="material-symbols-outlined text-[#d1d5db] text-4xl mb-3">help_outline</span>
+            <h2 className="font-display text-2xl sm:text-3xl font-bold mb-3">
+              Need Help Selecting the Right Paperless Recorder?
+            </h2>
+            <p className="font-body text-xs sm:text-sm text-white/85 leading-relaxed max-w-2xl mx-auto mb-8">
+              Choosing the right recorder depends on the number of input channels, sensor types, recording requirements and communication interfaces needed for your application. Our team can help you select between the PR10, PR20 and PR30 based on your process requirements.
+            </p>
 
-          <div className="flex flex-wrap items-center justify-center gap-4">
-            <Link
-              to="/contact?subject=Request a Quote - BrainChild PR Series"
-              className="px-6 py-3 bg-secondary hover:bg-secondary-dark text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-md transition-colors flex items-center gap-2"
-            >
-              <span className="material-symbols-outlined text-[18px]">request_quote</span>
-              Request a Quote
-            </Link>
-            <Link
-              to="/contact?subject=Technical Consultation - BrainChild PR Series"
-              className="px-6 py-3 bg-white/10 hover:bg-white/20 border border-white/30 text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs transition-colors flex items-center gap-2"
-            >
-              <span className="material-symbols-outlined text-[18px]">support_agent</span>
-              Contact Our Technical Team
-            </Link>
+            <div className="flex flex-wrap items-center justify-center gap-4">
+              <Link
+                to="/contact?subject=Request a Quote - BrainChild PR Series"
+                className="px-6 py-3 bg-secondary hover:bg-[#1d489c] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-md transition-colors flex items-center gap-2"
+              >
+                <span className="material-symbols-outlined text-[18px]">request_quote</span>
+                Request a Quote
+              </Link>
+              <Link
+                to="/contact?subject=Technical Consultation - BrainChild PR Series"
+                className="px-6 py-3 bg-[#525863] hover:bg-[#636a76] border border-white/25 text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs transition-colors flex items-center gap-2"
+              >
+                <span className="material-symbols-outlined text-[18px]">support_agent</span>
+                Contact Our Technical Team
+              </Link>
+            </div>
+          </div>
+        </div>
+
+        {/* Option 2: Gray + White Combined Color */}
+        <div className="max-w-4xl mx-auto">
+          <div className="mb-2 flex items-center justify-between">
+            <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-on-surface-variant bg-surface-container px-2.5 py-1 rounded-xs border border-outline-variant/30">
+              Option 2: Gray + White Combined
+            </span>
+          </div>
+          <div className="bg-gradient-to-b from-white to-[#e6ebf2] text-[#0b1c30] border border-[#cbd2de] rounded-xs p-8 sm:p-10 shadow-md text-center">
+            <span className="material-symbols-outlined text-secondary text-4xl mb-3">help_outline</span>
+            <h2 className="font-display text-2xl sm:text-3xl font-bold text-[#0b1c30] mb-3">
+              Need Help Selecting the Right Paperless Recorder?
+            </h2>
+            <p className="font-body text-xs sm:text-sm text-[#44474a] leading-relaxed max-w-2xl mx-auto mb-8">
+              Choosing the right recorder depends on the number of input channels, sensor types, recording requirements and communication interfaces needed for your application. Our team can help you select between the PR10, PR20 and PR30 based on your process requirements.
+            </p>
+
+            <div className="flex flex-wrap items-center justify-center gap-4">
+              <Link
+                to="/contact?subject=Request a Quote - BrainChild PR Series"
+                className="px-6 py-3 bg-secondary hover:bg-[#1d489c] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-sm transition-colors flex items-center gap-2"
+              >
+                <span className="material-symbols-outlined text-[18px]">request_quote</span>
+                Request a Quote
+              </Link>
+              <Link
+                to="/contact?subject=Technical Consultation - BrainChild PR Series"
+                className="px-6 py-3 bg-white hover:bg-[#f4f6f9] border border-[#b9c2d0] text-[#1f2937] font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-xs transition-colors flex items-center gap-2"
+              >
+                <span className="material-symbols-outlined text-[18px] text-[#4b5563]">support_agent</span>
+                Contact Our Technical Team
+              </Link>
+            </div>
+          </div>
+        </div>
+
+        {/* Option 3: White + Black Combined Color */}
+        <div className="max-w-4xl mx-auto">
+          <div className="mb-2 flex items-center justify-between">
+            <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-on-surface-variant bg-surface-container px-2.5 py-1 rounded-xs border border-outline-variant/30">
+              Option 3: White + Black Combined
+            </span>
+          </div>
+          <div className="bg-white text-[#000101] border border-[#000101]/20 border-t-4 border-t-[#000101] rounded-xs p-8 sm:p-10 shadow-lg text-center">
+            <span className="material-symbols-outlined text-[#000101] text-4xl mb-3">help_outline</span>
+            <h2 className="font-display text-2xl sm:text-3xl font-bold text-[#000101] mb-3">
+              Need Help Selecting the Right Paperless Recorder?
+            </h2>
+            <p className="font-body text-xs sm:text-sm text-[#374151] leading-relaxed max-w-2xl mx-auto mb-8">
+              Choosing the right recorder depends on the number of input channels, sensor types, recording requirements and communication interfaces needed for your application. Our team can help you select between the PR10, PR20 and PR30 based on your process requirements.
+            </p>
+
+            <div className="flex flex-wrap items-center justify-center gap-4">
+              <Link
+                to="/contact?subject=Request a Quote - BrainChild PR Series"
+                className="px-6 py-3 bg-secondary hover:bg-[#1d489c] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-md transition-colors flex items-center gap-2"
+              >
+                <span className="material-symbols-outlined text-[18px]">request_quote</span>
+                Request a Quote
+              </Link>
+              <Link
+                to="/contact?subject=Technical Consultation - BrainChild PR Series"
+                className="px-6 py-3 bg-[#000101] hover:bg-[#1f2428] border border-[#000101] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-sm transition-colors flex items-center gap-2"
+              >
+                <span className="material-symbols-outlined text-[18px]">support_agent</span>
+                Contact Our Technical Team
+              </Link>
+            </div>
           </div>
         </div>
       </section>
