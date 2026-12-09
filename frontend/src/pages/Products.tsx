@@ -10,6 +10,29 @@ import aeroImg from '../assets/images/recorders/aerospace_pr_banner.jpg';
 import thetaLogoCard from '../assets/images/recorders/theta_logo_card.png';
 import brainchildLogo from '../assets/images/principals/brainchild.png';
 
+const GROUP_COMPANY_BY_LINK: Record<string, { name: string; link: string }> = {
+  '/industrial-automation': {
+    name: 'Theta Controls & Systems Pvt Ltd',
+    link: '/industrial-automation',
+  },
+  '/industrial-networking': {
+    name: 'Theta Networking Solutions Pvt Ltd',
+    link: '/industrial-networking',
+  },
+  '/defence-systems': {
+    name: 'Theta Defence & Aerospace',
+    link: '/defence-systems',
+  },
+  '/iot-components': {
+    name: 'Theta IoT Technologies',
+    link: '/iot-components',
+  },
+  '/digital-microscopes': {
+    name: 'Theta Controls Pvt Ltd',
+    link: '/digital-microscopes',
+  },
+};
+
 export const Products: FC = () => {
   const [searchParams, setSearchParams] = useSearchParams();
   const productParam = searchParams.get('product');
@@ -54,6 +77,13 @@ export const Products: FC = () => {
     return productsData.find((p) => p.id === activeProductId);
   }, [activeProductId]);
 
+  const selectedGroupCompany = selectedProduct
+    ? GROUP_COMPANY_BY_LINK[selectedProduct.link] || {
+        name: 'Theta Controls & Systems Pvt Ltd',
+        link: selectedProduct.link,
+      }
+    : null;
+
   // Filtered sub-category cards when a specific product is open
   const filteredSubCategories = useMemo(() => {
     if (!selectedProduct) return [];
@@ -82,17 +112,73 @@ export const Products: FC = () => {
 
   return (
     <div className="w-full pb-20">
+      {/* Breadcrumb Navigation Bar */}
+      <section className="bg-surface border-b border-outline-variant/15 py-4">
+        <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-frame-margin flex flex-wrap items-center justify-between gap-4">
+          <nav className="flex flex-wrap items-center gap-2 font-body text-xs text-on-surface-variant">
+            <Link to="/" className="hover:text-secondary transition-colors">Home</Link>
+            {selectedProduct && selectedGroupCompany ? (
+              <>
+                <span className="text-outline">/</span>
+                <Link to={selectedGroupCompany.link} className="hover:text-secondary transition-colors">
+                  {selectedGroupCompany.name}
+                </Link>
+                <span className="text-outline">/</span>
+                <button
+                  type="button"
+                  onClick={() => handleSelectProduct('all')}
+                  className="hover:text-secondary transition-colors cursor-pointer"
+                >
+                  Products
+                </button>
+                <span className="text-outline">/</span>
+                <span className="font-semibold text-primary">{selectedProduct.name}</span>
+              </>
+            ) : (
+              <>
+                <span className="text-outline">/</span>
+                <span className="font-semibold text-primary">Products</span>
+              </>
+            )}
+          </nav>
+
+          {selectedProduct && (
+            <button
+              type="button"
+              onClick={() => handleSelectProduct('all')}
+              className="inline-flex items-center gap-1.5 font-body text-xs font-bold text-secondary hover:text-primary transition-colors uppercase tracking-wider cursor-pointer"
+            >
+              <span className="material-symbols-outlined text-[16px]">arrow_back</span>
+              All Products
+            </button>
+          )}
+        </div>
+      </section>
+
       {/* Top Hero Banner */}
       <section className="bg-surface border-b border-outline-variant/15 py-10 sm:py-14">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-frame-margin">
 
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
             <div className="max-w-3xl">
-              <div className="inline-flex items-center gap-2 bg-secondary/10 border border-secondary/20 px-3 py-1 rounded-full mb-3">
-                <span className="material-symbols-outlined text-secondary text-[16px]">inventory_2</span>
-                <span className="font-body text-[11px] font-bold text-secondary uppercase tracking-widest">
-                  Segment Catalog • Hardware & Equipment
-                </span>
+              <div className="flex flex-wrap items-center gap-2 mb-3">
+                <div className="inline-flex items-center gap-2 bg-secondary/10 border border-secondary/20 px-3 py-1 rounded-full">
+                  <span className="material-symbols-outlined text-secondary text-[16px]">inventory_2</span>
+                  <span className="font-body text-[11px] font-bold text-secondary uppercase tracking-widest">
+                    Segment Catalog • Hardware & Equipment
+                  </span>
+                </div>
+                {selectedGroupCompany && (
+                  <Link
+                    to={selectedGroupCompany.link}
+                    className="inline-flex items-center gap-1.5 bg-primary/8 hover:bg-primary/15 border border-primary/20 px-3 py-1 rounded-full transition-colors"
+                  >
+                    <span className="material-symbols-outlined text-primary text-[15px]">corporate_fare</span>
+                    <span className="font-body text-[11px] font-bold text-primary uppercase tracking-wider">
+                      {selectedGroupCompany.name}
+                    </span>
+                  </Link>
+                )}
               </div>
               <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-primary tracking-tight mb-3">
                 {selectedProduct ? selectedProduct.name : 'Industrial Products & Systems'}
