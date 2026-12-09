@@ -621,9 +621,9 @@ export const PRSeriesDetail: FC = () => {
               </Link>
               <Link
                 to="/contact?subject=Technical Consultation - BrainChild PR Series"
-                className="px-6 py-3 bg-white hover:bg-[#f4f6f9] border border-[#b9c2d0] text-[#1f2937] font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-xs transition-colors flex items-center gap-2"
+                className="px-6 py-3 bg-[#3C4149] hover:bg-[#2d3138] border border-[#3C4149] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-xs transition-colors flex items-center gap-2"
               >
-                <span className="material-symbols-outlined text-[18px] text-[#4b5563]">support_agent</span>
+                <span className="material-symbols-outlined text-[18px]">support_agent</span>
                 Contact Our Technical Team
               </Link>
             </div>
@@ -701,7 +701,7 @@ export const PRSeriesDetail: FC = () => {
                 </Link>
                 <Link
                   to="/contact?subject=Technical Consultation - BrainChild PR Series"
-                  className="px-5 py-2.5 bg-[#000101] hover:bg-[#1f2428] border border-white/25 text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-sm transition-colors flex items-center gap-2"
+                  className="px-5 py-2.5 bg-[#3C4149] hover:bg-[#2d3138] border border-white/25 text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-sm transition-colors flex items-center gap-2"
                 >
                   <span className="material-symbols-outlined text-[16px]">support_agent</span>
                   Contact Our Technical Team
