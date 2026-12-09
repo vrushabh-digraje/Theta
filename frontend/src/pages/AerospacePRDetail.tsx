@@ -9,8 +9,10 @@ export const AerospacePRDetail: FC = () => {
       {/* Breadcrumb Navigation Bar */}
       <section className="bg-surface border-b border-outline-variant/15 py-4">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-frame-margin flex flex-wrap items-center justify-between gap-4">
-          <nav className="flex items-center gap-2 font-body text-xs text-on-surface-variant">
+          <nav className="flex flex-wrap items-center gap-2 font-body text-xs text-on-surface-variant">
             <Link to="/" className="hover:text-secondary transition-colors">Home</Link>
+            <span className="text-outline">/</span>
+            <Link to="/industrial-automation" className="hover:text-secondary transition-colors">Theta Controls &amp; Systems Pvt Ltd</Link>
             <span className="text-outline">/</span>
             <Link to="/products" className="hover:text-secondary transition-colors">Products</Link>
             <span className="text-outline">/</span>
