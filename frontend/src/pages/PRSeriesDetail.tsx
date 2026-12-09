@@ -665,45 +665,36 @@ export const PRSeriesDetail: FC = () => {
           </div>
         </div>
 
-        {/* Option 4: Black to White Gradient Banner Format */}
-        <div className="max-w-5xl mx-auto">
+        {/* Option 4: Black to White Gradient Color Format (Same Structure) */}
+        <div className="max-w-4xl mx-auto">
           <div className="mb-2 flex items-center justify-between">
             <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-on-surface-variant bg-surface-container px-2.5 py-1 rounded-xs border border-outline-variant/30">
               Option 4: Black to White Gradient Format
             </span>
           </div>
-          <div className="bg-white rounded-xs shadow-md border border-primary/20 overflow-hidden">
-            <div className="bg-gradient-to-r from-[#000101] via-[#3d4147] via-60% to-white text-white p-6 sm:p-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
-              <div className="flex items-start gap-4 max-w-2xl">
-                <div className="w-10 h-10 rounded-xs bg-secondary text-white flex items-center justify-center shrink-0 shadow-xs mt-0.5">
-                  <span className="material-symbols-outlined text-[22px]">help_outline</span>
-                </div>
-                <div>
-                  <div className="text-secondary-fixed text-[11px] font-bold uppercase tracking-widest mb-1">
-                    Technical Selection Support
-                  </div>
-                  <h2 className="font-display text-lg sm:text-xl font-bold text-white mb-1.5">
-                    Need Help Selecting the Right Paperless Recorder?
-                  </h2>
-                  <p className="font-body text-xs sm:text-sm text-white/90 leading-relaxed">
-                    Choosing the right recorder depends on input channels, sensor types, recording requirements, and communication interfaces. Our team can help you select between PR10, PR20, and PR30.
-                  </p>
-                </div>
-              </div>
+          <div className="bg-white rounded-xs shadow-lg border border-primary/20 overflow-hidden">
+            <div className="bg-gradient-to-r from-[#000101] via-[#3C4149] via-78% to-white text-white p-8 sm:p-10 text-center">
+              <span className="material-symbols-outlined text-secondary-fixed text-4xl mb-3">help_outline</span>
+              <h2 className="font-display text-2xl sm:text-3xl font-bold mb-3">
+                Need Help Selecting the Right Paperless Recorder?
+              </h2>
+              <p className="font-body text-xs sm:text-sm text-white/90 leading-relaxed max-w-xl mx-auto mb-8">
+                Choosing the right recorder depends on the number of input channels, sensor types, recording requirements and communication interfaces needed for your application. Our team can help you select between the PR10, PR20 and PR30 based on your process requirements.
+              </p>
 
-              <div className="flex flex-wrap items-center gap-3 shrink-0">
+              <div className="flex flex-wrap items-center justify-center gap-4">
                 <Link
                   to="/contact?subject=Request a Quote - BrainChild PR Series"
-                  className="px-5 py-2.5 bg-secondary hover:bg-[#1d489c] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-sm transition-colors flex items-center gap-2"
+                  className="px-6 py-3 bg-secondary hover:bg-[#1d489c] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-md transition-colors flex items-center gap-2"
                 >
-                  <span className="material-symbols-outlined text-[16px]">request_quote</span>
+                  <span className="material-symbols-outlined text-[18px]">request_quote</span>
                   Request a Quote
                 </Link>
                 <Link
                   to="/contact?subject=Technical Consultation - BrainChild PR Series"
-                  className="px-5 py-2.5 bg-[#3C4149] hover:bg-[#2d3138] border border-white/25 text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-sm transition-colors flex items-center gap-2"
+                  className="px-6 py-3 bg-[#3C4149] hover:bg-[#2d3138] border border-white/25 text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-sm transition-colors flex items-center gap-2"
                 >
-                  <span className="material-symbols-outlined text-[16px]">support_agent</span>
+                  <span className="material-symbols-outlined text-[18px]">support_agent</span>
                   Contact Our Technical Team
                 </Link>
               </div>
