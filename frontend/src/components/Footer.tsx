@@ -346,7 +346,7 @@ export const Footer: FC = () => {
               </li>
               <li>
                 <Link to={contactUrl} className="text-secondary font-bold hover:underline block text-sm">
-                  {activeProfile ? `Contact ${activeProfile.shortLabel}` : 'Contact Pune HQ'}
+                  Contact
                 </Link>
               </li>
             </ul>
