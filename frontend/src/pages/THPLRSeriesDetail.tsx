@@ -2,9 +2,11 @@ import { FC, useState } from 'react';
 import { Link } from 'react-router-dom';
 import plrImg from '../assets/images/recorders/th_plr_series_banner.jpg';
 import thetaLogo from '../assets/images/recorders/theta_logo_card.png';
+import { ProductQuoteModal } from '../components/ProductQuoteModal';
 
 export const THPLRSeriesDetail: FC = () => {
   const [activeModelTab, setActiveModelTab] = useState<'all' | 'TH-PLR-99' | 'TH-PLR-141'>('all');
+  const [isQuoteOpen, setIsQuoteOpen] = useState(false);
 
   return (
     <div className="w-full pb-20">
@@ -78,13 +80,14 @@ export const THPLRSeriesDetail: FC = () => {
                   <span className="material-symbols-outlined text-[18px]">table_chart</span>
                   Model Comparison
                 </a>
-                <Link
-                  to="/contact?subject=Inquiry regarding TH-PLR Series"
-                  className="px-5 py-2.5 bg-primary hover:bg-primary/90 text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-xs hover:shadow-md transition-all flex items-center gap-2"
+                <button
+                  type="button"
+                  onClick={() => setIsQuoteOpen(true)}
+                  className="px-5 py-2.5 bg-primary hover:bg-primary/90 text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-xs hover:shadow-md transition-all flex items-center gap-2 cursor-pointer"
                 >
                   <span className="material-symbols-outlined text-[18px]">mail</span>
                   Enquire Now
-                </Link>
+                </button>
                 <a
                   href="/documents/recorders/TH-PLR-Paperless_Recorder.pdf"
                   target="_blank"
@@ -589,16 +592,30 @@ export const THPLRSeriesDetail: FC = () => {
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4">
-            <Link
-              to="/contact?subject=Inquiry regarding TH-PLR Series"
-              className="px-8 py-3.5 bg-secondary hover:bg-secondary-dark text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-md transition-colors flex items-center gap-2 text-sm"
+            <button
+              type="button"
+              onClick={() => setIsQuoteOpen(true)}
+              className="px-8 py-3.5 bg-secondary hover:bg-secondary-dark text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-md transition-colors flex items-center gap-2 text-sm cursor-pointer"
             >
               <span className="material-symbols-outlined text-[18px]">send</span>
               Enquire Now
-            </Link>
+            </button>
           </div>
         </div>
       </section>
+
+      <ProductQuoteModal
+        isOpen={isQuoteOpen}
+        onClose={() => setIsQuoteOpen(false)}
+        productName="TH-PLR Series (Modular Paperless Recorders)"
+        modalTitle="Enquire Now"
+        icon="mail"
+        selectedCompany="Theta Controls and Systems Private Limited"
+        targetEmail="webleads@thetacosys.com"
+        defaultMessage="Requesting quotation and configuration details for TH-PLR Series (TH-PLR-99 / TH-PLR-141 Modular Paperless Recorders)."
+        placeholderMessage="Share preferred model (TH-PLR-99 / TH-PLR-141), input/output modules, communication needs, and quantity..."
+        submitLabel="Send Enquiry"
+      />
     </div>
   );
 };

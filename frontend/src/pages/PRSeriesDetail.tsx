@@ -589,7 +589,7 @@ export const PRSeriesDetail: FC = () => {
                 Request a Quote
               </button>
               <Link
-                to="/contact?subject=Technical Consultation - BrainChild PR Series"
+                to="/contact?company=Theta%20Controls%20and%20Systems%20Private%20Limited&subject=Technical%20Consultation%20-%20BrainChild%20PR%20Series"
                 className="px-6 py-3 bg-[#525863] hover:bg-[#636a76] border border-white/25 text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs transition-colors flex items-center gap-2"
               >
                 <span className="material-symbols-outlined text-[18px]">support_agent</span>
@@ -625,7 +625,7 @@ export const PRSeriesDetail: FC = () => {
                 Request a Quote
               </button>
               <Link
-                to="/contact?subject=Technical Consultation - BrainChild PR Series"
+                to="/contact?company=Theta%20Controls%20and%20Systems%20Private%20Limited&subject=Technical%20Consultation%20-%20BrainChild%20PR%20Series"
                 className="px-6 py-3 bg-[#3C4149] hover:bg-[#2d3138] border border-[#3C4149] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-xs transition-colors flex items-center gap-2"
               >
                 <span className="material-symbols-outlined text-[18px]">support_agent</span>
@@ -661,7 +661,7 @@ export const PRSeriesDetail: FC = () => {
                 Request a Quote
               </button>
               <Link
-                to="/contact?subject=Technical Consultation - BrainChild PR Series"
+                to="/contact?company=Theta%20Controls%20and%20Systems%20Private%20Limited&subject=Technical%20Consultation%20-%20BrainChild%20PR%20Series"
                 className="px-6 py-3 bg-[#000101] hover:bg-[#1f2428] border border-[#000101] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-sm transition-colors flex items-center gap-2"
               >
                 <span className="material-symbols-outlined text-[18px]">support_agent</span>
@@ -698,7 +698,7 @@ export const PRSeriesDetail: FC = () => {
                   Request a Quote
                 </button>
                 <Link
-                  to="/contact?subject=Technical Consultation - BrainChild PR Series"
+                  to="/contact?company=Theta%20Controls%20and%20Systems%20Private%20Limited&subject=Technical%20Consultation%20-%20BrainChild%20PR%20Series"
                   className="px-6 py-3 bg-[#3C4149] hover:bg-[#2d3138] border border-white/25 text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-sm transition-colors flex items-center gap-2"
                 >
                   <span className="material-symbols-outlined text-[18px]">support_agent</span>
@@ -716,6 +716,7 @@ export const PRSeriesDetail: FC = () => {
         productName="BrainChild PR Series (Paperless Recorders)"
         selectedCompany="Theta Controls and Systems Private Limited"
         targetEmail="webleads@thetacosys.com"
+        placeholderMessage="Share required model (PR10 / PR20 / PR30), input channels, sensor types, and quantity..."
       />
     </div>
   );

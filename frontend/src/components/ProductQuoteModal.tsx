@@ -4,23 +4,36 @@ interface ProductQuoteModalProps {
   isOpen: boolean;
   onClose: () => void;
   productName: string;
+  modalTitle?: string;
+  icon?: string;
   selectedCompany?: string;
   targetEmail?: string;
+  defaultMessage?: string;
+  placeholderMessage?: string;
+  submitLabel?: string;
 }
 
 export const ProductQuoteModal: FC<ProductQuoteModalProps> = ({
   isOpen,
   onClose,
   productName,
+  modalTitle = 'Request a Quote',
+  icon = 'request_quote',
   selectedCompany = 'Theta Controls and Systems Private Limited',
   targetEmail = 'webleads@thetacosys.com',
+  defaultMessage,
+  placeholderMessage = 'Share required model, input channels, specifications, and quantity...',
+  submitLabel = 'Send Quote Request',
 }) => {
+  const initialMessage =
+    defaultMessage || `Requesting quotation and technical details for ${productName}.`;
+
   const [formData, setFormData] = useState({
     name: '',
     email: '',
     phone: '',
     company: '',
-    message: `Requesting quotation and technical details for ${productName}.`,
+    message: initialMessage,
   });
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
@@ -35,10 +48,10 @@ export const ProductQuoteModal: FC<ProductQuoteModalProps> = ({
         email: '',
         phone: '',
         company: '',
-        message: `Requesting quotation and technical details for ${productName}.`,
+        message: initialMessage,
       });
     }
-  }, [isOpen, productName]);
+  }, [isOpen, initialMessage]);
 
   if (!isOpen) return null;
 
@@ -82,11 +95,11 @@ export const ProductQuoteModal: FC<ProductQuoteModalProps> = ({
         <div className="p-5 border-b border-outline-variant/15 bg-surface-container-low flex items-center justify-between">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-xs bg-secondary text-white flex items-center justify-center shrink-0 shadow-xs">
-              <span className="material-symbols-outlined text-[20px]">request_quote</span>
+              <span className="material-symbols-outlined text-[20px]">{icon}</span>
             </div>
             <div>
               <h3 className="font-display text-base font-bold text-primary">
-                Request a Quote
+                {modalTitle}
               </h3>
               <span className="text-[11px] text-outline font-body block">
                 {productName}
@@ -210,7 +223,7 @@ export const ProductQuoteModal: FC<ProductQuoteModalProps> = ({
                   required
                   value={formData.message}
                   onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                  placeholder="Share required model (PR10/PR20/PR30), input channels, quantity..."
+                  placeholder={placeholderMessage}
                   className="w-full px-3 py-2 bg-surface-container-lowest border border-outline-variant/30 rounded-xs font-body text-xs text-primary leading-relaxed focus:outline-none focus:border-secondary transition-colors"
                 />
               </div>
@@ -228,7 +241,7 @@ export const ProductQuoteModal: FC<ProductQuoteModalProps> = ({
                   disabled={submitting}
                   className="px-6 py-2.5 bg-secondary hover:bg-primary text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-xs transition-colors flex items-center gap-2 cursor-pointer disabled:opacity-60"
                 >
-                  <span>{submitting ? 'Sending...' : 'Send Quote Request'}</span>
+                  <span>{submitting ? 'Sending...' : submitLabel}</span>
                   <span className="material-symbols-outlined text-[16px]">send</span>
                 </button>
               </div>

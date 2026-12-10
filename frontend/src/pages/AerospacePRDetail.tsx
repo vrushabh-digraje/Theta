@@ -1,9 +1,12 @@
-import { FC } from 'react';
+import { FC, useState } from 'react';
 import { Link } from 'react-router-dom';
 import aeroImg from '../assets/images/recorders/aerospace_pr_banner.jpg';
 import brainchildLogo from '../assets/images/principals/brainchild.png';
+import { ProductQuoteModal } from '../components/ProductQuoteModal';
 
 export const AerospacePRDetail: FC = () => {
+  const [isQuoteOpen, setIsQuoteOpen] = useState(false);
+
   return (
     <div className="w-full pb-20">
       {/* Breadcrumb Navigation Bar */}
@@ -72,13 +75,14 @@ export const AerospacePRDetail: FC = () => {
 
               {/* Action Buttons */}
               <div className="flex flex-wrap items-center gap-3">
-                <Link
-                  to="/contact?subject=Aerospace PR 2.0 Inquiry"
-                  className="px-6 py-2.5 bg-secondary hover:bg-secondary-dark text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-xs hover:shadow-md transition-all flex items-center gap-2"
+                <button
+                  type="button"
+                  onClick={() => setIsQuoteOpen(true)}
+                  className="px-6 py-2.5 bg-secondary hover:bg-secondary-dark text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-xs hover:shadow-md transition-all flex items-center gap-2 cursor-pointer"
                 >
                   <span className="material-symbols-outlined text-[18px]">send</span>
                   Enquire Now
-                </Link>
+                </button>
                 <a
                   href="/documents/recorders/BrainChild_PR20_Aerospace_Catalog.pdf"
                   target="_blank"
@@ -431,16 +435,30 @@ export const AerospacePRDetail: FC = () => {
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4">
-            <Link
-              to="/contact?subject=Aerospace PR 2.0 Inquiry"
-              className="px-8 py-3.5 bg-secondary hover:bg-secondary-dark text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-md transition-colors flex items-center gap-2 text-sm"
+            <button
+              type="button"
+              onClick={() => setIsQuoteOpen(true)}
+              className="px-8 py-3.5 bg-secondary hover:bg-secondary-dark text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-md transition-colors flex items-center gap-2 text-sm cursor-pointer"
             >
               <span className="material-symbols-outlined text-[18px]">send</span>
               Enquire Now
-            </Link>
+            </button>
           </div>
         </div>
       </section>
+
+      <ProductQuoteModal
+        isOpen={isQuoteOpen}
+        onClose={() => setIsQuoteOpen(false)}
+        productName="BrainChild Aerospace PR 2.0 (AMS2750H Compliant)"
+        modalTitle="Enquire Now"
+        icon="flight_takeoff"
+        selectedCompany="Theta Controls and Systems Private Limited"
+        targetEmail="webleads@thetacosys.com"
+        defaultMessage="Requesting quotation and technical details for BrainChild Aerospace PR 2.0 (±0.6°C high-precision input solution for PR10 / PR20)."
+        placeholderMessage="Share required model (PR10 / PR20), AI306_6 precision input channels, AMS2750H / TUS requirements, and quantity..."
+        submitLabel="Send Enquiry"
+      />
     </div>
   );
 };
