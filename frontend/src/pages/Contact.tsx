@@ -246,9 +246,12 @@ export const Contact: FC = () => {
               </p>
             </div>
 
-            <div className="mt-5 pt-3 border-t border-outline-variant/15 flex items-center gap-2 text-[11px] text-outline font-medium">
-              <span className="material-symbols-outlined text-secondary text-[16px]">schedule</span>
-              <span>Mon – Sat: 9:00 AM – 6:30 PM IST</span>
+            <div className="mt-5 pt-3 border-t border-outline-variant/15 flex items-start gap-2 text-[11px] text-outline font-medium">
+              <span className="material-symbols-outlined text-secondary text-[16px] shrink-0 mt-0.5">schedule</span>
+              <div className="leading-relaxed">
+                <div>Monday – Friday: 9:00 AM – 6:15 PM IST</div>
+                <div>Saturday: 9:00 AM – 6:15 PM IST (Closed on 1st &amp; 3rd Saturdays)</div>
+              </div>
             </div>
           </div>
 
@@ -457,9 +460,12 @@ export const Contact: FC = () => {
                 <p className="font-body text-xs text-on-surface-variant mb-2">
                   7,600 sq.ft precision manufacturing and testing facility at Electronic Estate, Pune.
                 </p>
-                <div className="inline-flex items-center gap-1.5 text-[11px] text-secondary font-medium bg-secondary/10 px-2 py-0.5 rounded-2xs">
-                  <span className="material-symbols-outlined text-[14px]">schedule</span>
-                  <span>Mon–Sat: 9:00 AM – 6:30 PM IST</span>
+                <div className="inline-flex items-start gap-1.5 text-[11px] text-secondary font-medium bg-secondary/10 px-2.5 py-1.5 rounded-2xs">
+                  <span className="material-symbols-outlined text-[14px] shrink-0 mt-0.5">schedule</span>
+                  <div className="leading-snug">
+                    <div>Monday – Friday: 9:00 AM – 6:15 PM IST</div>
+                    <div>Saturday: 9:00 AM – 6:15 PM IST (Closed on 1st &amp; 3rd Saturdays)</div>
+                  </div>
                 </div>
               </div>
             </div>
