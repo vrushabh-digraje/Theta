@@ -119,8 +119,8 @@ export const PRSeriesDetail: FC = () => {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
                   
                   {/* Principal Partner Logo Badge (Left Side) */}
-                  <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-xs px-3 py-1.5 rounded-xs border border-white/40 shadow-sm flex items-center gap-2">
-                    <img src={brainchildLogo} alt="BrainChild" className="h-5 object-contain" />
+                  <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-xs px-3.5 py-2 rounded-xs border border-white/40 shadow-sm flex items-center gap-2">
+                    <img src={brainchildLogo} alt="BrainChild" className="h-7 object-contain" />
                   </div>
 
                   {/* Feature Badge (Right Side) */}

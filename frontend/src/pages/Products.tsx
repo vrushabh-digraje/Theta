@@ -303,8 +303,8 @@ export const Products: FC = () => {
                     <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent group-hover:from-black/90 transition-colors" />
                     
                     {/* Brand Logo (Left Side) */}
-                    <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-xs px-2.5 py-1.5 rounded-xs border border-white/40 shadow-sm flex items-center group-hover:shadow-md transition-shadow">
-                      <img src={brainchildLogo} alt="BrainChild" className="h-4 object-contain" />
+                    <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-xs px-3 py-2 rounded-xs border border-white/40 shadow-sm flex items-center group-hover:shadow-md transition-shadow">
+                      <img src={brainchildLogo} alt="BrainChild" className="h-6 object-contain" />
                     </div>
 
                     {/* Feature Badge (Right Side) */}
@@ -402,8 +402,8 @@ export const Products: FC = () => {
                     <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent group-hover:from-black/90 transition-colors" />
                     
                     {/* Brand Logo (Left Side) */}
-                    <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-xs p-1 px-2 rounded-xs border border-white/40 shadow-sm flex items-center group-hover:shadow-md transition-shadow">
-                      <img src={thetaLogoCard} alt="THETA Controls" className="h-4 object-contain rounded-2xs" />
+                    <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-xs p-1.5 px-2.5 rounded-xs border border-white/40 shadow-sm flex items-center group-hover:shadow-md transition-shadow">
+                      <img src={thetaLogoCard} alt="THETA Controls" className="h-6 object-contain rounded-2xs" />
                     </div>
 
                     {/* Feature Badge (Right Side) */}
@@ -501,8 +501,8 @@ export const Products: FC = () => {
                     <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent group-hover:from-black/90 transition-colors" />
                     
                     {/* Brand Logo (Left Side) */}
-                    <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-xs px-2.5 py-1.5 rounded-xs border border-white/40 shadow-sm flex items-center group-hover:shadow-md transition-shadow">
-                      <img src={brainchildLogo} alt="BrainChild" className="h-4 object-contain" />
+                    <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-xs px-3 py-2 rounded-xs border border-white/40 shadow-sm flex items-center group-hover:shadow-md transition-shadow">
+                      <img src={brainchildLogo} alt="BrainChild" className="h-6 object-contain" />
                     </div>
 
                     {/* Feature Badge (Right Side) */}
