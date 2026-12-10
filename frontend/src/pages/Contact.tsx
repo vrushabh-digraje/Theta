@@ -1,4 +1,5 @@
-import { FC, useState } from 'react';
+import { FC, useState, useEffect } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import thetaLogo from '../assets/images/recorders/theta_logo_card.png';
 import { handleSmartEmailClick } from '../utils/email';
 
@@ -75,6 +76,22 @@ const THETA_COMPANIES: CompanyRouting[] = [
  * - Group Companies Details panel with 5 group companies + common desk.
  */
 export const Contact: FC = () => {
+  const [searchParams] = useSearchParams();
+  const companyParam = searchParams.get('company');
+  const subjectParam = searchParams.get('subject');
+
+  const resolveInitialCompany = (param: string | null) => {
+    if (!param) return THETA_COMPANIES[0].name;
+    const normalized = param.trim().toLowerCase();
+    const match = THETA_COMPANIES.find(
+      (c) =>
+        c.name.toLowerCase() === normalized ||
+        c.id.toLowerCase() === normalized ||
+        c.name.toLowerCase().includes(normalized)
+    );
+    return match ? match.name : THETA_COMPANIES[0].name;
+  };
+
   const [formSubmitted, setFormSubmitted] = useState<boolean>(false);
   const [submitting, setSubmitting] = useState<boolean>(false);
   const [formData, setFormData] = useState({
@@ -82,9 +99,22 @@ export const Contact: FC = () => {
     email: '',
     phone: '',
     company: '',
-    selectedCompany: THETA_COMPANIES[0].name,
-    message: '',
+    selectedCompany: resolveInitialCompany(companyParam),
+    message: subjectParam ? `Regarding: ${subjectParam}\n` : '',
   });
+
+  useEffect(() => {
+    if (companyParam || subjectParam) {
+      setFormData((prev) => ({
+        ...prev,
+        selectedCompany: companyParam ? resolveInitialCompany(companyParam) : prev.selectedCompany,
+        message:
+          subjectParam && !prev.message
+            ? `Regarding: ${subjectParam}\n`
+            : prev.message,
+      }));
+    }
+  }, [companyParam, subjectParam]);
 
   const selectedEntity = THETA_COMPANIES.find((c) => c.name === formData.selectedCompany) || THETA_COMPANIES[0];
 
