@@ -1,6 +1,7 @@
 import type { FC } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import logoImg from '../assets/images/theta_logo.png';
+import thetaControlsSystemsLogo from '../assets/images/recorders/theta_logo_card.png';
 import { Reveal } from './Reveal';
 import { handleSmartEmailClick } from '../utils/email';
 
@@ -13,6 +14,7 @@ interface SubGroupFooterProfile {
   key: string;
   companyName: string;
   shortLabel: string;
+  logo?: string;
   description: string;
   address: string;
   phone: string;
@@ -34,6 +36,7 @@ const SUB_GROUP_FOOTER_PROFILES: Record<string, SubGroupFooterProfile> = {
     key: 'theta-controls-systems',
     companyName: 'Theta Controls and Systems Private Limited',
     shortLabel: 'Theta Controls & Systems',
+    logo: thetaControlsSystemsLogo,
     description:
       'Industrial automation, paperless recorders, thyristor power controllers, PID regulators, aerospace pyrometry, and process instrumentation.',
     address: '4TH Floor, Plot no 37, Devi House, CTS NO 1576, Shivaji Nagar, Pune, Maharashtra, 411005.',
@@ -184,6 +187,8 @@ export const Footer: FC = () => {
   const contactUrl = activeProfile
     ? `/contact?company=${encodeURIComponent(activeProfile.companyName)}`
     : '/contact';
+  const activeLogo = activeProfile?.logo || logoImg;
+  const activeLogoAlt = activeProfile ? activeProfile.companyName : 'Theta Controls Logo';
 
   return (
     <footer className="w-full mt-20 border-t border-outline-variant/20 bg-surface-container-lowest text-on-surface">
@@ -197,9 +202,9 @@ export const Footer: FC = () => {
           <div className="lg:col-span-4 flex flex-col pr-2">
             <Link to="/" className="inline-block mb-4 select-none">
               <img 
-                src={logoImg} 
-                alt="Theta Controls Logo" 
-                className="h-10 w-auto object-contain" 
+                src={activeLogo} 
+                alt={activeLogoAlt} 
+                className={`${activeProfile?.logo ? 'h-12' : 'h-10'} w-auto object-contain`} 
               />
             </Link>
 
