@@ -32,26 +32,32 @@ const solutions: ProductItem[] = [
 
 const groupCompanies = [
   {
-    name: 'Theta Controls & Systems',
+    name: 'Theta Controls Private Limited',
+    tagline: 'Defence Electronics, IoT & Instrumentation',
+    link: '/defence-systems',
+    icon: 'settings_suggest',
+  },
+  {
+    name: 'Theta Networking Solutions Private Limited',
+    tagline: 'Industrial Ethernet Switches & Networking',
+    link: '/industrial-networking',
+    icon: 'hub',
+  },
+  {
+    name: 'Theta Controls and Systems Private Limited',
     tagline: 'Process Controls & Industrial Automation',
     link: '/industrial-automation',
     icon: 'domain',
   },
   {
-    name: 'Theta Defence & Aerospace',
-    tagline: 'Mission-Critical Defence Electronics',
-    link: '/defence-systems',
-    icon: 'shield',
+    name: 'Kontrelek Instruments',
+    tagline: 'Precision Instrumentation & Monitoring',
+    link: '/products',
+    icon: 'speed',
   },
   {
-    name: 'Theta IoT Technologies',
-    tagline: 'Smart Telemetry & Edge Computing',
-    link: '/iot-components',
-    icon: 'sensors',
-  },
-  {
-    name: 'Theta Test & Automation',
-    tagline: 'NI Silver Alliance Partner & DAQ Systems',
+    name: 'Theta Measurement and Control Solutions Private Limited',
+    tagline: 'NI Alliance Partner, ATE & DAQ Systems',
     link: '/system-integration',
     icon: 'precision_manufacturing',
   },
@@ -360,7 +366,7 @@ export const Header: FC = () => {
             {/* Group Companies Panel */}
             {activeDropdown === 'companies' && (
               <div 
-                className="absolute top-full left-0 w-[340px] bg-surface-container-lowest border border-outline-variant/25 shadow-2xl rounded-b-xs p-4 space-y-2 z-50 fade-in"
+                className="absolute top-full left-0 w-[390px] bg-surface-container-lowest border border-outline-variant/25 shadow-2xl rounded-b-xs p-4 space-y-2 z-50 fade-in"
               >
                 <div className="text-[10px] font-bold text-outline uppercase tracking-wider px-2 pb-1.5 border-b border-outline-variant/15">
                   Corporate Ecosystem
@@ -372,11 +378,11 @@ export const Header: FC = () => {
                     onClick={() => setActiveDropdown(null)}
                     className="flex items-start gap-3 p-2 rounded-xs hover:bg-surface-container-low/80 transition-colors group"
                   >
-                    <span className="material-symbols-outlined text-[20px] text-secondary mt-0.5 group-hover:scale-110 transition-transform">
+                    <span className="material-symbols-outlined text-[20px] text-secondary mt-0.5 group-hover:scale-110 transition-transform shrink-0">
                       {company.icon}
                     </span>
                     <div>
-                      <span className="font-body text-xs font-bold text-primary group-hover:text-secondary transition-colors block">
+                      <span className="font-body text-xs font-bold text-primary group-hover:text-secondary transition-colors block leading-snug">
                         {company.name}
                       </span>
                       <span className="font-body text-[10px] text-on-surface-variant/80 block line-clamp-1">

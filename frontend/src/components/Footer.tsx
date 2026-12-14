@@ -301,23 +301,28 @@ export const Footer: FC = () => {
             </span>
             <ul className="space-y-3 font-body text-sm text-on-surface-variant">
               <li>
-                <Link to="/industrial-automation" className="hover:text-secondary transition-colors block text-sm">
-                  Theta Controls & Systems
+                <Link to="/defence-systems" className="hover:text-secondary transition-colors block text-sm leading-snug">
+                  Theta Controls Private Limited
                 </Link>
               </li>
               <li>
-                <Link to="/defence-systems" className="hover:text-secondary transition-colors block text-sm">
-                  Theta Defence & Aerospace
+                <Link to="/industrial-networking" className="hover:text-secondary transition-colors block text-sm leading-snug">
+                  Theta Networking Solutions Private Limited
                 </Link>
               </li>
               <li>
-                <Link to="/iot-components" className="hover:text-secondary transition-colors block text-sm">
-                  Theta IoT Technologies
+                <Link to="/industrial-automation" className="hover:text-secondary transition-colors block text-sm leading-snug">
+                  Theta Controls and Systems Private Limited
                 </Link>
               </li>
               <li>
-                <Link to="/system-integration" className="hover:text-secondary transition-colors block text-sm">
-                  Theta Test & Automation
+                <Link to="/products" className="hover:text-secondary transition-colors block text-sm leading-snug">
+                  Kontrelek Instruments
+                </Link>
+              </li>
+              <li>
+                <Link to="/system-integration" className="hover:text-secondary transition-colors block text-sm leading-snug">
+                  Theta Measurement and Control Solutions Private Limited
                 </Link>
               </li>
             </ul>
