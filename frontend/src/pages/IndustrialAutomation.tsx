@@ -6,18 +6,18 @@ import { handleSmartEmailClick } from '../utils/email';
 import bannerHeroImg from '../assets/images/hero_PAut1.jpg';
 import prSeriesImg from '../assets/images/recorders/pr_series_banner.jpg';
 import thplrSeriesImg from '../assets/images/recorders/th_plr_series_banner.jpg';
-import aerospaceImg from '../assets/images/recorders/aerospace_pr_banner.jpg';
+import thetaLogoCard from '../assets/images/recorders/theta_logo_card.png';
 
 /**
  * Dedicated Landing Page for Theta Controls & Systems.
- * Implements approved layout from Landing_Page_Content.pdf:
+ * Implements approved layout from TCSPL- Landing Page Content:
  * - Section 1: Hero / Main banner with direct CTAs
  * - Section 2: Explore Our Product Categories (Paperless Recorders & Power Regulators)
  * - Section 3: Featured Products (PR Series & Power Regulators)
  * - Section 4: Explore Our Products & Solutions (The 5 core solutions)
  * - Hidden SEO Keywords: Applications & Industries (per client note: keywords only, do not include in UI)
  * - Section 5: Find the Right Product or Solution CTA
- * - Sub-group Specific Identity / Footer card for Theta Controls and Systems Pvt Ltd.
+ * - Sub-Company Details Card right above the common THETA Group Footer.
  */
 export const IndustrialAutomation: FC = () => {
   const productSolutions = [
@@ -25,7 +25,7 @@ export const IndustrialAutomation: FC = () => {
       id: 'paperless-recorders',
       number: '01',
       title: 'Paperless Recorders',
-      description: 'Monitor, record and manage your process data with 21 CFR Part 11 compliant touch interfaces and secure historical archiving.',
+      description: 'Monitor, record and manage your process data.',
       link: '/products/paperless-recorders/pr-series',
       linkText: 'Explore Paperless Recorders →',
       icon: 'monitoring',
@@ -34,8 +34,8 @@ export const IndustrialAutomation: FC = () => {
       id: 'power-regulators',
       number: '02',
       title: 'Power Regulators',
-      description: 'Flexible power control solutions for industrial applications, supporting phase angle, zero cross-over (ZCO), and digital firing modes.',
-      link: '/products',
+      description: 'Flexible power control solutions for industrial applications.',
+      link: '/products?product=power-controllers',
       linkText: 'Explore Power Regulators →',
       icon: 'bolt',
     },
@@ -43,8 +43,8 @@ export const IndustrialAutomation: FC = () => {
       id: 'pid-controllers',
       number: '03',
       title: 'PID Controllers',
-      description: 'Reliable process monitoring and control featuring auto-tuning PID algorithms, multi-sensor inputs, and dual relay/analog outputs.',
-      link: '/products',
+      description: 'Reliable process monitoring and control.',
+      link: '/products?product=pid-profile-controllers',
       linkText: 'Explore PID Controllers →',
       icon: 'tune',
     },
@@ -52,7 +52,7 @@ export const IndustrialAutomation: FC = () => {
       id: 'aerospace-solutions',
       number: '04',
       title: 'Aerospace Solutions',
-      description: 'Specialised recording and monitoring solutions for aerospace applications, AMS 2750F pyrometry compliance, and ruggedized vibration-tolerant setups.',
+      description: 'Specialised recording and monitoring solutions for aerospace applications.',
       link: '/products/paperless-recorders/aerospace-pr-2-0',
       linkText: 'Explore Aerospace Solutions →',
       icon: 'flight',
@@ -99,11 +99,11 @@ export const IndustrialAutomation: FC = () => {
           </div>
 
           <h1 className="font-display text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight mb-4 leading-tight">
-            Industrial Automation & Measurement Solutions
+            Theta Controls &amp; Systems
           </h1>
 
           <p className="font-display text-lg sm:text-2xl text-secondary font-semibold mb-6">
-            Reliable solutions for process measurement, monitoring and power control.
+            Reliable solutions for process monitoring, measurement and power control.
           </p>
 
           <p className="font-body text-xs sm:text-sm text-white/85 max-w-2xl mx-auto leading-relaxed mb-10">
@@ -113,16 +113,16 @@ export const IndustrialAutomation: FC = () => {
 
           <div className="flex flex-wrap items-center justify-center gap-4">
             <a
-              href="#products"
+              href="#solutions"
               className="px-8 py-3 bg-secondary hover:bg-white hover:text-primary text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs transition-colors shadow-lg cursor-pointer"
             >
-              Explore Products
+              Explore Our Solutions
             </a>
             <Link
-              to="/contact"
+              to="/contact?company=Theta%20Controls%20and%20Systems%20Private%20Limited"
               className="px-8 py-3 bg-white/10 hover:bg-white/20 text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs border border-white/20 backdrop-blur-xs transition-colors cursor-pointer"
             >
-              Contact Us
+              Contact Our Team
             </Link>
           </div>
         </div>
@@ -202,7 +202,7 @@ export const IndustrialAutomation: FC = () => {
               </p>
 
               <Link
-                to="/products"
+                to="/products?product=power-controllers"
                 className="inline-flex items-center gap-1.5 font-body text-xs font-bold text-secondary uppercase tracking-wider group-hover:translate-x-1 transition-transform"
               >
                 <span>View Products</span>
@@ -280,7 +280,7 @@ export const IndustrialAutomation: FC = () => {
                   Precision digital power thyristor modules engineered for stable heating element control, furnaces, and process boilers.
                 </p>
                 <Link
-                  to="/products"
+                  to="/products?product=power-controllers"
                   className="inline-flex items-center gap-1 font-body text-xs font-bold text-secondary uppercase tracking-wider hover:underline"
                 >
                   <span>View Details</span>
@@ -297,7 +297,7 @@ export const IndustrialAutomation: FC = () => {
       {/* ========================================================================= */}
       {/* SECTION 4: EXPLORE OUR PRODUCTS & SOLUTIONS (THE 5 CORE OFFERINGS) */}
       {/* ========================================================================= */}
-      <section className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-frame-margin py-16 sm:py-20 border-b border-outline-variant/15">
+      <section id="solutions" className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-frame-margin py-16 sm:py-20 border-b border-outline-variant/15">
         <div className="text-center max-w-3xl mx-auto mb-14">
           <span className="text-[10px] font-bold uppercase tracking-widest text-secondary block mb-1">
             Product Portfolio
@@ -365,13 +365,13 @@ export const IndustrialAutomation: FC = () => {
 
             <div className="flex flex-wrap items-center justify-center gap-4">
               <Link
-                to="/contact"
+                to="/contact?company=Theta%20Controls%20and%20Systems%20Private%20Limited"
                 className="px-8 py-3 bg-secondary hover:bg-white hover:text-primary text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs transition-colors shadow-xs cursor-pointer"
               >
                 Contact Us
               </Link>
               <Link
-                to="/contact"
+                to="/contact?company=Theta%20Controls%20and%20Systems%20Private%20Limited"
                 className="px-8 py-3 bg-white/10 hover:bg-white/20 text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs border border-white/20 backdrop-blur-xs transition-colors cursor-pointer"
               >
                 Request Information
@@ -382,28 +382,60 @@ export const IndustrialAutomation: FC = () => {
       </section>
 
       {/* ========================================================================= */}
-      {/* SUB-GROUP SPECIFIC FOOTER / IDENTITY BANNER */}
+      {/* SUB-COMPANY DETAILS CARD (AT END OF LANDING PAGE ABOVE GROUP FOOTER) */}
       {/* ========================================================================= */}
-      <section className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-frame-margin pb-6">
-        <div className="p-6 bg-surface-container-low border border-outline-variant/20 rounded-xs flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-xs font-body max-w-4xl mx-auto">
-          <div>
-            <div className="font-bold text-primary font-display text-sm mb-1">
-              Theta Controls and Systems Private Limited
+      <section className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-frame-margin pb-8">
+        <div className="max-w-4xl mx-auto p-6 sm:p-8 bg-surface-container-lowest border border-outline-variant/25 rounded-xs shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div className="flex flex-col sm:flex-row items-start gap-5 flex-1">
+            {/* Company Logo */}
+            <div className="w-28 sm:w-32 h-20 rounded-xs bg-white border border-outline-variant/20 p-2.5 flex items-center justify-center shrink-0 shadow-2xs">
+              <img
+                src={thetaLogoCard}
+                alt="Theta Controls & Systems Logo"
+                className="w-full h-full object-contain"
+              />
             </div>
-            <div className="text-on-surface-variant text-[11px]">
-              4TH Floor, Plot no 37, Devi House, CTS NO 1576, Shivaji Nagar, Pune, Maharashtra, 411005.
+
+            {/* Company Name, Description & Office Address */}
+            <div className="space-y-2 font-body">
+              <h3 className="font-display text-base sm:text-lg font-bold text-primary">
+                Theta Controls and Systems Private Limited
+              </h3>
+              <p className="text-xs sm:text-sm text-on-surface-variant leading-relaxed">
+                Industrial recorders, power regulators, PID controllers, aerospace monitoring and software solutions.
+              </p>
+              <div className="flex items-start gap-2 text-xs text-on-surface-variant pt-1">
+                <span className="material-symbols-outlined text-[16px] text-secondary shrink-0 mt-0.5">location_on</span>
+                <span className="leading-snug">
+                  4TH Floor, Plot no 37, Devi House, CTS NO 1576, Shivaji Nagar, Pune, Maharashtra, 411005.
+                </span>
+              </div>
             </div>
           </div>
-          <div className="flex items-center gap-4 shrink-0">
+
+          {/* Direct Phone, Email & Contact CTA */}
+          <div className="w-full md:w-auto pt-4 md:pt-0 md:pl-6 border-t md:border-t-0 md:border-l border-outline-variant/20 flex flex-col gap-2.5 shrink-0 font-body text-xs">
+            <a
+              href="tel:02029992652"
+              className="flex items-center gap-2 font-bold text-sm text-primary hover:text-secondary transition-colors"
+            >
+              <span className="material-symbols-outlined text-[17px] text-secondary">call</span>
+              <span>020-29992652</span>
+            </a>
             <a
               href="mailto:webleads@thetacosys.com"
               onClick={(e) => handleSmartEmailClick('webleads@thetacosys.com', e)}
-              className="font-mono text-secondary font-bold hover:underline cursor-pointer"
+              className="flex items-center gap-2 font-mono text-secondary font-bold hover:underline cursor-pointer"
             >
-              webleads@thetacosys.com
+              <span className="material-symbols-outlined text-[17px] text-secondary">mail</span>
+              <span>webleads@thetacosys.com</span>
             </a>
-            <span className="text-outline">•</span>
-            <span className="text-primary font-semibold">+91-20 66 268 600</span>
+            <Link
+              to="/contact?company=Theta%20Controls%20and%20Systems%20Private%20Limited"
+              className="mt-1 px-4 py-2 bg-secondary hover:bg-primary text-white text-[11px] font-bold uppercase tracking-wider rounded-xs transition-colors text-center shadow-2xs"
+            >
+              Contact Division
+            </Link>
           </div>
         </div>
       </section>
