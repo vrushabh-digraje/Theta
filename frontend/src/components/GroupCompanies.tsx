@@ -79,21 +79,21 @@ const companies: GroupCompanyItem[] = [
   },
   {
     id: 'theta-controls-systems',
-    badge: '03 / INDUSTRIAL CONTROLS',
+    badge: 'INDUSTRIAL CONTROLS',
     imageLabel: 'CONTROLS & INSTRUMENTATION',
-    name: 'Theta Controls and Systems Private Limited',
+    name: 'Theta Controls & Systems',
     tagline: 'Industrial Automation & Process Controls',
     description:
       'Industrial recorders, power regulators, PID controllers, aerospace monitoring and software solutions.',
     icon: 'domain',
     image: controlsImg,
     logo: thetaControlsSystemsLogo,
-    logoText: 'THETA Controls & Systems',
+    logoText: 'THETA Company Logo',
     link: '/industrial-automation',
     tags: ['Paperless Recorders', 'Power Regulators', 'PID Controllers', 'Aerospace', 'Software Solutions'],
     metrics: [
-      { label: 'Core Expertise', value: 'Instrumentation & Process Control', icon: 'precision_manufacturing' },
-      { label: 'Location', value: 'Pune, India', icon: 'location_on' },
+      { label: 'CORE EXPERTISE', value: 'Instrumentation & Process Control', icon: 'precision_manufacturing' },
+      { label: 'LOCATION', value: 'Pune, India', icon: 'location_on' },
     ],
   },
   {
@@ -234,7 +234,7 @@ export const GroupCompanies: FC = () => {
                     </p>
 
                     {/* Short Description */}
-                    <p className="font-body text-xs text-on-surface-variant leading-relaxed mb-4 line-clamp-2">
+                    <p className="font-body text-xs text-on-surface-variant leading-relaxed mb-4">
                       {company.description}
                     </p>
 
