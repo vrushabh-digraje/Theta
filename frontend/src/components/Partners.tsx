@@ -1,12 +1,12 @@
 import type { FC } from 'react';
+import { Reveal, RevealGroup, RevealItem } from './Reveal';
 
-// Cropped 9 Principals logos matching reference specification
+// 8 Official Technology Principals logos
 import hirschmannLogo from '../assets/images/principals/hirschmann.png';
 import beldenLogo from '../assets/images/principals/belden.png';
 import niLogo from '../assets/images/principals/ni.png';
 import brainchildLogo from '../assets/images/principals/brainchild.png';
 import jkLogo from '../assets/images/principals/jk.png';
-import roboteqLogo from '../assets/images/principals/roboteq.png';
 import autonicsLogo from '../assets/images/principals/autonics.png';
 import tibboLogo from '../assets/images/principals/tibbo.png';
 import dinoliteLogo from '../assets/images/principals/dinolite.png';
@@ -25,84 +25,74 @@ const principals: PrincipalItem[] = [
     id: 'hirschmann',
     name: 'Hirschmann – A Belden Brand',
     logo: hirschmannLogo,
-    websiteUrl: 'https://www.belden.com/products/industrial-networking-cybersecurity/hirschmann',
+    websiteUrl: 'https://www.belden.com/about/connected-brands/hirschmann',
     websiteDisplay: 'belden.com/hirschmann',
   },
   {
     id: 'belden',
     name: 'Belden',
     logo: beldenLogo,
-    websiteUrl: 'https://www.belden.com',
+    websiteUrl: 'https://www.belden.com/',
     websiteDisplay: 'belden.com',
   },
   {
     id: 'ni',
     name: 'National Instruments (Silver Alliance Partner)',
     logo: niLogo,
-    websiteUrl: 'https://www.ni.com',
+    websiteUrl: 'https://www.ni.com/en.html',
     websiteDisplay: 'ni.com',
   },
-  // Row 2
   {
     id: 'brainchild',
     name: 'BrainChild Electronic Co., Ltd.',
     logo: brainchildLogo,
-    websiteUrl: 'https://www.brainchild.com.tw',
-    websiteDisplay: 'brainchild.com.tw',
+    websiteUrl: 'https://www.brainchildtw.com/',
+    websiteDisplay: 'brainchildtw.com',
   },
+  // Row 2
   {
     id: 'jk',
     name: 'JK Instruments',
     logo: jkLogo,
-    websiteUrl: 'https://www.jkinstruments.com',
-    websiteDisplay: 'jkinstruments.com',
+    websiteUrl: 'https://www.jaki.com.tw/en/',
+    websiteDisplay: 'jaki.com.tw',
   },
-  {
-    id: 'roboteq',
-    name: 'RoboteQ',
-    logo: roboteqLogo,
-    websiteUrl: 'https://www.roboteq.com',
-    websiteDisplay: 'roboteq.com',
-  },
-  // Row 3
   {
     id: 'autonics',
     name: 'Autonics – Sensors & Controllers',
     logo: autonicsLogo,
-    websiteUrl: 'https://www.autonics.com',
+    websiteUrl: 'https://www.autonics.com/us/main',
     websiteDisplay: 'autonics.com',
   },
   {
     id: 'tibbo',
     name: 'Tibbo Technology',
     logo: tibboLogo,
-    websiteUrl: 'https://tibbo.com',
+    websiteUrl: 'https://tibbo.com/',
     websiteDisplay: 'tibbo.com',
   },
   {
     id: 'dinolite',
     name: 'Dino-Lite Digital Microscope',
     logo: dinoliteLogo,
-    websiteUrl: 'https://www.dino-lite.com',
+    websiteUrl: 'https://www.dino-lite.com/',
     websiteDisplay: 'dino-lite.com',
   },
 ];
 
 /**
- * Principals component displaying the 9 official technology principals.
+ * Principals component displaying the 8 official technology principals.
  * Section header styled to match the existing homepage sections (Group Companies, Industries, What We Do)
- * with a category tracker, bold H2, subtitle, and an interactive 3x3 logo card grid.
+ * with a category tracker, bold H2, subtitle, and an interactive 4x2 logo card grid.
  */
-import { Reveal, RevealGroup, RevealItem } from './Reveal';
-
 export const Partners: FC = () => {
   return (
-    <section 
-      id="principals" 
+    <section
+      id="principals"
       className="bg-surface-container/50 border-t border-outline-variant/15 py-16 sm:py-20 lg:py-24 relative z-10"
     >
       <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-frame-margin">
-        
+
         {/* Section Header with Reveal */}
         <Reveal>
           <div className="w-full mb-12 sm:mb-16 text-center max-w-3xl mx-auto">
@@ -113,14 +103,14 @@ export const Partners: FC = () => {
               Principals
             </h2>
             <p className="font-body text-xs sm:text-sm lg:text-base text-on-surface-variant leading-relaxed">
-              Authorized global technology principals delivering certified industrial networking, sensors, 
+              Authorized global technology principals delivering certified industrial networking, sensors,
               motion control, and test instrumentation with direct factory warranty and support.
             </p>
           </div>
         </Reveal>
 
-        {/* 3x3 Grid Layout with Staggered Entrance */}
-        <RevealGroup className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-5 md:gap-6 items-stretch">
+        {/* 4x2 Grid Layout with Staggered Entrance */}
+        <RevealGroup className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 md:gap-6 items-stretch">
           {principals.map((item) => (
             <RevealItem key={item.id} className="h-full">
               <a
