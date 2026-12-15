@@ -84,13 +84,13 @@ export const AerospacePRDetail: FC = () => {
                   Enquire Now
                 </button>
                 <a
-                  href="/documents/recorders/BrainChild_PR20_Aerospace_Catalog.pdf"
+                  href="/documents/recorders/PR_2.0_Catalog.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-5 py-2.5 bg-secondary/10 hover:bg-secondary text-secondary hover:text-white border border-secondary/30 font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-xs hover:shadow-md transition-all flex items-center gap-2"
+                  className="px-5 py-2.5 bg-secondary/10 hover:bg-secondary text-secondary hover:text-white border border-secondary/30 font-body text-xs font-bold tracking-wide rounded-xs shadow-xs hover:shadow-md transition-all flex items-center gap-2"
                 >
                   <span className="material-symbols-outlined text-[18px]">description</span>
-                  View Document
+                  PR_2.0_Catalog.pdf
                 </a>
                 <Link
                   to="/products/paperless-recorders/pr-series"

@@ -89,13 +89,13 @@ export const PRSeriesDetail: FC = () => {
                   Request a Quote
                 </button>
                 <a
-                  href="/documents/recorders/BrainChild_PR_Series_Brochure.pdf"
+                  href="/documents/recorders/PR_Series_Catalog.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-5 py-2.5 bg-secondary/10 hover:bg-secondary text-secondary hover:text-white border border-secondary/30 font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-xs hover:shadow-md transition-all flex items-center gap-2"
+                  className="px-5 py-2.5 bg-secondary/10 hover:bg-secondary text-secondary hover:text-white border border-secondary/30 font-body text-xs font-bold tracking-wide rounded-xs shadow-xs hover:shadow-md transition-all flex items-center gap-2"
                 >
                   <span className="material-symbols-outlined text-[18px]">description</span>
-                  View Document
+                  PR_Series_Catalog.pdf
                 </a>
                 <Link
                   to="/solutions"

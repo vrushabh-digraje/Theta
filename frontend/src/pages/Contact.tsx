@@ -1,6 +1,12 @@
 import { FC, useState, useEffect } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import thetaLogo from '../assets/images/recorders/theta_logo_card.png';
+import thetaControlsLogo from '../assets/images/companies/theta_controls_pvt_ltd.jpg';
+import thetaNetworkingLogo from '../assets/images/companies/theta_networking_solutions.jpg';
+import thetaControlsSystemsLogo from '../assets/images/companies/theta_controls_systems.jpg';
+import kontrelekLogo from '../assets/images/companies/kontrelek_instruments.jpg';
+import tmcsLogo from '../assets/images/companies/tmcs_logo.jpg';
+import thetaGroupLogo from '../assets/images/companies/theta_group_logo.jpg';
 import { handleSmartEmailClick } from '../utils/email';
 
 interface CompanyRouting {
@@ -9,6 +15,7 @@ interface CompanyRouting {
   email: string;
   address: string;
   icon: string;
+  logo: string;
   link?: string;
 }
 
@@ -19,6 +26,7 @@ const THETA_COMPANIES: CompanyRouting[] = [
     email: 'webleads@thetacontrols.com',
     address: 'Unit 1, Electronic Estate, Pune - Satara Road, Pune - 411009, Maharashtra, India.',
     icon: 'settings_suggest',
+    logo: thetaControlsLogo,
     link: '/industrial-automation',
   },
   {
@@ -27,6 +35,7 @@ const THETA_COMPANIES: CompanyRouting[] = [
     email: 'webleads@thetanetworking.in',
     address: 'Unit 4, Electronic Estate, Pune - Satara Road, Pune - 411009, Maharashtra, India.',
     icon: 'hub',
+    logo: thetaNetworkingLogo,
     link: '/industrial-networking',
   },
   {
@@ -35,6 +44,7 @@ const THETA_COMPANIES: CompanyRouting[] = [
     email: 'webleads@thetacosys.com',
     address: '4TH Floor, Plot no 37, Devi House, CTS NO 1576, Shivaji Nagar, Pune, Maharashtra, 411005.',
     icon: 'precision_manufacturing',
+    logo: thetaControlsSystemsLogo,
     link: '/industrial-automation',
   },
   {
@@ -43,6 +53,7 @@ const THETA_COMPANIES: CompanyRouting[] = [
     email: 'webleads@kontrelek.com',
     address: 'Unit 44, Electronic Estate, Pune - Satara Road, Pune - 411009, Maharashtra, India.',
     icon: 'speed',
+    logo: kontrelekLogo,
     link: '/products',
   },
   {
@@ -51,14 +62,16 @@ const THETA_COMPANIES: CompanyRouting[] = [
     email: 'Sales@tmcs.in',
     address: 'AR Bhat Bhavan, MCCIA Building, Tilak Road, Pune – 411002, Maharashtra, India.',
     icon: 'analytics',
+    logo: tmcsLogo,
     link: '/solutions',
   },
   {
     id: 'i-dont-know',
     name: 'I Don’t Know',
     email: 'info@thetacontrols.com',
-    address: 'Theta Group Central Desk, Pune, Maharashtra, India.',
+    address: 'Unit 1, Electronic Estate, Pune - Satara Road, Pune - 411009, Maharashtra, India.',
     icon: 'help_outline',
+    logo: thetaGroupLogo,
   },
 ];
 
@@ -242,7 +255,7 @@ export const Contact: FC = () => {
                 Electronic Estate, Pune
               </h3>
               <p className="font-body text-xs text-on-surface-variant leading-relaxed">
-                Units 1, 4 & 44, Electronic Estate, Pune - Satara Road, Pune - 411009, Maharashtra, India.
+                Unit 1, Electronic Estate, Pune - Satara Road, Pune - 411009, Maharashtra, India.
               </p>
             </div>
 
@@ -436,11 +449,35 @@ export const Contact: FC = () => {
               <div className="h-64 sm:h-72 w-full relative">
                 <iframe
                   title="THETA Controls Location Map"
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3783.595701977937!2d73.85181137599557!3d18.49467228257008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c0e72b8c5555%3A0x6b4ac030a2f5f123!2sElectronic%20Estate%2C%20Pune%20-%20Satara%20Rd%2C%20Parvati%20Paytha%2C%20Pune%2C%20Maharashtra%20411009!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                  src="https://maps.google.com/maps?q=Theta%20Controls%20Private%20Limited%2C%20Unit%201%2C%20Electronic%20Estate%2C%20Pune%20-%20Satara%20Road%2C%20Pune%20-%20411009&t=&z=16&ie=UTF8&iwloc=A&output=embed"
                   className="w-full h-full border-0"
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
                 />
+
+                {/* Tagged Location Pin Badge Overlay */}
+                <a
+                  href="https://maps.app.goo.gl/1DfGK2ze3hKxDLUu5"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="absolute bottom-3 left-3 right-3 sm:right-auto sm:max-w-xs bg-white/95 backdrop-blur-xs border border-outline-variant/30 rounded-xs px-3 py-2 shadow-md flex items-center justify-between gap-3 hover:border-secondary transition-colors group"
+                >
+                  <div className="flex items-start gap-2 min-w-0">
+                    <span className="material-symbols-outlined text-red-600 text-[20px] shrink-0 mt-0.5">location_on</span>
+                    <div className="min-w-0">
+                      <div className="font-display text-xs font-bold text-primary group-hover:text-secondary truncate">
+                        THETA Controls (Unit 1)
+                      </div>
+                      <div className="font-body text-[10px] text-on-surface-variant truncate">
+                        Electronic Estate, Pune-Satara Rd, 411009
+                      </div>
+                    </div>
+                  </div>
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-secondary shrink-0 flex items-center gap-0.5">
+                    <span>Map Tag</span>
+                    <span className="material-symbols-outlined text-[13px]">open_in_new</span>
+                  </span>
+                </a>
               </div>
             </div>
 
@@ -474,47 +511,51 @@ export const Contact: FC = () => {
 
         </div>
 
-        {/* THETA GROUP SUB-COMPANIES - HORIZONTAL FORMAT (AFTER FORM) */}
-        <div className="mt-8 sm:mt-10 bg-surface-container-lowest border border-outline-variant/20 rounded-xs p-5 sm:p-6 shadow-xs">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-3 mb-4 border-b border-outline-variant/15 gap-2">
-            <h3 className="font-display text-base sm:text-lg font-bold text-primary flex items-center gap-2">
-              <span className="material-symbols-outlined text-secondary text-[22px]">corporate_fare</span>
+        {/* THETA GROUP SUB-COMPANIES - LARGER HORIZONTAL CARDS WITH LOGOS */}
+        <div className="mt-10 sm:mt-12 bg-surface-container-lowest border border-outline-variant/20 rounded-xs p-6 sm:p-8 shadow-xs">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-4 mb-6 border-b border-outline-variant/15 gap-2">
+            <h3 className="font-display text-lg sm:text-xl font-bold text-primary flex items-center gap-2.5">
+              <span className="material-symbols-outlined text-secondary text-[24px]">corporate_fare</span>
               <span>Theta Group Sub-Companies</span>
             </h3>
-            <span className="text-[11px] font-bold text-outline uppercase tracking-wider bg-surface-container-low px-2.5 py-0.5 rounded-2xs border border-outline-variant/20 self-start sm:self-auto">
+            <span className="text-xs font-bold text-outline uppercase tracking-wider bg-surface-container-low px-3 py-1 rounded-2xs border border-outline-variant/20 self-start sm:self-auto">
               5 Operating Companies
             </span>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2 sm:gap-2.5">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
             {THETA_COMPANIES.slice(0, 5).map((comp) => (
               <div
                 key={comp.id}
-                className="p-3 sm:p-3.5 bg-surface-container-low border border-outline-variant/20 hover:border-secondary hover:shadow-2xs rounded-xs flex flex-col justify-between gap-2.5 transition-all duration-200"
+                className="p-5 sm:p-6 bg-surface-container-low border border-outline-variant/25 hover:border-secondary hover:shadow-md rounded-xs flex flex-col justify-between gap-4 transition-all duration-200 min-h-[270px]"
               >
                 <div>
-                  <div className="flex items-start gap-2 mb-1.5">
-                    <span className="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">
-                      {comp.icon || 'corporate_fare'}
-                    </span>
-                    <h4 className="font-display text-xs font-bold text-primary leading-snug">
-                      {comp.name}
-                    </h4>
+                  {/* Company Logo Container */}
+                  <div className="w-full h-24 bg-white border border-outline-variant/20 rounded-xs p-3 mb-4 flex items-center justify-center shadow-2xs">
+                    <img
+                      src={comp.logo}
+                      alt={`${comp.name} Logo`}
+                      className="max-h-full max-w-full object-contain"
+                    />
                   </div>
 
-                  <div className="text-[11px] text-on-surface-variant flex items-start gap-1.5 pl-0.5 leading-relaxed">
-                    <span className="material-symbols-outlined text-[13px] text-outline shrink-0 mt-0.5">location_on</span>
-                    <span className="line-clamp-2">{comp.address}</span>
+                  <h4 className="font-display text-sm sm:text-base font-bold text-primary leading-snug mb-2.5">
+                    {comp.name}
+                  </h4>
+
+                  <div className="text-xs text-on-surface-variant flex items-start gap-2 leading-relaxed">
+                    <span className="material-symbols-outlined text-[16px] text-secondary shrink-0 mt-0.5">location_on</span>
+                    <span>{comp.address}</span>
                   </div>
                 </div>
 
-                <div className="pt-2 border-t border-outline-variant/15 flex items-center justify-between">
-                  <div className="text-[11px] font-mono text-secondary font-semibold flex items-center gap-1.5">
-                    <span className="material-symbols-outlined text-[14px]">mail</span>
+                <div className="pt-3 border-t border-outline-variant/20 flex items-center justify-between gap-2">
+                  <div className="text-xs font-mono text-secondary font-semibold flex items-center gap-1.5 min-w-0">
+                    <span className="material-symbols-outlined text-[16px] shrink-0">mail</span>
                     <a
                       href={`mailto:${comp.email}`}
                       onClick={(e) => handleSmartEmailClick(comp.email, e)}
-                      className="hover:underline cursor-pointer"
+                      className="hover:underline cursor-pointer truncate"
                     >
                       {comp.email}
                     </a>
@@ -525,7 +566,7 @@ export const Contact: FC = () => {
                       setFormData((prev) => ({ ...prev, selectedCompany: comp.name }));
                       window.scrollTo({ top: 0, behavior: 'smooth' });
                     }}
-                    className="text-[10px] text-outline hover:text-secondary font-bold uppercase tracking-wider cursor-pointer"
+                    className="text-[11px] text-outline hover:text-secondary font-bold uppercase tracking-wider cursor-pointer shrink-0"
                     title="Select in inquiry form"
                   >
                     Select &uarr;
@@ -535,33 +576,37 @@ export const Contact: FC = () => {
             ))}
 
             {/* 6th Card: Theta Group Central Desk */}
-            <div className="p-3 sm:p-3.5 bg-primary/5 border border-primary/20 hover:border-primary/40 rounded-xs flex flex-col justify-between gap-2.5 transition-all duration-200">
+            <div className="p-5 sm:p-6 bg-primary/5 border border-primary/25 hover:border-primary/50 hover:shadow-md rounded-xs flex flex-col justify-between gap-4 transition-all duration-200 min-h-[270px]">
               <div>
-                <div className="flex items-start gap-2 mb-1.5">
-                  <span className="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">domain</span>
-                  <div>
-                    <h4 className="font-display text-xs font-bold text-primary">
-                      Theta Group Central Desk
-                    </h4>
-                    <p className="text-[10px] text-outline mt-0.5">
-                      General inquiries, corporate matters & partnerships
-                    </p>
-                  </div>
+                {/* Group Logo Container */}
+                <div className="w-full h-24 bg-white border border-primary/20 rounded-xs p-3 mb-4 flex items-center justify-center shadow-2xs">
+                  <img
+                    src={thetaGroupLogo}
+                    alt="Theta Group Logo"
+                    className="max-h-full max-w-full object-contain"
+                  />
                 </div>
 
-                <div className="text-[11px] text-on-surface-variant flex items-start gap-1.5 pl-0.5">
-                  <span className="material-symbols-outlined text-[13px] text-outline shrink-0 mt-0.5">location_on</span>
-                  <span className="line-clamp-2">Electronic Estate, Pune - Satara Road, Pune, Maharashtra, India.</span>
+                <h4 className="font-display text-sm sm:text-base font-bold text-primary leading-snug mb-1">
+                  Theta Group Central Desk
+                </h4>
+                <p className="text-[11px] text-outline mb-2.5">
+                  General inquiries, corporate matters &amp; partnerships
+                </p>
+
+                <div className="text-xs text-on-surface-variant flex items-start gap-2 leading-relaxed">
+                  <span className="material-symbols-outlined text-[16px] text-primary shrink-0 mt-0.5">location_on</span>
+                  <span>Unit 1, Electronic Estate, Pune - Satara Road, Pune - 411009, Maharashtra, India.</span>
                 </div>
               </div>
 
-              <div className="pt-2 border-t border-primary/15 flex items-center justify-between">
-                <div className="text-[11px] font-mono font-bold text-secondary flex items-center gap-1.5">
-                  <span className="material-symbols-outlined text-[14px]">mail</span>
+              <div className="pt-3 border-t border-primary/15 flex items-center justify-between gap-2">
+                <div className="text-xs font-mono font-bold text-secondary flex items-center gap-1.5 min-w-0">
+                  <span className="material-symbols-outlined text-[16px] shrink-0">mail</span>
                   <a
                     href="mailto:info@thetacontrols.com"
                     onClick={(e) => handleSmartEmailClick('info@thetacontrols.com', e)}
-                    className="hover:underline cursor-pointer"
+                    className="hover:underline cursor-pointer truncate"
                   >
                     info@thetacontrols.com
                   </a>
@@ -572,7 +617,7 @@ export const Contact: FC = () => {
                     setFormData((prev) => ({ ...prev, selectedCompany: 'I Don’t Know' }));
                     window.scrollTo({ top: 0, behavior: 'smooth' });
                   }}
-                  className="text-[10px] text-primary hover:text-secondary font-bold uppercase tracking-wider cursor-pointer"
+                  className="text-[11px] text-primary hover:text-secondary font-bold uppercase tracking-wider cursor-pointer shrink-0"
                 >
                   Select &uarr;
                 </button>
