@@ -92,10 +92,10 @@ export const THPLRSeriesDetail: FC = () => {
                   href="/documents/recorders/TH-PLR_Catalog.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-5 py-2.5 bg-secondary/10 hover:bg-secondary text-secondary hover:text-white border border-secondary/30 font-body text-xs font-bold tracking-wide rounded-xs shadow-xs hover:shadow-md transition-all flex items-center gap-2"
+                  className="px-5 py-2.5 bg-secondary/10 hover:bg-secondary text-secondary hover:text-white border border-secondary/30 font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-xs hover:shadow-md transition-all flex items-center gap-2"
                 >
                   <span className="material-symbols-outlined text-[18px]">description</span>
-                  TH-PLR_Catalog.pdf
+                  Catalog
                 </a>
                 <Link
                   to="/solutions"
@@ -346,10 +346,10 @@ export const THPLRSeriesDetail: FC = () => {
         </div>
 
         {/* Responsive Comparison Table */}
-        <div className="overflow-x-auto bg-surface-container-lowest border border-outline-variant/25 rounded-xs shadow-xs">
+        <div className="overflow-x-auto bg-surface-container-lowest border border-slate-400/75 rounded-xs shadow-xs">
           <table className="w-full text-left border-collapse font-body text-xs">
             <thead>
-              <tr className="bg-surface-container border-b border-outline-variant/20 text-primary uppercase tracking-wider font-bold text-[11px]">
+              <tr className="bg-surface-container border-b border-slate-400/75 divide-x divide-slate-300 text-primary uppercase tracking-wider font-bold text-[11px]">
                 <th className="p-4 sm:p-5 w-1/3">Specification</th>
                 <th className={`p-4 sm:p-5 w-1/3 ${activeModelTab !== 'all' && activeModelTab !== 'TH-PLR-99' ? 'opacity-40' : ''}`}>
                   <div className="flex items-center justify-between">
@@ -365,62 +365,62 @@ export const THPLRSeriesDetail: FC = () => {
                 </th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-outline-variant/15 text-on-surface-variant">
-              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group">
+            <tbody className="divide-y divide-slate-300 text-on-surface-variant">
+              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Display</td>
                 <td className={`p-4 sm:p-5 font-medium ${activeModelTab === 'TH-PLR-99' ? 'bg-secondary/[0.04] font-semibold text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'TH-PLR-99' ? 'opacity-40' : ''}`}>3.5-inch TFT colour touchscreen</td>
                 <td className={`p-4 sm:p-5 font-medium ${activeModelTab === 'TH-PLR-141' ? 'bg-secondary/[0.04] font-semibold text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'TH-PLR-141' ? 'opacity-40' : ''}`}>5.7-inch TFT colour touchscreen</td>
               </tr>
-              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group">
+              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Resolution</td>
-                <td colSpan={2} className="p-4 sm:p-5 text-primary font-medium">
+                <td colSpan={2} className="p-4 sm:p-5 text-primary font-medium text-center">
                   320 × 240 pixels
                 </td>
               </tr>
-              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group">
+              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Universal Measurement Inputs</td>
                 <td className={`p-4 sm:p-5 font-bold text-secondary ${activeModelTab === 'TH-PLR-99' ? 'bg-secondary/[0.06]' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'TH-PLR-99' ? 'opacity-40' : ''}`}>Up to 12</td>
                 <td className={`p-4 sm:p-5 font-bold text-secondary ${activeModelTab === 'TH-PLR-141' ? 'bg-secondary/[0.06]' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'TH-PLR-141' ? 'opacity-40' : ''}`}>Up to 18</td>
               </tr>
-              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group">
+              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Analogue Inputs</td>
                 <td className={`p-4 sm:p-5 font-bold text-secondary ${activeModelTab === 'TH-PLR-99' ? 'bg-secondary/[0.06]' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'TH-PLR-99' ? 'opacity-40' : ''}`}>Up to 48</td>
                 <td className={`p-4 sm:p-5 font-bold text-secondary ${activeModelTab === 'TH-PLR-141' ? 'bg-secondary/[0.06]' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'TH-PLR-141' ? 'opacity-40' : ''}`}>Up to 72</td>
               </tr>
-              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group">
+              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Digital Inputs</td>
                 <td className={`p-4 sm:p-5 ${activeModelTab === 'TH-PLR-99' ? 'bg-secondary/[0.04] font-medium text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'TH-PLR-99' ? 'opacity-40' : ''}`}>Up to 49</td>
                 <td className={`p-4 sm:p-5 ${activeModelTab === 'TH-PLR-141' ? 'bg-secondary/[0.04] font-medium text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'TH-PLR-141' ? 'opacity-40' : ''}`}>Up to 73</td>
               </tr>
-              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group">
+              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Virtual Channels</td>
                 <td className={`p-4 sm:p-5 ${activeModelTab === 'TH-PLR-99' ? 'bg-secondary/[0.04] font-medium text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'TH-PLR-99' ? 'opacity-40' : ''}`}>Up to 60</td>
                 <td className={`p-4 sm:p-5 ${activeModelTab === 'TH-PLR-141' ? 'bg-secondary/[0.04] font-medium text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'TH-PLR-141' ? 'opacity-40' : ''}`}>Up to 90</td>
               </tr>
-              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group">
+              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Data Memory</td>
-                <td colSpan={2} className="p-4 sm:p-5 text-primary font-bold">
+                <td colSpan={2} className="p-4 sm:p-5 text-primary font-bold text-center">
                   4 GB internal memory
                 </td>
               </tr>
-              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group">
+              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Communication Interface</td>
-                <td colSpan={2} className="p-4 sm:p-5 text-primary font-medium">
+                <td colSpan={2} className="p-4 sm:p-5 text-primary font-medium text-center">
                   2 × RS-485, 1 × RS-485/232, 2 × USB Host, 1 × Ethernet
                 </td>
               </tr>
-              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group">
+              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Recording Interval</td>
-                <td colSpan={2} className="p-4 sm:p-5">
+                <td colSpan={2} className="p-4 sm:p-5 text-center">
                   0.1 seconds to 24 hours (Configurable)
                 </td>
               </tr>
-              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group">
+              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Device Dimensions</td>
                 <td className={`p-4 sm:p-5 ${activeModelTab === 'TH-PLR-99' ? 'bg-secondary/[0.04] font-medium text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'TH-PLR-99' ? 'opacity-40' : ''}`}>96 × 96 × 100 mm</td>
                 <td className={`p-4 sm:p-5 ${activeModelTab === 'TH-PLR-141' ? 'bg-secondary/[0.04] font-medium text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'TH-PLR-141' ? 'opacity-40' : ''}`}>144 × 144 × 100 mm</td>
               </tr>
-              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group">
+              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Panel Cut-Out</td>
                 <td className={`p-4 sm:p-5 ${activeModelTab === 'TH-PLR-99' ? 'bg-secondary/[0.04] font-medium text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'TH-PLR-99' ? 'opacity-40' : ''}`}>90.5 × 90.5 mm</td>
                 <td className={`p-4 sm:p-5 ${activeModelTab === 'TH-PLR-141' ? 'bg-secondary/[0.04] font-medium text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'TH-PLR-141' ? 'opacity-40' : ''}`}>137 × 137 mm</td>
@@ -521,17 +521,17 @@ export const THPLRSeriesDetail: FC = () => {
 
       {/* Optional Configurations */}
       <section className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-frame-margin mt-16">
-        <div className="bg-surface-container-low border border-outline-variant/25 rounded-xs p-6 sm:p-8">
+        <div className="bg-gradient-to-b from-white to-[#e6ebf2] text-[#0b1c30] border border-[#cbd2de] rounded-xs p-6 sm:p-8 shadow-md">
           <div className="flex items-center gap-2 mb-2">
             <span className="material-symbols-outlined text-secondary text-[20px]">settings_input_component</span>
             <span className="font-body text-[11px] font-bold text-secondary uppercase tracking-widest">
               Custom Modules
             </span>
           </div>
-          <h2 className="font-display text-2xl font-bold text-primary mb-2">
+          <h2 className="font-display text-2xl font-bold text-[#0b1c30] mb-2">
             Optional Configurations
           </h2>
-          <p className="font-body text-xs sm:text-sm text-on-surface-variant mb-6">
+          <p className="font-body text-xs sm:text-sm text-[#44474a] mb-6">
             The TH-PLR Series can be configured with different hardware and modules to meet application requirements:
           </p>
 
@@ -545,7 +545,7 @@ export const THPLRSeriesDetail: FC = () => {
               'IP65 panel sealing accessories',
               'Extended operating temperature options',
             ].map((option, idx) => (
-              <div key={idx} className="group flex items-center gap-2.5 p-3 bg-surface-container-lowest hover:bg-surface-container-high/60 hover:border-secondary/40 hover:-translate-y-0.5 rounded-xs border border-outline-variant/20 transition-all duration-200 cursor-default">
+              <div key={idx} className="group flex items-center gap-2.5 p-3 bg-white hover:bg-surface-container-high/60 hover:border-secondary/40 hover:-translate-y-0.5 rounded-xs border border-[#cbd2de] transition-all duration-200 cursor-default">
                 <span className="material-symbols-outlined text-secondary text-[18px] group-hover:scale-115 transition-transform">check_circle</span>
                 <span className="font-body text-xs text-primary font-medium group-hover:text-secondary transition-colors">{option}</span>
               </div>
@@ -556,22 +556,22 @@ export const THPLRSeriesDetail: FC = () => {
 
       {/* Custom Software Solutions Callout */}
       <section className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-frame-margin mt-14">
-        <div className="p-6 sm:p-8 bg-surface-container-lowest border-2 border-secondary/30 rounded-xs shadow-xs flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div className="p-6 sm:p-8 bg-gradient-to-b from-white to-[#e6ebf2] text-[#0b1c30] border border-[#cbd2de] rounded-xs shadow-md flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div className="max-w-2xl">
             <div className="flex items-center gap-2 text-secondary text-xs font-bold uppercase tracking-wider mb-2">
               <span className="material-symbols-outlined text-[18px]">code</span>
               Custom Software Solutions
             </div>
-            <h3 className="font-display text-xl sm:text-2xl font-bold text-primary mb-2">
+            <h3 className="font-display text-xl sm:text-2xl font-bold text-[#0b1c30] mb-2">
               Looking for more than standard recorder functionality?
             </h3>
-            <p className="font-body text-xs sm:text-sm text-on-surface-variant leading-relaxed">
+            <p className="font-body text-xs sm:text-sm text-[#44474a] leading-relaxed">
               We offer custom software solutions for paperless recorders to support your specific monitoring, data management and reporting requirements. Explore how our software solutions can help streamline your industrial operations.
             </p>
           </div>
           <Link
             to="/solutions"
-            className="px-6 py-3 bg-secondary hover:bg-secondary-dark text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-xs transition-colors shrink-0 flex items-center gap-2"
+            className="px-6 py-3 bg-secondary hover:bg-[#1d489c] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-sm transition-colors shrink-0 flex items-center gap-2"
           >
             <span>Explore Software Solutions</span>
             <span className="material-symbols-outlined text-[16px]">arrow_forward</span>
@@ -582,12 +582,12 @@ export const THPLRSeriesDetail: FC = () => {
 
       {/* Product Enquiry Section */}
       <section className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-frame-margin mt-14">
-        <div className="bg-primary text-white rounded-xs p-8 sm:p-10 shadow-lg text-center max-w-4xl mx-auto">
-          <span className="material-symbols-outlined text-secondary-fixed text-4xl mb-3">help_outline</span>
-          <h2 className="font-display text-2xl sm:text-3xl font-bold mb-3">
+        <div className="bg-gradient-to-b from-white to-[#e6ebf2] text-[#0b1c30] border border-[#cbd2de] rounded-xs p-8 sm:p-10 shadow-md text-center max-w-4xl mx-auto">
+          <span className="material-symbols-outlined text-secondary text-4xl mb-3">help_outline</span>
+          <h2 className="font-display text-2xl sm:text-3xl font-bold text-[#0b1c30] mb-3">
             Need Help Selecting the Right Paperless Recorder?
           </h2>
-          <p className="font-body text-xs sm:text-sm text-white/85 leading-relaxed max-w-2xl mx-auto mb-8">
+          <p className="font-body text-xs sm:text-sm text-[#44474a] leading-relaxed max-w-2xl mx-auto mb-8">
             The TH-PLR Series offers configurable measurement, recording and process monitoring capabilities for a wide range of industrial requirements. Contact our team to discuss your application and find the right TH-PLR configuration.
           </p>
 
@@ -595,11 +595,18 @@ export const THPLRSeriesDetail: FC = () => {
             <button
               type="button"
               onClick={() => setIsQuoteOpen(true)}
-              className="px-8 py-3.5 bg-secondary hover:bg-secondary-dark text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-md transition-colors flex items-center gap-2 text-sm cursor-pointer"
+              className="px-6 py-3 bg-secondary hover:bg-[#1d489c] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-sm transition-colors flex items-center gap-2 cursor-pointer"
             >
               <span className="material-symbols-outlined text-[18px]">send</span>
               Enquire Now
             </button>
+            <Link
+              to="/contact?company=Theta%20Controls%20and%20Systems%20Private%20Limited&subject=Technical%20Consultation%20-%20TH-PLR%20Series"
+              className="px-6 py-3 bg-[#3C4149] hover:bg-[#2d3138] border border-[#3C4149] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-xs transition-colors flex items-center gap-2"
+            >
+              <span className="material-symbols-outlined text-[18px]">support_agent</span>
+              Contact Our Technical Team
+            </Link>
           </div>
         </div>
       </section>

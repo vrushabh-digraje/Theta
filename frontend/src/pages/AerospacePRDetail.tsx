@@ -87,10 +87,10 @@ export const AerospacePRDetail: FC = () => {
                   href="/documents/recorders/PR_2.0_Catalog.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-5 py-2.5 bg-secondary/10 hover:bg-secondary text-secondary hover:text-white border border-secondary/30 font-body text-xs font-bold tracking-wide rounded-xs shadow-xs hover:shadow-md transition-all flex items-center gap-2"
+                  className="px-5 py-2.5 bg-secondary/10 hover:bg-secondary text-secondary hover:text-white border border-secondary/30 font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-xs hover:shadow-md transition-all flex items-center gap-2"
                 >
                   <span className="material-symbols-outlined text-[18px]">description</span>
-                  PR_2.0_Catalog.pdf
+                  Catalog
                 </a>
                 <Link
                   to="/products/paperless-recorders/pr-series"
@@ -414,10 +414,10 @@ export const AerospacePRDetail: FC = () => {
         </div>
 
         {/* Callout Notice Note */}
-        <div className="p-4 bg-surface-container rounded-xs border-l-4 border-secondary flex items-start gap-3">
+        <div className="p-4 bg-gradient-to-b from-white to-[#e6ebf2] text-[#0b1c30] rounded-xs border border-[#cbd2de] border-l-4 border-l-secondary shadow-xs flex items-start gap-3">
           <span className="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5">info</span>
-          <p className="font-body text-xs text-on-surface-variant font-medium">
-            <strong className="text-primary font-bold">Important Note:</strong> AI306_6 is supported on PR10 and PR20 only. It is not offered as a standalone module.
+          <p className="font-body text-xs text-[#44474a] font-medium">
+            <strong className="text-[#0b1c30] font-bold">Important Note:</strong> AI306_6 is supported on PR10 and PR20 only. It is not offered as a standalone module.
           </p>
         </div>
       </section>
@@ -425,12 +425,12 @@ export const AerospacePRDetail: FC = () => {
 
       {/* Enquiry Section */}
       <section className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-frame-margin mt-16">
-        <div className="bg-primary text-white rounded-xs p-8 sm:p-10 shadow-lg text-center max-w-4xl mx-auto">
-          <span className="material-symbols-outlined text-secondary-fixed text-4xl mb-3">flight_takeoff</span>
-          <h2 className="font-display text-2xl sm:text-3xl font-bold mb-3">
+        <div className="bg-gradient-to-b from-white to-[#e6ebf2] text-[#0b1c30] border border-[#cbd2de] rounded-xs p-8 sm:p-10 shadow-md text-center max-w-4xl mx-auto">
+          <span className="material-symbols-outlined text-secondary text-4xl mb-3">flight_takeoff</span>
+          <h2 className="font-display text-2xl sm:text-3xl font-bold text-[#0b1c30] mb-3">
             Need High-Precision Temperature Monitoring for Aerospace Applications?
           </h2>
-          <p className="font-body text-xs sm:text-sm text-white/85 leading-relaxed max-w-2xl mx-auto mb-8">
+          <p className="font-body text-xs sm:text-sm text-[#44474a] leading-relaxed max-w-2xl mx-auto mb-8">
             Explore the BrainChild PR 2.0 series for accurate temperature measurement, reliable data recording and aerospace heat-treatment monitoring. Contact our team to discuss the right recorder and input configuration for your application.
           </p>
 
@@ -438,11 +438,18 @@ export const AerospacePRDetail: FC = () => {
             <button
               type="button"
               onClick={() => setIsQuoteOpen(true)}
-              className="px-8 py-3.5 bg-secondary hover:bg-secondary-dark text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-md transition-colors flex items-center gap-2 text-sm cursor-pointer"
+              className="px-6 py-3 bg-secondary hover:bg-[#1d489c] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-sm transition-colors flex items-center gap-2 cursor-pointer"
             >
               <span className="material-symbols-outlined text-[18px]">send</span>
               Enquire Now
             </button>
+            <Link
+              to="/contact?company=Theta%20Controls%20and%20Systems%20Private%20Limited&subject=Technical%20Consultation%20-%20Aerospace%20PR%202.0"
+              className="px-6 py-3 bg-[#3C4149] hover:bg-[#2d3138] border border-[#3C4149] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-xs transition-colors flex items-center gap-2"
+            >
+              <span className="material-symbols-outlined text-[18px]">support_agent</span>
+              Contact Our Technical Team
+            </Link>
           </div>
         </div>
       </section>

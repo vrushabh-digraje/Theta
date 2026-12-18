@@ -185,23 +185,23 @@ export const GroupCompanies: FC = () => {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent pointer-events-none" />
 
                   {/* Division Number Badge (Top-Left) */}
-                  <span className="absolute top-3 left-3 bg-primary/90 text-white backdrop-blur-xs text-[10px] font-bold font-body uppercase tracking-wider px-2 py-0.5 rounded-xs shadow-xs">
+                  <span className="absolute top-3 left-3 bg-primary/90 text-white backdrop-blur-xs text-[11px] font-bold font-body uppercase tracking-wider px-2.5 py-0.5 rounded-xs shadow-xs">
                     {company.badge}
                   </span>
 
                   {/* Brand Logo / Trust Badge (Top-Right) */}
                   <div className="absolute top-3 right-3 flex items-center">
                     {company.logo ? (
-                      <div className="bg-white/95 backdrop-blur-xs px-2 py-1 rounded-xs shadow-xs flex items-center border border-white/20">
+                      <div className="bg-white p-[2px] rounded-xs shadow-xs flex items-center justify-center">
                         <img
                           src={company.logo}
                           alt={`${company.name} Logo`}
-                          className="h-4 max-w-[110px] w-auto object-contain"
+                          className="max-h-7 max-w-[155px] w-auto h-auto object-contain block"
                         />
                       </div>
                     ) : (
-                      <span className="inline-flex items-center gap-1 bg-secondary/90 text-white backdrop-blur-xs text-[9px] font-bold px-2 py-0.5 rounded-xs uppercase tracking-wider shadow-xs">
-                        <span className="material-symbols-outlined text-[11px]">verified</span>
+                      <span className="inline-flex items-center gap-1 bg-secondary/90 text-white backdrop-blur-xs text-[10px] font-bold px-2 py-0.5 rounded-xs uppercase tracking-wider shadow-xs">
+                        <span className="material-symbols-outlined text-[12px]">verified</span>
                         {company.logoText}
                       </span>
                     )}
@@ -213,7 +213,7 @@ export const GroupCompanies: FC = () => {
                       <div className="w-8 h-8 rounded-xs bg-secondary text-white flex items-center justify-center shadow-md border border-white/20 group-hover:bg-primary group-hover:scale-110 group-hover:rotate-3 transition-all duration-300 pointer-events-auto">
                         <span className="material-symbols-outlined text-[18px]">{company.icon}</span>
                       </div>
-                      <span className="font-body text-[10px] font-bold text-white/95 uppercase tracking-widest drop-shadow-sm truncate">
+                      <span className="font-body text-[11px] font-bold text-white/95 uppercase tracking-widest drop-shadow-sm truncate">
                         {company.imageLabel}
                       </span>
                     </div>
@@ -229,12 +229,12 @@ export const GroupCompanies: FC = () => {
                     </h3>
 
                     {/* Sub-tagline */}
-                    <p className="font-body text-[11px] font-semibold text-secondary mb-2.5 tracking-wide line-clamp-1">
+                    <p className="font-body text-xs font-semibold text-secondary mb-2.5 tracking-wide line-clamp-1">
                       {company.tagline}
                     </p>
 
                     {/* Short Description */}
-                    <p className="font-body text-xs text-on-surface-variant leading-relaxed mb-4">
+                    <p className="font-body text-xs sm:text-sm text-on-surface-variant leading-relaxed mb-4">
                       {company.description}
                     </p>
 
@@ -243,16 +243,16 @@ export const GroupCompanies: FC = () => {
                       {company.metrics.map((metric, idx) => (
                         <div
                           key={idx}
-                          className="bg-surface-container-low/70 border border-outline-variant/10 p-1.5 rounded-xs flex items-center gap-1.5"
+                          className="bg-surface-container-low/70 border border-outline-variant/10 p-2 rounded-xs flex items-center gap-1.5"
                         >
-                          <span className="material-symbols-outlined text-secondary text-[14px] shrink-0">
+                          <span className="material-symbols-outlined text-secondary text-[15px] shrink-0">
                             {metric.icon}
                           </span>
                           <div className="overflow-hidden min-w-0">
-                            <span className="font-body text-[8px] text-outline uppercase tracking-wider block">
+                            <span className="font-body text-[10px] text-outline uppercase tracking-wider block">
                               {metric.label}
                             </span>
-                            <span className="font-body text-[10px] font-bold text-primary truncate block">
+                            <span className="font-body text-xs font-bold text-primary truncate block">
                               {metric.value}
                             </span>
                           </div>
@@ -261,11 +261,11 @@ export const GroupCompanies: FC = () => {
                     </div>
 
                     {/* Interactive Capability Tags */}
-                    <div className="flex flex-wrap gap-1 mb-4">
+                    <div className="flex flex-wrap gap-1.5 mb-4">
                       {company.tags.map((tag, idx) => (
                         <span
                           key={idx}
-                          className="inline-block bg-surface-container-low text-on-surface text-[9px] font-medium px-1.5 py-0.5 rounded-xs border border-outline-variant/10 group-hover:border-secondary/30 transition-colors"
+                          className="inline-block bg-surface-container-low text-on-surface text-[11px] font-medium px-2 py-0.5 rounded-xs border border-outline-variant/10 group-hover:border-secondary/30 transition-colors"
                         >
                           {tag}
                         </span>
@@ -274,9 +274,9 @@ export const GroupCompanies: FC = () => {
                   </div>
 
                   {/* Bottom Action Link with Arrow */}
-                  <div className="pt-3 border-t border-outline-variant/15 flex items-center justify-between text-[11px] font-bold text-secondary tracking-wider uppercase group-hover:text-primary transition-colors">
+                  <div className="pt-3 border-t border-outline-variant/15 flex items-center justify-between text-xs font-bold text-secondary tracking-wider uppercase group-hover:text-primary transition-colors">
                     <span>Explore Division</span>
-                    <span className="material-symbols-outlined text-[14px] transition-transform duration-300 group-hover:translate-x-1.5">
+                    <span className="material-symbols-outlined text-[15px] transition-transform duration-300 group-hover:translate-x-1.5">
                       arrow_forward
                     </span>
                   </div>

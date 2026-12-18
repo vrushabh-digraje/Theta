@@ -1328,21 +1328,21 @@ export const Products: FC = () => {
 
       {/* Bottom Cross-Link Banner */}
       <section className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-frame-margin mt-16">
-        <div className="bg-gradient-to-r from-primary to-[#002d5a] rounded-xs p-6 sm:p-10 text-white flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-xl">
+        <div className="bg-gradient-to-b from-white to-[#e6ebf2] text-[#0b1c30] border border-[#cbd2de] rounded-xs p-6 sm:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-md">
           <div className="max-w-2xl">
             <span className="text-secondary font-body text-xs font-bold uppercase tracking-widest block mb-2">
               Turnkey Engineering & Testing
             </span>
-            <h3 className="font-display text-2xl sm:text-3xl font-bold mb-2">
+            <h3 className="font-display text-2xl sm:text-3xl font-bold text-[#0b1c30] mb-2">
               Need Turnkey Systems, DAQ or EOL Test Solutions?
             </h3>
-            <p className="font-body text-xs sm:text-sm text-white/80 leading-relaxed">
+            <p className="font-body text-xs sm:text-sm text-[#44474a] leading-relaxed">
               Explore our comprehensive Solutions segment including National Instruments DAQ rigs, automated test benches, and custom control panel manufacturing.
             </p>
           </div>
           <Link
             to="/solutions"
-            className="px-6 py-3 bg-secondary hover:bg-white hover:text-primary text-white font-body text-xs font-bold uppercase tracking-widest transition-all duration-300 rounded-xs shrink-0 shadow-md"
+            className="px-6 py-3 bg-secondary hover:bg-[#1d489c] text-white font-body text-xs font-bold uppercase tracking-widest transition-all duration-300 rounded-xs shrink-0 shadow-sm"
           >
             Explore Solutions Segment →
           </Link>

@@ -96,7 +96,7 @@ const PRODUCT_SOLUTIONS: ProductSolutionCard[] = [
  * 5. Sub-Company Details Card above the common THETA Group Footer
  */
 export const IndustrialAutomation: FC = () => {
-  const [isInfoModalOpen, setIsInfoModalOpen] = useState(false);
+  const [modalMode, setModalMode] = useState<'info' | 'contact' | null>(null);
 
   const primaryCards = PRODUCT_SOLUTIONS.slice(0, 4);
   const softwareCard = PRODUCT_SOLUTIONS[4];
@@ -172,48 +172,14 @@ export const IndustrialAutomation: FC = () => {
               </div>
             </div>
 
-            {/* Hero Hardware Visual Showcase ("* Images" & Ref Image 1 Banner) */}
-            <div className="lg:col-span-6 space-y-3">
+            {/* Hero Hardware Visual Showcase */}
+            <div className="lg:col-span-6">
               <div className="rounded-xs overflow-hidden border border-white/15 bg-black/40 shadow-2xl">
                 <img
                   src={bannerHeroImg}
                   alt="Theta Controls & Systems Process Automation & Power Control Instrumentation"
-                  className="w-full h-56 sm:h-72 object-cover object-center"
+                  className="w-full h-64 sm:h-80 lg:h-[340px] object-cover object-center"
                 />
-              </div>
-
-              <div className="grid grid-cols-2 gap-3">
-                <Link
-                  to="/products?product=paperless-recorders"
-                  className="group relative rounded-xs overflow-hidden border border-white/15 bg-surface-container h-28 sm:h-32 block"
-                >
-                  <img
-                    src={prSeriesImg}
-                    alt="Paperless Recorders"
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/45 to-transparent px-3 py-2">
-                    <span className="font-body text-[11px] font-bold text-white block">
-                      Paperless Recorders
-                    </span>
-                  </div>
-                </Link>
-
-                <Link
-                  to="/products?product=pid-profile-controllers"
-                  className="group relative rounded-xs overflow-hidden border border-white/15 bg-surface-container h-28 sm:h-32 block"
-                >
-                  <img
-                    src={thplrSeriesImg}
-                    alt="PID & Multi-Loop Process Controllers"
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/45 to-transparent px-3 py-2">
-                    <span className="font-body text-[11px] font-bold text-white block">
-                      Process Control &amp; Aerospace
-                    </span>
-                  </div>
-                </Link>
               </div>
             </div>
           </div>
@@ -262,13 +228,13 @@ export const IndustrialAutomation: FC = () => {
 
               <div className="p-6 flex flex-col flex-1 justify-between">
                 <div>
-                  <span className="font-body text-[11px] font-semibold text-secondary block mb-1">
+                  <span className="font-body text-xs font-semibold text-secondary block mb-1">
                     {item.subtitleTag}
                   </span>
                   <h3 className="font-display text-xl sm:text-2xl font-bold text-primary group-hover:text-secondary transition-colors mb-2">
                     {item.title}
                   </h3>
-                  <p className="font-body text-xs sm:text-sm font-semibold text-on-surface leading-relaxed mb-5">
+                  <p className="font-body text-sm font-semibold text-on-surface leading-relaxed mb-5">
                     {item.boldSummary}
                   </p>
                 </div>
@@ -297,13 +263,13 @@ export const IndustrialAutomation: FC = () => {
             </div>
 
             <div className="p-6 sm:p-8 flex flex-col justify-center flex-1">
-              <span className="font-body text-[11px] font-semibold text-secondary block mb-1">
+              <span className="font-body text-xs font-semibold text-secondary block mb-1">
                 {softwareCard.subtitleTag}
               </span>
               <h3 className="font-display text-xl sm:text-2xl font-bold text-primary group-hover:text-secondary transition-colors mb-2">
                 {softwareCard.title}
               </h3>
-              <p className="font-body text-xs sm:text-sm font-semibold text-on-surface leading-relaxed mb-2">
+              <p className="font-body text-sm font-semibold text-on-surface leading-relaxed mb-2">
                 {softwareCard.boldSummary}
               </p>
               {softwareCard.extraDescription && (
@@ -324,17 +290,17 @@ export const IndustrialAutomation: FC = () => {
       {/* SECTION 3: FIND THE RIGHT PRODUCT OR SOLUTION (CTA BANNER) */}
       {/* ========================================================================= */}
       <section className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-frame-margin py-16 sm:py-20">
-        <div className="bg-gradient-to-br from-primary via-[#002244] to-[#00142e] text-white p-8 sm:p-12 lg:p-14 rounded-xs border border-outline-variant/20 shadow-xl max-w-5xl mx-auto text-center relative overflow-hidden">
+        <div className="bg-gradient-to-b from-white to-[#e6ebf2] text-[#0b1c30] p-8 sm:p-12 lg:p-14 rounded-xs border border-[#cbd2de] shadow-md max-w-5xl mx-auto text-center relative overflow-hidden">
           <div className="relative z-10">
-            <span className="text-secondary text-[11px] font-bold uppercase tracking-widest block mb-2">
+            <span className="text-secondary text-xs font-bold uppercase tracking-widest block mb-2">
               Engineering Assistance
             </span>
 
-            <h2 className="font-display text-2xl sm:text-3xl lg:text-4xl font-bold mb-4">
+            <h2 className="font-display text-2xl sm:text-3xl lg:text-4xl font-bold text-[#0b1c30] mb-4">
               Find the Right Product or Solution
             </h2>
 
-            <p className="font-body text-xs sm:text-sm text-white/80 max-w-2xl mx-auto leading-relaxed mb-5">
+            <p className="font-body text-xs sm:text-sm text-[#44474a] max-w-2xl mx-auto leading-relaxed mb-5">
               Every application has different requirements. Browse our product categories or connect with our team to discuss your engineering, instrumentation or software needs.
             </p>
 
@@ -342,21 +308,21 @@ export const IndustrialAutomation: FC = () => {
               Looking for a specific product or customised solution?
             </p>
 
-            <p className="font-body text-xs sm:text-sm text-white/85 max-w-xl mx-auto mb-8">
+            <p className="font-body text-xs sm:text-sm text-[#44474a] max-w-xl mx-auto mb-8">
               Contact our team for product information, technical details and assistance.
             </p>
 
             <div className="flex flex-wrap items-center justify-center gap-4">
               <Link
                 to="/contact?company=Theta%20Controls%20and%20Systems%20Private%20Limited"
-                className="px-8 py-3 bg-secondary hover:bg-white hover:text-primary text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs transition-colors shadow-xs cursor-pointer"
+                className="px-8 py-3 bg-secondary hover:bg-[#1d489c] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs transition-colors shadow-sm cursor-pointer"
               >
                 Contact Us
               </Link>
               <button
                 type="button"
-                onClick={() => setIsInfoModalOpen(true)}
-                className="px-8 py-3 bg-white/10 hover:bg-white/20 text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs border border-white/25 backdrop-blur-xs transition-colors cursor-pointer"
+                onClick={() => setModalMode('info')}
+                className="px-8 py-3 bg-[#3C4149] hover:bg-[#2d3138] border border-[#3C4149] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-xs transition-colors cursor-pointer"
               >
                 Request Information
               </button>
@@ -369,7 +335,7 @@ export const IndustrialAutomation: FC = () => {
       {/* SUB-COMPANY DETAILS CARD (AT END OF LANDING PAGE ABOVE GROUP FOOTER) */}
       {/* ========================================================================= */}
       <section className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-frame-margin pb-8">
-        <div className="max-w-5xl mx-auto p-6 sm:p-8 bg-surface-container-lowest border border-outline-variant/25 rounded-xs shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div className="max-w-5xl mx-auto p-6 sm:p-8 bg-gradient-to-b from-white to-[#e6ebf2] text-[#0b1c30] border border-[#cbd2de] rounded-xs shadow-md flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div className="flex flex-col sm:flex-row items-start gap-5 flex-1">
             {/* Company Logo */}
             <div className="w-32 sm:w-36 h-20 rounded-xs bg-white border border-outline-variant/20 p-2.5 flex items-center justify-center shrink-0 shadow-2xs">
@@ -416,28 +382,37 @@ export const IndustrialAutomation: FC = () => {
               <span className="material-symbols-outlined text-[17px] text-secondary">mail</span>
               <span>webleads@thetacosys.com</span>
             </a>
-            <Link
-              to="/contact?company=Theta%20Controls%20and%20Systems%20Private%20Limited"
-              className="mt-1 px-4 py-2 bg-secondary hover:bg-primary text-white text-[11px] font-bold uppercase tracking-wider rounded-xs transition-colors text-center shadow-2xs"
+            <button
+              type="button"
+              onClick={() => setModalMode('contact')}
+              className="mt-1 px-4 py-2 bg-secondary hover:bg-primary text-white text-[11px] font-bold uppercase tracking-wider rounded-xs transition-colors text-center shadow-2xs cursor-pointer"
             >
               Contact Division
-            </Link>
+            </button>
           </div>
         </div>
       </section>
 
-      {/* In-Page Request Information Modal */}
+      {/* In-Page Request Information / Contact Division Modal */}
       <ProductQuoteModal
-        isOpen={isInfoModalOpen}
-        onClose={() => setIsInfoModalOpen(false)}
-        productName="Theta Controls & Systems — Product & Technical Information"
-        modalTitle="Request Information"
-        icon="info"
+        isOpen={modalMode !== null}
+        onClose={() => setModalMode(null)}
+        productName={
+          modalMode === 'contact'
+            ? 'Theta Controls and Systems Private Limited'
+            : 'Theta Controls & Systems — Product & Technical Information'
+        }
+        modalTitle={modalMode === 'contact' ? 'Contact Division' : 'Request Information'}
+        icon={modalMode === 'contact' ? 'support_agent' : 'info'}
         selectedCompany="Theta Controls and Systems Private Limited"
         targetEmail="webleads@thetacosys.com"
-        defaultMessage="Looking for product information, technical details, and assistance regarding Theta Controls & Systems offerings."
-        placeholderMessage="Tell us which product category or customised solution you need technical details for..."
-        submitLabel="Send Request"
+        defaultMessage={
+          modalMode === 'contact'
+            ? 'Hello Theta Controls & Systems team, I would like to connect regarding your industrial automation and instrumentation solutions.'
+            : 'Looking for product information, technical details, and assistance regarding Theta Controls & Systems offerings.'
+        }
+        placeholderMessage="Tell us how our Theta Controls & Systems team can assist you..."
+        submitLabel={modalMode === 'contact' ? 'Send Message' : 'Send Request'}
       />
     </div>
   );

@@ -92,10 +92,10 @@ export const PRSeriesDetail: FC = () => {
                   href="/documents/recorders/PR_Series_Catalog.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-5 py-2.5 bg-secondary/10 hover:bg-secondary text-secondary hover:text-white border border-secondary/30 font-body text-xs font-bold tracking-wide rounded-xs shadow-xs hover:shadow-md transition-all flex items-center gap-2"
+                  className="px-5 py-2.5 bg-secondary/10 hover:bg-secondary text-secondary hover:text-white border border-secondary/30 font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-xs hover:shadow-md transition-all flex items-center gap-2"
                 >
                   <span className="material-symbols-outlined text-[18px]">description</span>
-                  PR_Series_Catalog.pdf
+                  Catalog
                 </a>
                 <Link
                   to="/solutions"
@@ -163,23 +163,23 @@ export const PRSeriesDetail: FC = () => {
 
       {/* High-Precision Aerospace Cross-Link Callout Banner */}
       <section className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-frame-margin mt-8">
-        <div className="bg-gradient-to-r from-primary to-primary-dark text-white rounded-xs p-5 sm:p-6 shadow-md border border-primary/20 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+        <div className="bg-gradient-to-b from-white to-[#e6ebf2] text-[#0b1c30] rounded-xs p-5 sm:p-6 shadow-md border border-[#cbd2de] flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="flex items-start gap-3.5 max-w-3xl">
             <div className="w-10 h-10 rounded-xs bg-secondary text-white flex items-center justify-center shrink-0 shadow-xs">
               <span className="material-symbols-outlined text-[24px]">flight</span>
             </div>
             <div>
-              <div className="inline-flex items-center gap-2 text-secondary-fixed text-[11px] font-bold uppercase tracking-widest mb-1">
+              <div className="inline-flex items-center gap-2 text-secondary text-xs font-bold uppercase tracking-widest mb-1">
                 Aerospace Heat Treatment Notice
               </div>
-              <p className="font-body text-xs sm:text-sm text-white/95 leading-relaxed">
-                The <span className="font-bold text-white">PR 2.0 high-precision input solution</span> is available for PR10 and PR20, delivering ±0.6°C accuracy for AMS2750H aerospace compliance and Temperature Uniformity Surveys.
+              <p className="font-body text-xs sm:text-sm text-[#44474a] leading-relaxed">
+                The <span className="font-bold text-[#0b1c30]">PR 2.0 high-precision input solution</span> is available for PR10 and PR20, delivering ±0.6°C accuracy for AMS2750H aerospace compliance and Temperature Uniformity Surveys.
               </p>
             </div>
           </div>
           <Link
             to="/products/paperless-recorders/aerospace-pr-2-0"
-            className="px-4 py-2.5 bg-secondary hover:bg-secondary-dark text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs transition-colors shrink-0 shadow-xs flex items-center gap-1.5"
+            className="px-5 py-2.5 bg-secondary hover:bg-[#1d489c] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs transition-colors shrink-0 shadow-sm flex items-center gap-1.5"
           >
             <span>View Aerospace PR 2.0</span>
             <span className="material-symbols-outlined text-[16px]">arrow_forward</span>
@@ -359,10 +359,10 @@ export const PRSeriesDetail: FC = () => {
         </div>
 
         {/* Responsive Table Container */}
-        <div className="overflow-x-auto bg-surface-container-lowest border border-outline-variant/25 rounded-xs shadow-xs">
+        <div className="overflow-x-auto bg-surface-container-lowest border border-slate-400/75 rounded-xs shadow-xs">
           <table className="w-full text-left border-collapse font-body text-xs">
             <thead>
-              <tr className="bg-surface-container border-b border-outline-variant/20 text-primary uppercase tracking-wider font-bold text-[11px]">
+              <tr className="bg-surface-container border-b border-slate-400/75 divide-x divide-slate-300 text-primary uppercase tracking-wider font-bold text-[11px]">
                 <th className="p-4 sm:p-5 w-1/4">Specification</th>
                 <th className={`p-4 sm:p-5 w-1/4 ${activeModelTab !== 'all' && activeModelTab !== 'PR10' ? 'opacity-40' : ''}`}>
                   <div className="flex items-center justify-between">
@@ -384,62 +384,62 @@ export const PRSeriesDetail: FC = () => {
                 </th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-outline-variant/15 text-on-surface-variant">
-              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group">
+            <tbody className="divide-y divide-slate-300 text-on-surface-variant">
+              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Display</td>
                 <td className={`p-4 sm:p-5 font-medium ${activeModelTab === 'PR10' ? 'bg-secondary/[0.04] font-semibold text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'PR10' ? 'opacity-40' : ''}`}>4.3-inch TFT</td>
                 <td className={`p-4 sm:p-5 font-medium ${activeModelTab === 'PR20' ? 'bg-secondary/[0.04] font-semibold text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'PR20' ? 'opacity-40' : ''}`}>5.6-inch TFT</td>
                 <td className={`p-4 sm:p-5 font-medium ${activeModelTab === 'PR30' ? 'bg-secondary/[0.04] font-semibold text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'PR30' ? 'opacity-40' : ''}`}>12.1-inch TFT</td>
               </tr>
-              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group">
+              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Display Resolution</td>
                 <td className={`p-4 sm:p-5 ${activeModelTab === 'PR10' ? 'bg-secondary/[0.04] font-medium text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'PR10' ? 'opacity-40' : ''}`}>640 × 480</td>
                 <td className={`p-4 sm:p-5 ${activeModelTab === 'PR20' ? 'bg-secondary/[0.04] font-medium text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'PR20' ? 'opacity-40' : ''}`}>640 × 480</td>
                 <td className={`p-4 sm:p-5 ${activeModelTab === 'PR30' ? 'bg-secondary/[0.04] font-medium text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'PR30' ? 'opacity-40' : ''}`}>1024 × 768</td>
               </tr>
-              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group">
+              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Analog Input Channels</td>
                 <td className={`p-4 sm:p-5 font-semibold text-secondary ${activeModelTab === 'PR10' ? 'bg-secondary/[0.06] font-bold' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'PR10' ? 'opacity-40' : ''}`}>Up to 6</td>
                 <td className={`p-4 sm:p-5 font-semibold text-secondary ${activeModelTab === 'PR20' ? 'bg-secondary/[0.06] font-bold' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'PR20' ? 'opacity-40' : ''}`}>Up to 24</td>
                 <td className={`p-4 sm:p-5 font-semibold text-secondary ${activeModelTab === 'PR30' ? 'bg-secondary/[0.06] font-bold' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'PR30' ? 'opacity-40' : ''}`}>Up to 48</td>
               </tr>
-              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group">
+              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Input Types</td>
-                <td colSpan={3} className="p-4 sm:p-5 text-primary font-medium">
+                <td colSpan={3} className="p-4 sm:p-5 text-primary font-medium text-center">
                   Universal: Thermocouples (TC), RTDs (Pt100), Current (mA), Voltage (V), Millivolt (mV)
                 </td>
               </tr>
-              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group">
+              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Fastest Recording Interval</td>
-                <td colSpan={3} className="p-4 sm:p-5 text-primary font-bold">
+                <td colSpan={3} className="p-4 sm:p-5 text-primary font-bold text-center">
                   100 ms per dot
                 </td>
               </tr>
-              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group">
+              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Internal Flash Memory</td>
-                <td colSpan={3} className="p-4 sm:p-5">
+                <td colSpan={3} className="p-4 sm:p-5 text-center">
                   256 MB onboard flash
                 </td>
               </tr>
-              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group">
+              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Ethernet</td>
-                <td colSpan={3} className="p-4 sm:p-5 text-primary font-medium">
+                <td colSpan={3} className="p-4 sm:p-5 text-primary font-medium text-center">
                   Yes (Standard Modbus TCP & Web access)
                 </td>
               </tr>
-              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group">
+              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">USB Connectivity</td>
-                <td colSpan={3} className="p-4 sm:p-5">
+                <td colSpan={3} className="p-4 sm:p-5 text-center">
                   2 Host ports (Data dump & firmware updates)
                 </td>
               </tr>
-              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group">
+              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Front Protection</td>
-                <td colSpan={3} className="p-4 sm:p-5">
+                <td colSpan={3} className="p-4 sm:p-5 text-center">
                   IP65 water and dust tight front fascia
                 </td>
               </tr>
-              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group">
+              <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Panel Mounting (Cut-out)</td>
                 <td className={`p-4 sm:p-5 ${activeModelTab === 'PR10' ? 'bg-secondary/[0.04] font-medium text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'PR10' ? 'opacity-40' : ''}`}>144 × 144 mm</td>
                 <td className={`p-4 sm:p-5 ${activeModelTab === 'PR20' ? 'bg-secondary/[0.04] font-medium text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'PR20' ? 'opacity-40' : ''}`}>144 × 144 mm</td>
@@ -502,17 +502,17 @@ export const PRSeriesDetail: FC = () => {
 
       {/* Optional Features and Configurations Section */}
       <section className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-frame-margin mt-16">
-        <div className="bg-surface-container-low border border-outline-variant/25 rounded-xs p-6 sm:p-8">
+        <div className="bg-gradient-to-b from-white to-[#e6ebf2] text-[#0b1c30] border border-[#cbd2de] rounded-xs p-6 sm:p-8 shadow-md">
           <div className="flex items-center gap-2 mb-2">
             <span className="material-symbols-outlined text-secondary text-[20px]">tune</span>
             <span className="font-body text-[11px] font-bold text-secondary uppercase tracking-widest">
               Modular Expansion
             </span>
           </div>
-          <h2 className="font-display text-2xl font-bold text-primary mb-2">
+          <h2 className="font-display text-2xl font-bold text-[#0b1c30] mb-2">
             Optional Features and Configurations
           </h2>
-          <p className="font-body text-xs sm:text-sm text-on-surface-variant mb-6">
+          <p className="font-body text-xs sm:text-sm text-[#44474a] mb-6">
             Depending on the selected model and configuration, the PR Series can be supplied with:
           </p>
 
@@ -526,7 +526,7 @@ export const PRSeriesDetail: FC = () => {
               'External channels',
               'Optional PID process control card',
             ].map((option, idx) => (
-              <div key={idx} className="group flex items-center gap-2.5 p-3 bg-surface-container-lowest hover:bg-surface-container-high/60 hover:border-secondary/40 hover:-translate-y-0.5 rounded-xs border border-outline-variant/20 transition-all duration-200 cursor-default">
+              <div key={idx} className="group flex items-center gap-2.5 p-3 bg-white hover:bg-surface-container-high/60 hover:border-secondary/40 hover:-translate-y-0.5 rounded-xs border border-[#cbd2de] transition-all duration-200 cursor-default">
                 <span className="material-symbols-outlined text-secondary text-[18px] group-hover:scale-115 transition-transform">check_circle</span>
                 <span className="font-body text-xs text-primary font-medium group-hover:text-secondary transition-colors">{option}</span>
               </div>
@@ -537,22 +537,22 @@ export const PRSeriesDetail: FC = () => {
 
       {/* Custom Software Solutions Callout */}
       <section className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-frame-margin mt-14">
-        <div className="p-6 sm:p-8 bg-surface-container-lowest border-2 border-secondary/30 rounded-xs shadow-xs flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div className="p-6 sm:p-8 bg-gradient-to-b from-white to-[#e6ebf2] text-[#0b1c30] border border-[#cbd2de] rounded-xs shadow-md flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div className="max-w-2xl">
             <div className="flex items-center gap-2 text-secondary text-xs font-bold uppercase tracking-wider mb-2">
               <span className="material-symbols-outlined text-[18px]">code</span>
               Custom Software Solutions
             </div>
-            <h3 className="font-display text-xl sm:text-2xl font-bold text-primary mb-2">
+            <h3 className="font-display text-xl sm:text-2xl font-bold text-[#0b1c30] mb-2">
               Looking for more than standard recorder functionality?
             </h3>
-            <p className="font-body text-xs sm:text-sm text-on-surface-variant leading-relaxed">
+            <p className="font-body text-xs sm:text-sm text-[#44474a] leading-relaxed">
               We offer custom software solutions for paperless recorders to support your specific monitoring, data management and reporting requirements. Explore how our software solutions can help streamline your industrial operations.
             </p>
           </div>
           <Link
             to="/solutions"
-            className="px-6 py-3 bg-secondary hover:bg-secondary-dark text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-xs transition-colors shrink-0 flex items-center gap-2"
+            className="px-6 py-3 bg-secondary hover:bg-[#1d489c] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-sm transition-colors shrink-0 flex items-center gap-2"
           >
             <span>Explore Software Solutions</span>
             <span className="material-symbols-outlined text-[16px]">arrow_forward</span>
@@ -561,151 +561,33 @@ export const PRSeriesDetail: FC = () => {
       </section>
 
 
-      {/* Product Enquiry Section - 3 Color Comparison Copies */}
-      <section className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-frame-margin mt-14 space-y-10">
-        {/* Option 1: Gray Color */}
-        <div className="max-w-4xl mx-auto">
-          <div className="mb-2 flex items-center justify-between">
-            <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-on-surface-variant bg-surface-container px-2.5 py-1 rounded-xs border border-outline-variant/30">
-              Option 1: Gray Color
-            </span>
-          </div>
-          <div className="bg-[#3c4149] text-white border border-[#525862] rounded-xs p-8 sm:p-10 shadow-lg text-center">
-            <span className="material-symbols-outlined text-[#d1d5db] text-4xl mb-3">help_outline</span>
-            <h2 className="font-display text-2xl sm:text-3xl font-bold mb-3">
-              Need Help Selecting the Right Paperless Recorder?
-            </h2>
-            <p className="font-body text-xs sm:text-sm text-white/85 leading-relaxed max-w-2xl mx-auto mb-8">
-              Choosing the right recorder depends on the number of input channels, sensor types, recording requirements and communication interfaces needed for your application. Our team can help you select between the PR10, PR20 and PR30 based on your process requirements.
-            </p>
+      {/* Product Enquiry Section */}
+      <section className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-frame-margin mt-14">
+        <div className="bg-gradient-to-b from-white to-[#e6ebf2] text-[#0b1c30] border border-[#cbd2de] rounded-xs p-8 sm:p-10 shadow-md text-center max-w-4xl mx-auto">
+          <span className="material-symbols-outlined text-secondary text-4xl mb-3">help_outline</span>
+          <h2 className="font-display text-2xl sm:text-3xl font-bold text-[#0b1c30] mb-3">
+            Need Help Selecting the Right Paperless Recorder?
+          </h2>
+          <p className="font-body text-xs sm:text-sm text-[#44474a] leading-relaxed max-w-2xl mx-auto mb-8">
+            Choosing the right recorder depends on the number of input channels, sensor types, recording requirements and communication interfaces needed for your application. Our team can help you select between the PR10, PR20 and PR30 based on your process requirements.
+          </p>
 
-            <div className="flex flex-wrap items-center justify-center gap-4">
-              <button
-                type="button"
-                onClick={() => setIsQuoteOpen(true)}
-                className="px-6 py-3 bg-secondary hover:bg-[#1d489c] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-md transition-colors flex items-center gap-2 cursor-pointer"
-              >
-                <span className="material-symbols-outlined text-[18px]">request_quote</span>
-                Request a Quote
-              </button>
-              <Link
-                to="/contact?company=Theta%20Controls%20and%20Systems%20Private%20Limited&subject=Technical%20Consultation%20-%20BrainChild%20PR%20Series"
-                className="px-6 py-3 bg-[#525863] hover:bg-[#636a76] border border-white/25 text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs transition-colors flex items-center gap-2"
-              >
-                <span className="material-symbols-outlined text-[18px]">support_agent</span>
-                Contact Our Technical Team
-              </Link>
-            </div>
-          </div>
-        </div>
-
-        {/* Option 2: Gray + White Combined Color */}
-        <div className="max-w-4xl mx-auto">
-          <div className="mb-2 flex items-center justify-between">
-            <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-on-surface-variant bg-surface-container px-2.5 py-1 rounded-xs border border-outline-variant/30">
-              Option 2: Gray + White Combined
-            </span>
-          </div>
-          <div className="bg-gradient-to-b from-white to-[#e6ebf2] text-[#0b1c30] border border-[#cbd2de] rounded-xs p-8 sm:p-10 shadow-md text-center">
-            <span className="material-symbols-outlined text-secondary text-4xl mb-3">help_outline</span>
-            <h2 className="font-display text-2xl sm:text-3xl font-bold text-[#0b1c30] mb-3">
-              Need Help Selecting the Right Paperless Recorder?
-            </h2>
-            <p className="font-body text-xs sm:text-sm text-[#44474a] leading-relaxed max-w-2xl mx-auto mb-8">
-              Choosing the right recorder depends on the number of input channels, sensor types, recording requirements and communication interfaces needed for your application. Our team can help you select between the PR10, PR20 and PR30 based on your process requirements.
-            </p>
-
-            <div className="flex flex-wrap items-center justify-center gap-4">
-              <button
-                type="button"
-                onClick={() => setIsQuoteOpen(true)}
-                className="px-6 py-3 bg-secondary hover:bg-[#1d489c] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-sm transition-colors flex items-center gap-2 cursor-pointer"
-              >
-                <span className="material-symbols-outlined text-[18px]">request_quote</span>
-                Request a Quote
-              </button>
-              <Link
-                to="/contact?company=Theta%20Controls%20and%20Systems%20Private%20Limited&subject=Technical%20Consultation%20-%20BrainChild%20PR%20Series"
-                className="px-6 py-3 bg-[#3C4149] hover:bg-[#2d3138] border border-[#3C4149] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-xs transition-colors flex items-center gap-2"
-              >
-                <span className="material-symbols-outlined text-[18px]">support_agent</span>
-                Contact Our Technical Team
-              </Link>
-            </div>
-          </div>
-        </div>
-
-        {/* Option 3: White + Black Combined Color */}
-        <div className="max-w-4xl mx-auto">
-          <div className="mb-2 flex items-center justify-between">
-            <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-on-surface-variant bg-surface-container px-2.5 py-1 rounded-xs border border-outline-variant/30">
-              Option 3: White + Black Combined
-            </span>
-          </div>
-          <div className="bg-white text-[#000101] border border-[#000101]/20 border-t-4 border-t-[#000101] rounded-xs p-8 sm:p-10 shadow-lg text-center">
-            <span className="material-symbols-outlined text-[#000101] text-4xl mb-3">help_outline</span>
-            <h2 className="font-display text-2xl sm:text-3xl font-bold text-[#000101] mb-3">
-              Need Help Selecting the Right Paperless Recorder?
-            </h2>
-            <p className="font-body text-xs sm:text-sm text-[#374151] leading-relaxed max-w-2xl mx-auto mb-8">
-              Choosing the right recorder depends on the number of input channels, sensor types, recording requirements and communication interfaces needed for your application. Our team can help you select between the PR10, PR20 and PR30 based on your process requirements.
-            </p>
-
-            <div className="flex flex-wrap items-center justify-center gap-4">
-              <button
-                type="button"
-                onClick={() => setIsQuoteOpen(true)}
-                className="px-6 py-3 bg-secondary hover:bg-[#1d489c] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-md transition-colors flex items-center gap-2 cursor-pointer"
-              >
-                <span className="material-symbols-outlined text-[18px]">request_quote</span>
-                Request a Quote
-              </button>
-              <Link
-                to="/contact?company=Theta%20Controls%20and%20Systems%20Private%20Limited&subject=Technical%20Consultation%20-%20BrainChild%20PR%20Series"
-                className="px-6 py-3 bg-[#000101] hover:bg-[#1f2428] border border-[#000101] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-sm transition-colors flex items-center gap-2"
-              >
-                <span className="material-symbols-outlined text-[18px]">support_agent</span>
-                Contact Our Technical Team
-              </Link>
-            </div>
-          </div>
-        </div>
-
-        {/* Option 4: Black to White Gradient Color Format (Same Structure) */}
-        <div className="max-w-4xl mx-auto">
-          <div className="mb-2 flex items-center justify-between">
-            <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-on-surface-variant bg-surface-container px-2.5 py-1 rounded-xs border border-outline-variant/30">
-              Option 4: Black to White Gradient Format
-            </span>
-          </div>
-          <div className="bg-white rounded-xs shadow-lg border border-primary/20 overflow-hidden">
-            <div className="bg-gradient-to-r from-[#000101] via-[#3C4149] via-78% to-white text-white p-8 sm:p-10 text-center">
-              <span className="material-symbols-outlined text-secondary-fixed text-4xl mb-3">help_outline</span>
-              <h2 className="font-display text-2xl sm:text-3xl font-bold mb-3">
-                Need Help Selecting the Right Paperless Recorder?
-              </h2>
-              <p className="font-body text-xs sm:text-sm text-white/90 leading-relaxed max-w-xl mx-auto mb-8">
-                Choosing the right recorder depends on the number of input channels, sensor types, recording requirements and communication interfaces needed for your application. Our team can help you select between the PR10, PR20 and PR30 based on your process requirements.
-              </p>
-
-              <div className="flex flex-wrap items-center justify-center gap-4">
-                <button
-                  type="button"
-                  onClick={() => setIsQuoteOpen(true)}
-                  className="px-6 py-3 bg-secondary hover:bg-[#1d489c] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-md transition-colors flex items-center gap-2 cursor-pointer"
-                >
-                  <span className="material-symbols-outlined text-[18px]">request_quote</span>
-                  Request a Quote
-                </button>
-                <Link
-                  to="/contact?company=Theta%20Controls%20and%20Systems%20Private%20Limited&subject=Technical%20Consultation%20-%20BrainChild%20PR%20Series"
-                  className="px-6 py-3 bg-[#3C4149] hover:bg-[#2d3138] border border-white/25 text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-sm transition-colors flex items-center gap-2"
-                >
-                  <span className="material-symbols-outlined text-[18px]">support_agent</span>
-                  Contact Our Technical Team
-                </Link>
-              </div>
-            </div>
+          <div className="flex flex-wrap items-center justify-center gap-4">
+            <button
+              type="button"
+              onClick={() => setIsQuoteOpen(true)}
+              className="px-6 py-3 bg-secondary hover:bg-[#1d489c] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-sm transition-colors flex items-center gap-2 cursor-pointer"
+            >
+              <span className="material-symbols-outlined text-[18px]">request_quote</span>
+              Request a Quote
+            </button>
+            <Link
+              to="/contact?company=Theta%20Controls%20and%20Systems%20Private%20Limited&subject=Technical%20Consultation%20-%20BrainChild%20PR%20Series"
+              className="px-6 py-3 bg-[#3C4149] hover:bg-[#2d3138] border border-[#3C4149] text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs shadow-xs transition-colors flex items-center gap-2"
+            >
+              <span className="material-symbols-outlined text-[18px]">support_agent</span>
+              Contact Our Technical Team
+            </Link>
           </div>
         </div>
       </section>

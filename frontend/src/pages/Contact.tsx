@@ -1,6 +1,5 @@
 import { FC, useState, useEffect } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import thetaLogo from '../assets/images/recorders/theta_logo_card.png';
 import thetaControlsLogo from '../assets/images/companies/theta_controls_pvt_ltd.jpg';
 import thetaNetworkingLogo from '../assets/images/companies/theta_networking_solutions.jpg';
 import thetaControlsSystemsLogo from '../assets/images/companies/theta_controls_systems.jpg';
@@ -20,6 +19,14 @@ interface CompanyRouting {
 }
 
 const THETA_COMPANIES: CompanyRouting[] = [
+  {
+    id: 'i-dont-know',
+    name: 'I Don’t Know',
+    email: 'info@thetacontrols.com',
+    address: 'Unit 1, Electronic Estate, Pune - Satara Road, Pune - 411009, Maharashtra, India.',
+    icon: 'help_outline',
+    logo: thetaGroupLogo,
+  },
   {
     id: 'theta-controls',
     name: 'Theta Controls Private Limited',
@@ -65,28 +72,14 @@ const THETA_COMPANIES: CompanyRouting[] = [
     logo: tmcsLogo,
     link: '/solutions',
   },
-  {
-    id: 'i-dont-know',
-    name: 'I Don’t Know',
-    email: 'info@thetacontrols.com',
-    address: 'Unit 1, Electronic Estate, Pune - Satara Road, Pune - 411009, Maharashtra, India.',
-    icon: 'help_outline',
-    logo: thetaGroupLogo,
-  },
 ];
 
 /**
  * Enterprise Contact Us & Engineering Support page for THETA Group.
- * Implements strict client requirements:
- * - Group wise company name dropdown in contact form with exact required sequence:
- *    1. Theta Controls Private Limited
- *    2. Theta Networking Solutions Private Limited
- *    3. Theta Controls and Systems Private Limited
- *    4. Kontrelek Instruments
- *    5. Theta Measurement and Control Solutions Private Limited
- *    6. I Don’t Know
- * - Dynamic routing display to respective webleads emails and physical Pune addresses.
- * - Group Companies Details panel with 5 group companies + common desk.
+ * Implements "Contact Us Page" Google Doc specifications:
+ * - Group-wise dropdown defaulting to "I Don’t Know", followed by the 5 operating companies
+ * - Dynamic routing to respective webleads emails and physical Pune addresses
+ * - Plant & Corporate Location map tag, Theta Group facility card, and sub-company cards
  */
 export const Contact: FC = () => {
   const [searchParams] = useSearchParams();
@@ -129,8 +122,6 @@ export const Contact: FC = () => {
     }
   }, [companyParam, subjectParam]);
 
-  const selectedEntity = THETA_COMPANIES.find((c) => c.name === formData.selectedCompany) || THETA_COMPANIES[0];
-
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setSubmitting(true);
@@ -162,11 +153,10 @@ export const Contact: FC = () => {
             </span>
           </div>
           <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight mb-3">
-            Contact Us & Engineering Support
+            Contact Us &amp; Engineering Support
           </h1>
           <p className="font-body text-xs sm:text-sm text-white/80 leading-relaxed">
-            Connect directly with THETA Group application engineers and sales desks across Pune. 
-            For technical support, custom instrumentation, tenders, or quotations, reach us through the channels below.
+            Connect directly with THETA Group’s application engineers and sales team in Pune. Reach out below for technical support, custom instrumentation, tenders, or quotations.
           </p>
         </div>
       </section>
@@ -182,27 +172,27 @@ export const Contact: FC = () => {
             href="tel:+912066268600"
             className="p-6 sm:p-7 bg-surface-container-lowest border border-outline-variant/20 hover:border-secondary rounded-xs shadow-xs hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group flex flex-col justify-between relative overflow-hidden"
           >
-            <div className="absolute top-0 right-0 bg-secondary text-white text-[9px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-bl-xs shadow-2xs">
-              Fast Sales Desk
+            <div className="absolute top-0 right-0 bg-secondary text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-bl-xs shadow-2xs">
+              QUICK CONNECT
             </div>
 
             <div>
               <div className="w-12 h-12 rounded-xs bg-secondary/10 group-hover:bg-secondary text-secondary group-hover:text-white flex items-center justify-center transition-colors mb-4 shadow-xs">
                 <span className="material-symbols-outlined text-[26px]">call</span>
               </div>
-              <span className="font-body text-[10px] font-bold text-outline uppercase tracking-wider block mb-1">
-                Direct Phone Hotline
+              <span className="font-body text-[11px] font-bold text-outline uppercase tracking-wider block mb-1">
+                SALES &amp; SUPPORT
               </span>
               <h3 className="font-display text-xl sm:text-2xl font-bold text-primary group-hover:text-secondary transition-colors mb-2">
                 +91-20 66 268 600
               </h3>
-              <p className="font-body text-xs text-on-surface-variant leading-relaxed">
-                Direct connection to technical sales engineers, quotation desk, and project support across all group entities.
+              <p className="font-body text-xs sm:text-sm text-on-surface-variant leading-relaxed">
+                Speak directly with our technical sales engineers for quotations and project support across all group companies.
               </p>
             </div>
 
             <div className="mt-5 pt-3 border-t border-outline-variant/15 flex items-center justify-between text-xs font-bold text-secondary uppercase tracking-wider">
-              <span>Call Sales Desk</span>
+              <span>CALL US</span>
               <span className="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">
                 arrow_forward
               </span>
@@ -215,27 +205,27 @@ export const Contact: FC = () => {
             onClick={(e) => handleSmartEmailClick('info@thetacontrols.com', e)}
             className="p-6 sm:p-7 bg-surface-container-lowest border border-outline-variant/20 hover:border-secondary rounded-xs shadow-xs hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group flex flex-col justify-between relative overflow-hidden cursor-pointer"
           >
-            <div className="absolute top-0 right-0 bg-primary text-white text-[9px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-bl-xs shadow-2xs">
-              Central Desk
+            <div className="absolute top-0 right-0 bg-primary text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-bl-xs shadow-2xs">
+              GENERAL INQUIRIES
             </div>
 
             <div>
               <div className="w-12 h-12 rounded-xs bg-primary/10 group-hover:bg-primary text-primary group-hover:text-white flex items-center justify-center transition-colors mb-4 shadow-xs">
                 <span className="material-symbols-outlined text-[26px]">mail</span>
               </div>
-              <span className="font-body text-[10px] font-bold text-outline uppercase tracking-wider block mb-1">
-                Common Group Email
+              <span className="font-body text-[11px] font-bold text-outline uppercase tracking-wider block mb-1">
+                EMAIL US
               </span>
               <h3 className="font-display text-xl sm:text-2xl font-bold text-primary group-hover:text-secondary transition-colors mb-2 truncate">
                 info@thetacontrols.com
               </h3>
-              <p className="font-body text-xs text-on-surface-variant leading-relaxed">
-                General inquiries, tenders, and multi-division proposals are routed automatically to designated desks.
+              <p className="font-body text-xs sm:text-sm text-on-surface-variant leading-relaxed">
+                Send us your general inquiries, tenders, or multi-division proposals, and we’ll route them to the right team.
               </p>
             </div>
 
             <div className="mt-5 pt-3 border-t border-outline-variant/15 flex items-center justify-between text-xs font-bold text-secondary uppercase tracking-wider">
-              <span>Send Email</span>
+              <span>SEND EMAIL</span>
               <span className="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">
                 arrow_forward
               </span>
@@ -248,22 +238,24 @@ export const Contact: FC = () => {
               <div className="w-12 h-12 rounded-xs bg-surface-container text-primary flex items-center justify-center mb-4 shadow-xs">
                 <span className="material-symbols-outlined text-[26px]">location_on</span>
               </div>
-              <span className="font-body text-[10px] font-bold text-outline uppercase tracking-wider block mb-1">
-                Pune HQ & Manufacturing Plants
+              <span className="font-body text-[11px] font-bold text-outline uppercase tracking-wider block mb-1">
+                HEAD OFFICE &amp; MANUFACTURING PLANT
               </span>
               <h3 className="font-display text-lg sm:text-xl font-bold text-primary mb-2">
-                Electronic Estate, Pune
+                Electronic Estate Pune
               </h3>
-              <p className="font-body text-xs text-on-surface-variant leading-relaxed">
+              <p className="font-body text-xs sm:text-sm text-on-surface-variant leading-relaxed">
                 Unit 1, Electronic Estate, Pune - Satara Road, Pune - 411009, Maharashtra, India.
               </p>
             </div>
 
-            <div className="mt-5 pt-3 border-t border-outline-variant/15 flex items-start gap-2 text-[11px] text-outline font-medium">
-              <span className="material-symbols-outlined text-secondary text-[16px] shrink-0 mt-0.5">schedule</span>
-              <div className="leading-relaxed">
-                <div>Monday – Friday: 9:00 AM – 6:15 PM IST</div>
-                <div>Saturday: 9:00 AM – 6:15 PM IST (Closed on 1st &amp; 3rd Saturdays)</div>
+            <div className="mt-5 pt-3 border-t border-outline-variant/15">
+              <div className="inline-flex items-start gap-1.5 text-xs text-secondary font-medium bg-secondary/10 px-2.5 py-2 rounded-2xs w-full">
+                <span className="material-symbols-outlined text-[16px] shrink-0 mt-0.5">schedule</span>
+                <div className="leading-snug">
+                  <div>Monday – Friday: 9:00 AM – 6:15 PM IST</div>
+                  <div>Saturday: 9:00 AM – 5:45 PM IST (Closed on 1st &amp; 3rd Saturdays)</div>
+                </div>
               </div>
             </div>
           </div>
@@ -284,7 +276,7 @@ export const Contact: FC = () => {
                   Technical Inquiry / RFQ Form
                 </h2>
                 <p className="font-body text-xs text-on-surface-variant mt-0.5">
-                  Select your desired company division. Our engineers will respond within 24 business hours.
+                  Select the relevant group company below. Our engineers will get back to you within 24 business hours.
                 </p>
               </div>
               <div className="flex items-center gap-2 text-xs font-bold text-secondary uppercase tracking-wider shrink-0">
@@ -374,10 +366,10 @@ export const Contact: FC = () => {
                   />
                 </div>
 
-                {/* 4. Group-Wise Company Name Dropdown (STRICT SEQUENCE ALL OVER THE SITE) */}
+                {/* 4. Group-Wise Company Name Dropdown (Default: "I Don’t Know") */}
                 <div>
                   <label className="block font-body text-[11px] font-bold text-outline uppercase tracking-wider mb-1">
-                    Group-Wise Company Name *
+                    SELECT GROUP COMPANY *
                   </label>
                   <select
                     value={formData.selectedCompany}
@@ -434,17 +426,8 @@ export const Contact: FC = () => {
               <div className="p-3.5 bg-surface-container-low border-b border-outline-variant/15 flex items-center justify-between">
                 <div className="flex items-center gap-2 text-xs font-bold text-primary font-display">
                   <span className="material-symbols-outlined text-secondary text-[18px]">location_on</span>
-                  <span>Plant & Corporate Location</span>
+                  <span>Plant &amp; Corporate Location</span>
                 </div>
-                <a
-                  href="https://maps.app.goo.gl/1DfGK2ze3hKxDLUu5"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-[11px] text-secondary hover:text-primary font-bold flex items-center gap-1 hover:underline transition-colors"
-                >
-                  <span>Open in Google Maps</span>
-                  <span className="material-symbols-outlined text-[14px]">open_in_new</span>
-                </a>
               </div>
               <div className="h-64 sm:h-72 w-full relative">
                 <iframe
@@ -474,7 +457,7 @@ export const Contact: FC = () => {
                     </div>
                   </div>
                   <span className="text-[10px] font-bold uppercase tracking-wider text-secondary shrink-0 flex items-center gap-0.5">
-                    <span>Map Tag</span>
+                    <span>Open in Maps</span>
                     <span className="material-symbols-outlined text-[13px]">open_in_new</span>
                   </span>
                 </a>
@@ -485,25 +468,18 @@ export const Contact: FC = () => {
             <div className="bg-surface-container-lowest border border-outline-variant/20 rounded-xs p-4 sm:p-5 shadow-xs flex items-center gap-4">
               <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-xs bg-white border border-outline-variant/20 p-2.5 flex items-center justify-center shrink-0 shadow-2xs">
                 <img
-                  src={thetaLogo}
-                  alt="THETA Controls Logo"
+                  src={thetaGroupLogo}
+                  alt="Theta Group Logo"
                   className="w-full h-auto max-h-full object-contain"
                 />
               </div>
               <div>
                 <h4 className="font-display text-sm sm:text-base font-bold text-primary mb-1">
-                  THETA Manufacturing & Integration Plant
+                  Manufacturing &amp; Testing Facility
                 </h4>
-                <p className="font-body text-xs text-on-surface-variant mb-2">
-                  7,600 sq.ft precision manufacturing and testing facility at Electronic Estate, Pune.
+                <p className="font-body text-xs sm:text-sm text-on-surface-variant leading-relaxed">
+                  A 7,600 sq. ft. precision manufacturing and testing facility in Electronic Estate, Pune.
                 </p>
-                <div className="inline-flex items-start gap-1.5 text-[11px] text-secondary font-medium bg-secondary/10 px-2.5 py-1.5 rounded-2xs">
-                  <span className="material-symbols-outlined text-[14px] shrink-0 mt-0.5">schedule</span>
-                  <div className="leading-snug">
-                    <div>Monday – Friday: 9:00 AM – 6:15 PM IST</div>
-                    <div>Saturday: 9:00 AM – 6:15 PM IST (Closed on 1st &amp; 3rd Saturdays)</div>
-                  </div>
-                </div>
               </div>
             </div>
 
@@ -514,17 +490,22 @@ export const Contact: FC = () => {
         {/* THETA GROUP SUB-COMPANIES - LARGER HORIZONTAL CARDS WITH LOGOS */}
         <div className="mt-10 sm:mt-12 bg-surface-container-lowest border border-outline-variant/20 rounded-xs p-6 sm:p-8 shadow-xs">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-4 mb-6 border-b border-outline-variant/15 gap-2">
-            <h3 className="font-display text-lg sm:text-xl font-bold text-primary flex items-center gap-2.5">
-              <span className="material-symbols-outlined text-secondary text-[24px]">corporate_fare</span>
-              <span>Theta Group Sub-Companies</span>
-            </h3>
+            <div>
+              <h3 className="font-display text-lg sm:text-xl font-bold text-primary flex items-center gap-2.5">
+                <span className="material-symbols-outlined text-secondary text-[24px]">corporate_fare</span>
+                <span>Theta Group</span>
+              </h3>
+              <p className="font-body text-xs text-on-surface-variant mt-1">
+                Webleads emails for respective sub companies and contact details
+              </p>
+            </div>
             <span className="text-xs font-bold text-outline uppercase tracking-wider bg-surface-container-low px-3 py-1 rounded-2xs border border-outline-variant/20 self-start sm:self-auto">
               5 Operating Companies
             </span>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
-            {THETA_COMPANIES.slice(0, 5).map((comp) => (
+            {THETA_COMPANIES.filter((c) => c.id !== 'i-dont-know').map((comp) => (
               <div
                 key={comp.id}
                 className="p-5 sm:p-6 bg-surface-container-low border border-outline-variant/25 hover:border-secondary hover:shadow-md rounded-xs flex flex-col justify-between gap-4 transition-all duration-200 min-h-[270px]"
@@ -588,10 +569,10 @@ export const Contact: FC = () => {
                 </div>
 
                 <h4 className="font-display text-sm sm:text-base font-bold text-primary leading-snug mb-1">
-                  Theta Group Central Desk
+                  Theta Group
                 </h4>
                 <p className="text-[11px] text-outline mb-2.5">
-                  General inquiries, corporate matters &amp; partnerships
+                  Common email address &amp; general inquiries
                 </p>
 
                 <div className="text-xs text-on-surface-variant flex items-start gap-2 leading-relaxed">
