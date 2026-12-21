@@ -362,24 +362,24 @@ export const PRSeriesDetail: FC = () => {
         <div className="overflow-x-auto bg-surface-container-lowest border border-slate-400/75 rounded-xs shadow-xs">
           <table className="w-full text-left border-collapse font-body text-xs">
             <thead>
-              <tr className="bg-surface-container border-b border-slate-400/75 divide-x divide-slate-300 text-primary uppercase tracking-wider font-bold text-[11px]">
+              <tr className="bg-surface-container border-b border-slate-400/75 divide-x divide-slate-300 text-primary uppercase tracking-wider font-bold text-sm sm:text-base">
                 <th className="p-4 sm:p-5 w-1/4">Specification</th>
                 <th className={`p-4 sm:p-5 w-1/4 ${activeModelTab !== 'all' && activeModelTab !== 'PR10' ? 'opacity-40' : ''}`}>
-                  <div className="flex items-center justify-between">
+                  <div className="flex items-center justify-between gap-2">
                     <span>PR10</span>
-                    <span className="text-[10px] bg-secondary/15 text-secondary px-2 py-0.5 rounded-full font-semibold">Compact</span>
+                    <span className="text-[11px] bg-secondary/15 text-secondary px-2.5 py-0.5 rounded-full font-semibold">Compact</span>
                   </div>
                 </th>
                 <th className={`p-4 sm:p-5 w-1/4 ${activeModelTab !== 'all' && activeModelTab !== 'PR20' ? 'opacity-40' : ''}`}>
-                  <div className="flex items-center justify-between">
+                  <div className="flex items-center justify-between gap-2">
                     <span>PR20</span>
-                    <span className="text-[10px] bg-secondary/15 text-secondary px-2 py-0.5 rounded-full font-semibold">Mid-Range</span>
+                    <span className="text-[11px] bg-secondary/15 text-secondary px-2.5 py-0.5 rounded-full font-semibold">Mid-Range</span>
                   </div>
                 </th>
                 <th className={`p-4 sm:p-5 w-1/4 ${activeModelTab !== 'all' && activeModelTab !== 'PR30' ? 'opacity-40' : ''}`}>
-                  <div className="flex items-center justify-between">
+                  <div className="flex items-center justify-between gap-2">
                     <span>PR30</span>
-                    <span className="text-[10px] bg-secondary/15 text-secondary px-2 py-0.5 rounded-full font-semibold">Enterprise</span>
+                    <span className="text-[11px] bg-secondary/15 text-secondary px-2.5 py-0.5 rounded-full font-semibold">Enterprise</span>
                   </div>
                 </th>
               </tr>
