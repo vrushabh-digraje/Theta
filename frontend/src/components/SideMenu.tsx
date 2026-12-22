@@ -344,7 +344,7 @@ export const SideMenu: React.FC = () => {
                 className="group flex items-center gap-3 text-on-surface-variant/80 font-body text-[11px] font-semibold tracking-widest uppercase hover:text-secondary transition-colors"
               >
                 <span className="material-symbols-outlined text-[16px] text-on-surface-variant/60 group-hover:text-secondary shrink-0">settings_suggest</span>
-                Theta Controls Private Limited
+                Theta Controls Pvt Ltd
               </Link>
               <Link 
                 to="/industrial-networking" 
@@ -352,7 +352,7 @@ export const SideMenu: React.FC = () => {
                 className="group flex items-center gap-3 text-on-surface-variant/80 font-body text-[11px] font-semibold tracking-widest uppercase hover:text-secondary transition-colors"
               >
                 <span className="material-symbols-outlined text-[16px] text-on-surface-variant/60 group-hover:text-secondary shrink-0">hub</span>
-                Theta Networking Solutions Private Limited
+                Theta Networking Solutions Pvt Ltd
               </Link>
               <Link 
                 to="/industrial-automation" 
@@ -360,7 +360,7 @@ export const SideMenu: React.FC = () => {
                 className="group flex items-center gap-3 text-on-surface-variant/80 font-body text-[11px] font-semibold tracking-widest uppercase hover:text-secondary transition-colors"
               >
                 <span className="material-symbols-outlined text-[16px] text-on-surface-variant/60 group-hover:text-secondary shrink-0">domain</span>
-                Theta Controls and Systems Private Limited
+                Theta Controls and Systems Pvt Ltd
               </Link>
               <Link 
                 to="/products" 
@@ -376,7 +376,7 @@ export const SideMenu: React.FC = () => {
                 className="group flex items-center gap-3 text-on-surface-variant/80 font-body text-[11px] font-semibold tracking-widest uppercase hover:text-secondary transition-colors"
               >
                 <span className="material-symbols-outlined text-[16px] text-on-surface-variant/60 group-hover:text-secondary shrink-0">precision_manufacturing</span>
-                Theta Measurement and Control Solutions Private Limited
+                Theta Measurement and Control Solutions Pvt Ltd
               </Link>
             </div>
           </div>

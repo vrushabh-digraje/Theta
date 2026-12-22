@@ -111,17 +111,17 @@ export const Footer: FC = () => {
               <ul className="space-y-3 font-body text-sm text-on-surface-variant">
                 <li>
                   <Link to="/defence-systems" className="hover:text-secondary transition-colors block text-sm leading-snug">
-                    Theta Controls Private Limited
+                    Theta Controls Pvt Ltd
                   </Link>
                 </li>
                 <li>
                   <Link to="/industrial-networking" className="hover:text-secondary transition-colors block text-sm leading-snug">
-                    Theta Networking Solutions Private Limited
+                    Theta Networking Solutions Pvt Ltd
                   </Link>
                 </li>
                 <li>
                   <Link to="/industrial-automation" className="hover:text-secondary transition-colors block text-sm leading-snug">
-                    Theta Controls and Systems Private Limited
+                    Theta Controls and Systems Pvt Ltd
                   </Link>
                 </li>
                 <li>
@@ -131,7 +131,7 @@ export const Footer: FC = () => {
                 </li>
                 <li>
                   <Link to="/system-integration" className="hover:text-secondary transition-colors block text-sm leading-snug">
-                    Theta Measurement and Control Solutions Private Limited
+                    Theta Measurement and Control Solutions Pvt Ltd
                   </Link>
                 </li>
               </ul>
@@ -176,7 +176,7 @@ export const Footer: FC = () => {
         {/* Bottom Legal & Copyright Bar */}
         <div className="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-outline font-body text-xs">
           <p className="select-none text-center sm:text-left">
-            © 2026 THETA CONTROLS & SYSTEMS PVT. LTD. ALL RIGHTS RESERVED.
+            © 2026 THETA GROUP. ALL RIGHTS RESERVED.
           </p>
 
           <div className="flex items-center gap-6">

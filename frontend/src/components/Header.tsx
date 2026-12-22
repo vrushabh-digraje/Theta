@@ -32,19 +32,19 @@ const solutions: ProductItem[] = [
 
 const groupCompanies = [
   {
-    name: 'Theta Controls Private Limited',
+    name: 'Theta Controls Pvt Ltd',
     tagline: 'Defence Electronics, IoT & Instrumentation',
     link: '/defence-systems',
     icon: 'settings_suggest',
   },
   {
-    name: 'Theta Networking Solutions Private Limited',
+    name: 'Theta Networking Solutions Pvt Ltd',
     tagline: 'Industrial Ethernet Switches & Networking',
     link: '/industrial-networking',
     icon: 'hub',
   },
   {
-    name: 'Theta Controls and Systems Private Limited',
+    name: 'Theta Controls and Systems Pvt Ltd',
     tagline: 'Process Controls & Industrial Automation',
     link: '/industrial-automation',
     icon: 'domain',
@@ -56,7 +56,7 @@ const groupCompanies = [
     icon: 'speed',
   },
   {
-    name: 'Theta Measurement and Control Solutions Private Limited',
+    name: 'Theta Measurement and Control Solutions Pvt Ltd',
     tagline: 'NI Alliance Partner, ATE & DAQ Systems',
     link: '/system-integration',
     icon: 'precision_manufacturing',
