@@ -133,15 +133,6 @@ export const IndustrialAutomation: FC = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             {/* Hero Copy & Primary CTAs */}
             <div className="lg:col-span-6 space-y-5">
-              <div className="inline-flex items-center gap-2 bg-secondary/20 border border-secondary/40 px-3.5 py-1 rounded-full backdrop-blur-xs">
-                <span className="material-symbols-outlined text-secondary text-[16px]">
-                  precision_manufacturing
-                </span>
-                <span className="font-body text-[11px] font-bold text-secondary uppercase tracking-widest">
-                  Theta Controls &amp; Systems Private Limited
-                </span>
-              </div>
-
               <h1 className="font-display text-3xl sm:text-5xl lg:text-[54px] font-bold tracking-tight leading-[1.08]">
                 Theta Controls &amp; Systems
               </h1>
