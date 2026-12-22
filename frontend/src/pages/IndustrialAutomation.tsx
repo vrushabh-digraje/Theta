@@ -4,11 +4,12 @@ import { handleSmartEmailClick } from '../utils/email';
 import { ProductQuoteModal } from '../components/ProductQuoteModal';
 
 // Hardware & Solution Imagery
-import bannerHeroImg from '../assets/images/hero_PAut1.jpg';
-import prSeriesImg from '../assets/images/recorders/pr_series_banner.jpg';
-import thplrSeriesImg from '../assets/images/recorders/th_plr_series_banner.jpg';
-import aeroPrImg from '../assets/images/recorders/aerospace_pr_banner.jpg';
-import softwareArchImg from '../assets/images/feature_architecture.jpg';
+import bannerHeroImg from '../assets/images/tcspl/tcspl_banner.png';
+import cardPaperlessImg from '../assets/images/tcspl/card_1_paperless_recorder.png';
+import cardPowerRegulatorImg from '../assets/images/tcspl/card_2_power_regulators.png';
+import cardPidControllerImg from '../assets/images/tcspl/card_3_pid_controllers.png';
+import cardAerospaceImg from '../assets/images/tcspl/card_4_aerospace_recorder.png';
+import cardSoftwareImg from '../assets/images/tcspl/card_5_software_solutions.png';
 import thetaLogoCard from '../assets/images/recorders/theta_logo_card.png';
 
 interface ProductSolutionCard {
@@ -34,7 +35,7 @@ const PRODUCT_SOLUTIONS: ProductSolutionCard[] = [
     boldSummary: 'Monitor, record and manage your process data.',
     link: '/products?product=paperless-recorders',
     linkText: 'Explore Paperless Recorders →',
-    image: prSeriesImg,
+    image: cardPaperlessImg,
     imageAlt: 'Paperless Recorders - PR Series and TH-PLR Series',
   },
   {
@@ -45,7 +46,7 @@ const PRODUCT_SOLUTIONS: ProductSolutionCard[] = [
     boldSummary: 'Flexible power control solutions for industrial applications.',
     link: '/products?product=power-controllers',
     linkText: 'Explore Power Regulators →',
-    image: bannerHeroImg,
+    image: cardPowerRegulatorImg,
     imageAlt: 'Theta Controls & Systems TH-PRG-3Z Power Regulators',
     imageClassName: 'object-center',
   },
@@ -57,7 +58,7 @@ const PRODUCT_SOLUTIONS: ProductSolutionCard[] = [
     boldSummary: 'Reliable process monitoring and control.',
     link: '/products?product=pid-profile-controllers',
     linkText: 'Explore PID Controllers →',
-    image: thplrSeriesImg,
+    image: cardPidControllerImg,
     imageAlt: 'PID and Multi-Loop Process Controllers',
   },
   {
@@ -68,7 +69,7 @@ const PRODUCT_SOLUTIONS: ProductSolutionCard[] = [
     boldSummary: 'Specialised recording and monitoring solutions for aerospace applications.',
     link: '/products/paperless-recorders/aerospace-pr-2-0',
     linkText: 'Explore Aerospace Solutions →',
-    image: aeroPrImg,
+    image: cardAerospaceImg,
     imageAlt: 'Aerospace PR 2.0 Recording and Monitoring Solutions',
   },
   {
@@ -81,7 +82,7 @@ const PRODUCT_SOLUTIONS: ProductSolutionCard[] = [
       'Explore software solutions for data acquisition, instrument communication, system monitoring and seamless hardware integration.',
     link: '/solutions',
     linkText: 'Explore Software Solutions →',
-    image: softwareArchImg,
+    image: cardSoftwareImg,
     imageAlt: 'Connected Industrial Software & Data Acquisition Architecture',
   },
 ];
@@ -97,9 +98,6 @@ const PRODUCT_SOLUTIONS: ProductSolutionCard[] = [
  */
 export const IndustrialAutomation: FC = () => {
   const [modalMode, setModalMode] = useState<'info' | 'contact' | null>(null);
-
-  const primaryCards = PRODUCT_SOLUTIONS.slice(0, 4);
-  const softwareCard = PRODUCT_SOLUTIONS[4];
 
   return (
     <div className="w-full pb-20">
@@ -174,11 +172,11 @@ export const IndustrialAutomation: FC = () => {
 
             {/* Hero Hardware Visual Showcase */}
             <div className="lg:col-span-6">
-              <div className="rounded-xs overflow-hidden border border-white/15 bg-black/40 shadow-2xl">
+              <div className="rounded-xs overflow-hidden border border-white/15 bg-[#cde0ec] shadow-2xl">
                 <img
                   src={bannerHeroImg}
                   alt="Theta Controls & Systems Process Automation & Power Control Instrumentation"
-                  className="w-full h-64 sm:h-80 lg:h-[340px] object-cover object-center"
+                  className="w-full h-auto object-contain block"
                 />
               </div>
             </div>
@@ -205,21 +203,31 @@ export const IndustrialAutomation: FC = () => {
           </p>
         </div>
 
-        {/* 2-Column Visual Category Grid (Cards 1-4) + Wide Featured Card (Card 5) */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 max-w-6xl mx-auto">
-          {primaryCards.map((item) => (
+        {/* Balanced 2-Column Visual Category Grid (All 5 Cards Uniform Height) */}
+        <div className="flex flex-wrap justify-center gap-6 sm:gap-8 max-w-6xl mx-auto">
+          {PRODUCT_SOLUTIONS.map((item) => (
             <Link
               key={item.id}
               to={item.link}
-              className="group bg-surface-container-lowest border border-outline-variant/25 hover:border-secondary rounded-xs shadow-xs hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col justify-between"
+              className="w-full md:w-[calc(50%-16px)] group bg-surface-container-lowest border border-outline-variant/25 hover:border-secondary rounded-xs shadow-xs hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col justify-between"
             >
-              <div className="h-56 sm:h-64 overflow-hidden bg-surface-container relative">
+              <div
+                className="h-64 sm:h-72 overflow-hidden relative shrink-0"
+                style={{
+                  background: 'radial-gradient(ellipse at center, #dfebf5 0%, #cfe2f0 58%, #c6dceb 100%)',
+                }}
+              >
                 <img
                   src={item.image}
                   alt={item.imageAlt}
-                  className={`w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ${
+                  className={`w-full h-full object-contain group-hover:scale-105 transition-transform duration-500 ${
                     item.imageClassName || ''
                   }`}
+                  style={{
+                    maskImage: 'linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%)',
+                    WebkitMaskImage:
+                      'linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%)',
+                  }}
                 />
                 <div className="absolute top-3 left-3 bg-primary/90 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-2xs backdrop-blur-xs">
                   {item.number}
@@ -234,55 +242,22 @@ export const IndustrialAutomation: FC = () => {
                   <h3 className="font-display text-xl sm:text-2xl font-bold text-primary group-hover:text-secondary transition-colors mb-2">
                     {item.title}
                   </h3>
-                  <p className="font-body text-sm font-semibold text-on-surface leading-relaxed mb-5">
+                  <p className="font-body text-sm font-semibold text-on-surface leading-relaxed mb-2">
                     {item.boldSummary}
                   </p>
+                  {item.extraDescription && (
+                    <p className="font-body text-xs sm:text-sm text-on-surface-variant leading-relaxed mb-4">
+                      {item.extraDescription}
+                    </p>
+                  )}
                 </div>
 
-                <span className="inline-flex items-center gap-1.5 font-body text-xs font-bold text-secondary uppercase tracking-wider group-hover:translate-x-1 transition-transform">
+                <span className="inline-flex items-center gap-1.5 pt-3 font-body text-xs font-bold text-secondary uppercase tracking-wider group-hover:translate-x-1 transition-transform">
                   {item.linkText}
                 </span>
               </div>
             </Link>
           ))}
-
-          {/* Item 5: Software Solutions (Wide Horizontal Visual Card) */}
-          <Link
-            to={softwareCard.link}
-            className="md:col-span-2 group bg-surface-container-lowest border border-outline-variant/25 hover:border-secondary rounded-xs shadow-xs hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col md:flex-row"
-          >
-            <div className="md:w-[44%] h-56 md:h-auto min-h-[240px] overflow-hidden bg-surface-container relative shrink-0">
-              <img
-                src={softwareCard.image}
-                alt={softwareCard.imageAlt}
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-              />
-              <div className="absolute top-3 left-3 bg-primary/90 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-2xs backdrop-blur-xs">
-                {softwareCard.number}
-              </div>
-            </div>
-
-            <div className="p-6 sm:p-8 flex flex-col justify-center flex-1">
-              <span className="font-body text-xs font-semibold text-secondary block mb-1">
-                {softwareCard.subtitleTag}
-              </span>
-              <h3 className="font-display text-xl sm:text-2xl font-bold text-primary group-hover:text-secondary transition-colors mb-2">
-                {softwareCard.title}
-              </h3>
-              <p className="font-body text-sm font-semibold text-on-surface leading-relaxed mb-2">
-                {softwareCard.boldSummary}
-              </p>
-              {softwareCard.extraDescription && (
-                <p className="font-body text-xs sm:text-sm text-on-surface-variant leading-relaxed mb-6">
-                  {softwareCard.extraDescription}
-                </p>
-              )}
-
-              <span className="inline-flex items-center gap-1.5 font-body text-xs font-bold text-secondary uppercase tracking-wider group-hover:translate-x-1 transition-transform">
-                {softwareCard.linkText}
-              </span>
-            </div>
-          </Link>
         </div>
       </section>
 
@@ -359,7 +334,7 @@ export const IndustrialAutomation: FC = () => {
                   location_on
                 </span>
                 <span className="leading-snug">
-                  4TH Floor, Plot no 37, Devi House, CTS NO 1576, Shivaji Nagar, Pune, Maharashtra, 411005.
+                  4<sup>th</sup> Floor, Devi House, Plot no 37, CTS NO 1576, Shivaji Nagar, Pune, Maharashtra, 411005.
                 </span>
               </div>
             </div>

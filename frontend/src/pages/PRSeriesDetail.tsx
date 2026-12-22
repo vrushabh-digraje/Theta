@@ -5,7 +5,6 @@ import brainchildLogo from '../assets/images/principals/brainchild.png';
 import { ProductQuoteModal } from '../components/ProductQuoteModal';
 
 export const PRSeriesDetail: FC = () => {
-  const [activeModelTab, setActiveModelTab] = useState<'all' | 'PR10' | 'PR20' | 'PR30'>('all');
   const [isQuoteOpen, setIsQuoteOpen] = useState(false);
 
   return (
@@ -339,23 +338,6 @@ export const PRSeriesDetail: FC = () => {
               The PR Series is available in three models, each offering a different display size and input capacity.
             </p>
           </div>
-
-          {/* Filter Pills */}
-          <div className="flex items-center gap-1.5 bg-surface-container p-1 rounded-xs border border-outline-variant/20">
-            {(['all', 'PR10', 'PR20', 'PR30'] as const).map((tab) => (
-              <button
-                key={tab}
-                onClick={() => setActiveModelTab(tab)}
-                className={`px-3 py-1 font-body text-xs font-bold uppercase tracking-wider rounded-xs transition-colors cursor-pointer ${
-                  activeModelTab === tab
-                    ? 'bg-secondary text-white shadow-xs'
-                    : 'text-on-surface-variant hover:text-primary'
-                }`}
-              >
-                {tab === 'all' ? 'All Models' : tab}
-              </button>
-            ))}
-          </div>
         </div>
 
         {/* Responsive Table Container */}
@@ -364,19 +346,19 @@ export const PRSeriesDetail: FC = () => {
             <thead>
               <tr className="bg-surface-container border-b border-slate-400/75 divide-x divide-slate-300 text-primary uppercase tracking-wider font-bold text-sm sm:text-base">
                 <th className="p-4 sm:p-5 w-1/4">Specification</th>
-                <th className={`p-4 sm:p-5 w-1/4 ${activeModelTab !== 'all' && activeModelTab !== 'PR10' ? 'opacity-40' : ''}`}>
+                <th className="p-4 sm:p-5 w-1/4">
                   <div className="flex items-center justify-between gap-2">
                     <span>PR10</span>
                     <span className="text-[11px] bg-secondary/15 text-secondary px-2.5 py-0.5 rounded-full font-semibold">Compact</span>
                   </div>
                 </th>
-                <th className={`p-4 sm:p-5 w-1/4 ${activeModelTab !== 'all' && activeModelTab !== 'PR20' ? 'opacity-40' : ''}`}>
+                <th className="p-4 sm:p-5 w-1/4">
                   <div className="flex items-center justify-between gap-2">
                     <span>PR20</span>
                     <span className="text-[11px] bg-secondary/15 text-secondary px-2.5 py-0.5 rounded-full font-semibold">Mid-Range</span>
                   </div>
                 </th>
-                <th className={`p-4 sm:p-5 w-1/4 ${activeModelTab !== 'all' && activeModelTab !== 'PR30' ? 'opacity-40' : ''}`}>
+                <th className="p-4 sm:p-5 w-1/4">
                   <div className="flex items-center justify-between gap-2">
                     <span>PR30</span>
                     <span className="text-[11px] bg-secondary/15 text-secondary px-2.5 py-0.5 rounded-full font-semibold">Enterprise</span>
@@ -384,66 +366,66 @@ export const PRSeriesDetail: FC = () => {
                 </th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-slate-300 text-on-surface-variant">
+            <tbody className="divide-y divide-slate-300 text-primary">
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Display</td>
-                <td className={`p-4 sm:p-5 font-medium ${activeModelTab === 'PR10' ? 'bg-secondary/[0.04] font-semibold text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'PR10' ? 'opacity-40' : ''}`}>4.3-inch TFT</td>
-                <td className={`p-4 sm:p-5 font-medium ${activeModelTab === 'PR20' ? 'bg-secondary/[0.04] font-semibold text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'PR20' ? 'opacity-40' : ''}`}>5.6-inch TFT</td>
-                <td className={`p-4 sm:p-5 font-medium ${activeModelTab === 'PR30' ? 'bg-secondary/[0.04] font-semibold text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'PR30' ? 'opacity-40' : ''}`}>12.1-inch TFT</td>
+                <td className="p-4 sm:p-5 font-medium text-primary">4.3-inch TFT</td>
+                <td className="p-4 sm:p-5 font-medium text-primary">5.6-inch TFT</td>
+                <td className="p-4 sm:p-5 font-medium text-primary">12.1-inch TFT</td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Display Resolution</td>
-                <td className={`p-4 sm:p-5 ${activeModelTab === 'PR10' ? 'bg-secondary/[0.04] font-medium text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'PR10' ? 'opacity-40' : ''}`}>640 × 480</td>
-                <td className={`p-4 sm:p-5 ${activeModelTab === 'PR20' ? 'bg-secondary/[0.04] font-medium text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'PR20' ? 'opacity-40' : ''}`}>640 × 480</td>
-                <td className={`p-4 sm:p-5 ${activeModelTab === 'PR30' ? 'bg-secondary/[0.04] font-medium text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'PR30' ? 'opacity-40' : ''}`}>1024 × 768</td>
+                <td className="p-4 sm:p-5 font-medium text-primary">640 × 480</td>
+                <td className="p-4 sm:p-5 font-medium text-primary">640 × 480</td>
+                <td className="p-4 sm:p-5 font-medium text-primary">1024 × 768</td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Analog Input Channels</td>
-                <td className={`p-4 sm:p-5 font-semibold text-secondary ${activeModelTab === 'PR10' ? 'bg-secondary/[0.06] font-bold' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'PR10' ? 'opacity-40' : ''}`}>Up to 6</td>
-                <td className={`p-4 sm:p-5 font-semibold text-secondary ${activeModelTab === 'PR20' ? 'bg-secondary/[0.06] font-bold' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'PR20' ? 'opacity-40' : ''}`}>Up to 24</td>
-                <td className={`p-4 sm:p-5 font-semibold text-secondary ${activeModelTab === 'PR30' ? 'bg-secondary/[0.06] font-bold' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'PR30' ? 'opacity-40' : ''}`}>Up to 48</td>
+                <td className="p-4 sm:p-5 font-medium text-primary">Up to 6</td>
+                <td className="p-4 sm:p-5 font-medium text-primary">Up to 24</td>
+                <td className="p-4 sm:p-5 font-medium text-primary">Up to 48</td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Input Types</td>
-                <td colSpan={3} className="p-4 sm:p-5 text-primary font-medium text-center">
+                <td colSpan={3} className="p-4 sm:p-5 font-medium text-primary text-center">
                   Universal: Thermocouples (TC), RTDs (Pt100), Current (mA), Voltage (V), Millivolt (mV)
                 </td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Fastest Recording Interval</td>
-                <td colSpan={3} className="p-4 sm:p-5 text-primary font-bold text-center">
+                <td colSpan={3} className="p-4 sm:p-5 font-medium text-primary text-center">
                   100 ms per dot
                 </td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Internal Flash Memory</td>
-                <td colSpan={3} className="p-4 sm:p-5 text-center">
+                <td colSpan={3} className="p-4 sm:p-5 font-medium text-primary text-center">
                   256 MB onboard flash
                 </td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Ethernet</td>
-                <td colSpan={3} className="p-4 sm:p-5 text-primary font-medium text-center">
+                <td colSpan={3} className="p-4 sm:p-5 font-medium text-primary text-center">
                   Yes (Standard Modbus TCP & Web access)
                 </td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">USB Connectivity</td>
-                <td colSpan={3} className="p-4 sm:p-5 text-center">
+                <td colSpan={3} className="p-4 sm:p-5 font-medium text-primary text-center">
                   2 Host ports (Data dump & firmware updates)
                 </td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Front Protection</td>
-                <td colSpan={3} className="p-4 sm:p-5 text-center">
+                <td colSpan={3} className="p-4 sm:p-5 font-medium text-primary text-center">
                   IP65 water and dust tight front fascia
                 </td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Panel Mounting (Cut-out)</td>
-                <td className={`p-4 sm:p-5 ${activeModelTab === 'PR10' ? 'bg-secondary/[0.04] font-medium text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'PR10' ? 'opacity-40' : ''}`}>144 × 144 mm</td>
-                <td className={`p-4 sm:p-5 ${activeModelTab === 'PR20' ? 'bg-secondary/[0.04] font-medium text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'PR20' ? 'opacity-40' : ''}`}>144 × 144 mm</td>
-                <td className={`p-4 sm:p-5 ${activeModelTab === 'PR30' ? 'bg-secondary/[0.04] font-medium text-primary' : ''} ${activeModelTab !== 'all' && activeModelTab !== 'PR30' ? 'opacity-40' : ''}`}>288 × 288 mm</td>
+                <td className="p-4 sm:p-5 font-medium text-primary">144 × 144 mm</td>
+                <td className="p-4 sm:p-5 font-medium text-primary">144 × 144 mm</td>
+                <td className="p-4 sm:p-5 font-medium text-primary">288 × 288 mm</td>
               </tr>
             </tbody>
           </table>
@@ -475,7 +457,12 @@ export const PRSeriesDetail: FC = () => {
           </div>
 
           <div className="group p-5 bg-surface-container-lowest hover:bg-surface-container-low/50 border border-outline-variant/20 hover:border-secondary rounded-xs shadow-xs hover:shadow-lg hover:-translate-y-1 transition-all duration-300 cursor-default">
-            <span className="material-symbols-outlined text-secondary text-[24px] mb-2 group-hover:scale-115 transition-transform duration-300 inline-block">history_edu</span>
+            <div className="flex items-start justify-between gap-2 mb-2">
+              <span className="material-symbols-outlined text-secondary text-[24px] group-hover:scale-115 transition-transform duration-300 inline-block">history_edu</span>
+              <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 font-body text-[11px] font-bold uppercase tracking-wider">
+                Free
+              </span>
+            </div>
             <h3 className="font-display text-sm font-bold text-primary group-hover:text-secondary transition-colors mb-1">Historical Viewer</h3>
             <p className="font-body text-xs text-on-surface-variant leading-relaxed">
               View recorded trends, alarms and events, and export historical process data to CSV spreadsheets.

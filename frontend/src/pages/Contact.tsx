@@ -1,4 +1,4 @@
-import { FC, useState, useEffect } from 'react';
+import { FC, ReactNode, useState, useEffect } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import thetaControlsLogo from '../assets/images/companies/theta_controls_pvt_ltd.jpg';
 import thetaNetworkingLogo from '../assets/images/companies/theta_networking_solutions.jpg';
@@ -12,7 +12,7 @@ interface CompanyRouting {
   id: string;
   name: string;
   email: string;
-  address: string;
+  address: ReactNode;
   icon: string;
   logo: string;
   link?: string;
@@ -49,7 +49,11 @@ const THETA_COMPANIES: CompanyRouting[] = [
     id: 'theta-controls-systems',
     name: 'Theta Controls and Systems Private Limited',
     email: 'webleads@thetacosys.com',
-    address: '4TH Floor, Plot no 37, Devi House, CTS NO 1576, Shivaji Nagar, Pune, Maharashtra, 411005.',
+    address: (
+      <>
+        4<sup>th</sup> Floor, Devi House, Plot no 37, CTS NO 1576, Shivaji Nagar, Pune, Maharashtra, 411005.
+      </>
+    ),
     icon: 'precision_manufacturing',
     logo: thetaControlsSystemsLogo,
     link: '/industrial-automation',

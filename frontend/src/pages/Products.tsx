@@ -360,6 +360,7 @@ export const Products: FC = () => {
                             'Modular input and output expansion',
                             'Ethernet and USB connectivity',
                             'Alarm monitoring and data management functions',
+                            'FDA 21 CFR Part 11 compliant electronic records',
                           ].map((hl, i) => (
                             <div key={i} className="flex items-center gap-2 text-[11px] font-body text-on-surface-variant group-hover:text-primary transition-colors p-1 rounded-xs hover:!bg-secondary/10">
                               <span className="w-1.5 h-1.5 rounded-full bg-secondary shrink-0 group-hover:scale-125 transition-transform" />

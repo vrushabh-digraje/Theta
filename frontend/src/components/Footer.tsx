@@ -19,19 +19,13 @@ export const Footer: FC = () => {
 
             {/* Column 1: Brand & Priority Direct Contact (Cols 1 to 4) */}
             <div className="lg:col-span-4 flex flex-col pr-2">
-              <Link to="/" className="inline-block mb-4 select-none">
+              <Link to="/" className="inline-block mb-5 select-none">
                 <img
                   src={logoImg}
                   alt="Theta Controls Logo"
                   className="h-10 w-auto object-contain"
                 />
               </Link>
-
-              {/* Concise writeup with improved readability */}
-              <p className="font-body text-sm text-on-surface-variant leading-relaxed mb-5">
-                CRISIL-rated (MSME 2B), IIT-led engineering partner specializing in industrial automation,
-                defence electronics, and IoT networking systems since 1981.
-              </p>
 
               {/* Pune HQ Contact Details */}
               <div className="space-y-3 font-body text-sm text-on-surface-variant mb-6">
@@ -60,16 +54,6 @@ export const Footer: FC = () => {
                     info@thetacontrols.com
                   </a>
                 </div>
-              </div>
-
-              {/* Trust Badges */}
-              <div className="flex flex-wrap gap-2">
-                <span className="bg-surface-container-low text-secondary text-[11px] font-bold px-2.5 py-1 rounded-xs uppercase tracking-wider border border-outline-variant/20">
-                  CRISIL MSME 2B
-                </span>
-                <span className="bg-surface-container-low text-on-surface-variant text-[11px] font-bold px-2.5 py-1 rounded-xs uppercase tracking-wider border border-outline-variant/20">
-                  7,600 sq.ft Facility
-                </span>
               </div>
             </div>
 

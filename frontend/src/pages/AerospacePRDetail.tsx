@@ -343,7 +343,7 @@ export const AerospacePRDetail: FC = () => {
           The PR 2.0 high-precision input solution is available for the following models:
         </p>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {/* PR10 Compatible Card */}
           <div className="group p-6 bg-surface-container-lowest hover:bg-surface-container-low/40 border-2 border-outline-variant/25 hover:border-secondary rounded-xs shadow-xs hover:shadow-lg hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
             <div>
@@ -411,14 +411,6 @@ export const AerospacePRDetail: FC = () => {
               <span className="material-symbols-outlined text-[16px] group-hover:translate-x-1.5 transition-transform">arrow_forward</span>
             </Link>
           </div>
-        </div>
-
-        {/* Callout Notice Note */}
-        <div className="p-4 bg-gradient-to-b from-white to-[#e6ebf2] text-[#0b1c30] rounded-xs border border-[#cbd2de] border-l-4 border-l-secondary shadow-xs flex items-start gap-3">
-          <span className="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5">info</span>
-          <p className="font-body text-xs text-[#44474a] font-medium">
-            <strong className="text-[#0b1c30] font-bold">Important Note:</strong> AI306_6 is supported on PR10 and PR20 only. It is not offered as a standalone module.
-          </p>
         </div>
       </section>
 

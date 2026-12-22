@@ -1,15 +1,14 @@
 import type { FC } from 'react';
 import { Reveal, RevealGroup, RevealItem } from './Reveal';
 
-// 8 Official Technology Principals logos
+// 7 Official Technology Principals logos
 import hirschmannLogo from '../assets/images/principals/hirschmann.png';
 import beldenLogo from '../assets/images/principals/belden.png';
-import niLogo from '../assets/images/principals/ni.png';
 import brainchildLogo from '../assets/images/principals/brainchild.png';
 import jkLogo from '../assets/images/principals/jk.png';
-import autonicsLogo from '../assets/images/principals/autonics.png';
-import tibboLogo from '../assets/images/principals/tibbo.png';
 import dinoliteLogo from '../assets/images/principals/dinolite.png';
+import autonicsLogo from '../assets/images/principals/autonics.png';
+import niLogo from '../assets/images/principals/ni.png';
 
 interface PrincipalItem {
   id: string;
@@ -20,7 +19,6 @@ interface PrincipalItem {
 }
 
 const principals: PrincipalItem[] = [
-  // Row 1
   {
     id: 'hirschmann',
     name: 'Hirschmann – A Belden Brand',
@@ -36,26 +34,25 @@ const principals: PrincipalItem[] = [
     websiteDisplay: 'belden.com',
   },
   {
-    id: 'ni',
-    name: 'National Instruments (Silver Alliance Partner)',
-    logo: niLogo,
-    websiteUrl: 'https://www.ni.com/en.html',
-    websiteDisplay: 'ni.com',
-  },
-  {
     id: 'brainchild',
     name: 'BrainChild Electronic Co., Ltd.',
     logo: brainchildLogo,
     websiteUrl: 'https://www.brainchildtw.com/',
     websiteDisplay: 'brainchildtw.com',
   },
-  // Row 2
   {
     id: 'jk',
     name: 'JK Instruments',
     logo: jkLogo,
     websiteUrl: 'https://www.jaki.com.tw/en/',
     websiteDisplay: 'jaki.com.tw',
+  },
+  {
+    id: 'dinolite',
+    name: 'Dino-Lite Digital Microscope',
+    logo: dinoliteLogo,
+    websiteUrl: 'https://www.dino-lite.com/',
+    websiteDisplay: 'dino-lite.com',
   },
   {
     id: 'autonics',
@@ -65,25 +62,18 @@ const principals: PrincipalItem[] = [
     websiteDisplay: 'autonics.com',
   },
   {
-    id: 'tibbo',
-    name: 'Tibbo Technology',
-    logo: tibboLogo,
-    websiteUrl: 'https://tibbo.com/',
-    websiteDisplay: 'tibbo.com',
-  },
-  {
-    id: 'dinolite',
-    name: 'Dino-Lite Digital Microscope',
-    logo: dinoliteLogo,
-    websiteUrl: 'https://www.dino-lite.com/',
-    websiteDisplay: 'dino-lite.com',
+    id: 'ni',
+    name: 'National Instruments (Silver Alliance Partner)',
+    logo: niLogo,
+    websiteUrl: 'https://www.ni.com/en.html',
+    websiteDisplay: 'ni.com',
   },
 ];
 
 /**
- * Principals component displaying the 8 official technology principals.
+ * Principals component displaying the 7 official technology principals.
  * Section header styled to match the existing homepage sections (Group Companies, Industries, What We Do)
- * with a category tracker, bold H2, subtitle, and an interactive 4x2 logo card grid.
+ * with a category tracker, bold H2, subtitle, and a balanced centered logo card grid.
  */
 export const Partners: FC = () => {
   return (
@@ -109,10 +99,10 @@ export const Partners: FC = () => {
           </div>
         </Reveal>
 
-        {/* 4x2 Grid Layout with Staggered Entrance */}
-        <RevealGroup className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 md:gap-6 items-stretch">
+        {/* Balanced Centered Layout (4 on Row 1, 3 Centered on Row 2) */}
+        <RevealGroup className="flex flex-wrap justify-center gap-4 sm:gap-5 md:gap-6 items-stretch">
           {principals.map((item) => (
-            <RevealItem key={item.id} className="h-full">
+            <RevealItem key={item.id} className="w-full sm:w-[calc(50%-10px)] lg:w-[calc(25%-18px)]">
               <a
                 href={item.websiteUrl}
                 target="_blank"

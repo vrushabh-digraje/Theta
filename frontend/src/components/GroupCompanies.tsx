@@ -43,7 +43,7 @@ const companies: GroupCompanyItem[] = [
     id: 'theta-controls',
     badge: '01 / CONTROLS & DEFENCE',
     imageLabel: 'DEFENCE & IOT',
-    name: 'Theta Controls Private Limited',
+    name: 'Theta Controls Pvt Ltd',
     tagline: 'Industrial Electronics, Defence & IoT',
     description:
       'Ruggedized tactical motor drives, ROV defence subsystems, IoT telemetry gateways, and precision digital inspection solutions.',
@@ -55,14 +55,13 @@ const companies: GroupCompanyItem[] = [
     tags: ['ROV Systems', 'IoT Gateways', 'Digital Microscopes'],
     metrics: [
       { label: 'Core Focus', value: 'Defence & Embedded IoT', icon: 'shield' },
-      { label: 'Location', value: 'Pune, India', icon: 'location_on' },
     ],
   },
   {
     id: 'theta-networking',
     badge: '02 / NETWORKING',
     imageLabel: 'INDUSTRIAL NETWORKING',
-    name: 'Theta Networking Solutions Private Limited',
+    name: 'Theta Networking Solutions Pvt Ltd',
     tagline: 'Industrial Ethernet Switches & Cybersecurity',
     description:
       'High-availability Hirschmann & Belden industrial switches, cellular routers, firewalls, and mission-critical substation networking.',
@@ -74,17 +73,16 @@ const companies: GroupCompanyItem[] = [
     tags: ['Managed Switches', 'Substation Ethernet', 'VPN Firewalls'],
     metrics: [
       { label: 'Core Expertise', value: 'Industrial Networking', icon: 'lan' },
-      { label: 'Location', value: 'Pune, India', icon: 'location_on' },
     ],
   },
   {
     id: 'theta-controls-systems',
-    badge: 'INDUSTRIAL CONTROLS',
-    imageLabel: 'CONTROLS & INSTRUMENTATION',
-    name: 'Theta Controls & Systems',
-    tagline: 'Industrial Automation & Process Controls',
+    badge: '',
+    imageLabel: '',
+    name: 'Theta Controls & Systems Pvt Ltd',
+    tagline: 'Process Monitoring, Measurement & Control',
     description:
-      'Industrial recorders, power regulators, PID controllers, aerospace monitoring and software solutions.',
+      'End-to-end industrial automation and testing solutions built for demanding environments. Backed by an experienced engineering team for product selection, installation, and ongoing service support.',
     icon: 'domain',
     image: controlsImg,
     logo: thetaControlsSystemsLogo,
@@ -92,8 +90,7 @@ const companies: GroupCompanyItem[] = [
     link: '/industrial-automation',
     tags: ['Paperless Recorders', 'Power Regulators', 'PID Controllers', 'Aerospace', 'Software Solutions'],
     metrics: [
-      { label: 'CORE EXPERTISE', value: 'Instrumentation & Process Control', icon: 'precision_manufacturing' },
-      { label: 'LOCATION', value: 'Pune, India', icon: 'location_on' },
+      { label: 'CORE EXPERTISE', value: 'Application Engineering & Field Support', icon: 'support_agent' },
     ],
   },
   {
@@ -112,14 +109,13 @@ const companies: GroupCompanyItem[] = [
     tags: ['Process Instruments', 'Field Sensors', 'Panel Accessories'],
     metrics: [
       { label: 'Core Expertise', value: 'Process Instrumentation', icon: 'sensors' },
-      { label: 'Location', value: 'Pune, India', icon: 'location_on' },
     ],
   },
   {
     id: 'theta-measurement-control',
     badge: '05 / TEST & MEASUREMENT',
     imageLabel: 'TEST & AUTOMATION',
-    name: 'Theta Measurement and Control Solutions Private Limited',
+    name: 'Theta Measurement and Control Solutions Pvt Ltd',
     tagline: 'Turnkey Integration & Automated Test Equipment',
     description:
       'National Instruments Silver Alliance Partner delivering high-speed DAQ rigs, PXI instrumentation, and automated End-of-Line (EOL) testers.',
@@ -131,7 +127,6 @@ const companies: GroupCompanyItem[] = [
     tags: ['NI Silver Alliance', 'LabVIEW DAQ', 'EOL Testers'],
     metrics: [
       { label: 'Alliance', value: 'NI Silver Partner', icon: 'workspace_premium' },
-      { label: 'Location', value: 'Pune, India', icon: 'location_on' },
     ],
   },
 ];
@@ -182,17 +177,12 @@ export const GroupCompanies: FC = () => {
                     alt={company.name}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent pointer-events-none" />
-
-                  {/* Division Number Badge (Top-Left) */}
-                  <span className="absolute top-3 left-3 bg-primary/90 text-white backdrop-blur-xs text-[11px] font-bold font-body uppercase tracking-wider px-2.5 py-0.5 rounded-xs shadow-xs">
-                    {company.badge}
-                  </span>
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent pointer-events-none" />
 
                   {/* Brand Logo / Trust Badge (Top-Right) */}
                   <div className="absolute top-3 right-3 flex items-center">
                     {company.logo ? (
-                      <div className="bg-white p-[2px] rounded-xs shadow-xs flex items-center justify-center">
+                      <div className="rounded-xs overflow-hidden shadow-md flex items-center justify-center">
                         <img
                           src={company.logo}
                           alt={`${company.name} Logo`}
@@ -206,23 +196,11 @@ export const GroupCompanies: FC = () => {
                       </span>
                     )}
                   </div>
-
-                  {/* Bottom Bar on Image: Floating Icon Badge & Category Label */}
-                  <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between pointer-events-none">
-                    <div className="flex items-center gap-2">
-                      <div className="w-8 h-8 rounded-xs bg-secondary text-white flex items-center justify-center shadow-md border border-white/20 group-hover:bg-primary group-hover:scale-110 group-hover:rotate-3 transition-all duration-300 pointer-events-auto">
-                        <span className="material-symbols-outlined text-[18px]">{company.icon}</span>
-                      </div>
-                      <span className="font-body text-[11px] font-bold text-white/95 uppercase tracking-widest drop-shadow-sm truncate">
-                        {company.imageLabel}
-                      </span>
-                    </div>
-                  </div>
                 </div>
 
                 {/* Card Content Body */}
-                <div className="p-5 flex-grow flex flex-col justify-between">
-                  <div>
+                <div className="p-5 flex-grow flex flex-col justify-between w-full">
+                  <div className="w-full">
                     {/* Company Name */}
                     <h3 className="font-display text-base sm:text-lg font-bold text-primary group-hover:text-secondary transition-colors mb-1 leading-snug">
                       {company.name}
@@ -239,20 +217,20 @@ export const GroupCompanies: FC = () => {
                     </p>
 
                     {/* Key Capability Metric Chips */}
-                    <div className="grid grid-cols-2 gap-1.5 mb-3.5 pt-3 border-t border-outline-variant/15">
+                    <div className="w-full flex flex-col gap-2 mb-3.5 pt-3 border-t border-outline-variant/15">
                       {company.metrics.map((metric, idx) => (
                         <div
                           key={idx}
-                          className="bg-surface-container-low/70 border border-outline-variant/10 p-2 rounded-xs flex items-center gap-1.5"
+                          className="w-full bg-surface-container-low/70 border border-outline-variant/10 p-2.5 rounded-xs flex items-center gap-2"
                         >
-                          <span className="material-symbols-outlined text-secondary text-[15px] shrink-0">
+                          <span className="material-symbols-outlined text-secondary text-[17px] shrink-0">
                             {metric.icon}
                           </span>
-                          <div className="overflow-hidden min-w-0">
+                          <div className="min-w-0 flex-1">
                             <span className="font-body text-[10px] text-outline uppercase tracking-wider block">
                               {metric.label}
                             </span>
-                            <span className="font-body text-xs font-bold text-primary truncate block">
+                            <span className="font-body text-xs font-bold text-primary leading-snug block">
                               {metric.value}
                             </span>
                           </div>
