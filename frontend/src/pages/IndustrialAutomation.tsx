@@ -133,8 +133,8 @@ export const IndustrialAutomation: FC = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             {/* Hero Copy & Primary CTAs */}
             <div className="lg:col-span-6 space-y-5">
-              <h1 className="font-display text-3xl sm:text-5xl lg:text-[54px] font-bold tracking-tight leading-[1.08]">
-                Theta Controls &amp; Systems
+              <h1 className="font-display text-3xl sm:text-5xl lg:text-[54px] font-bold tracking-tight leading-[1.12]">
+                Theta Controls &amp; Systems Pvt Ltd
               </h1>
 
               <p className="font-display text-lg sm:text-2xl text-white font-semibold leading-snug">
@@ -202,23 +202,13 @@ export const IndustrialAutomation: FC = () => {
               to={item.link}
               className="w-full md:w-[calc(50%-16px)] group bg-surface-container-lowest border border-outline-variant/25 hover:border-secondary rounded-xs shadow-xs hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col justify-between"
             >
-              <div
-                className="h-64 sm:h-72 overflow-hidden relative shrink-0"
-                style={{
-                  background: 'radial-gradient(ellipse at center, #dfebf5 0%, #cfe2f0 58%, #c6dceb 100%)',
-                }}
-              >
+              <div className="h-64 sm:h-72 overflow-hidden bg-[#cde0ec] relative shrink-0">
                 <img
                   src={item.image}
                   alt={item.imageAlt}
-                  className={`w-full h-full object-contain group-hover:scale-105 transition-transform duration-500 ${
+                  className={`w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 ${
                     item.imageClassName || ''
                   }`}
-                  style={{
-                    maskImage: 'linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%)',
-                    WebkitMaskImage:
-                      'linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%)',
-                  }}
                 />
                 <div className="absolute top-3 left-3 bg-primary/90 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-2xs backdrop-blur-xs">
                   {item.number}

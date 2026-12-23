@@ -69,7 +69,7 @@ export const StatsBar: FC = () => {
                   <span className="font-body text-[11px] font-semibold text-secondary uppercase tracking-wider mt-0.5">
                     {item.label}
                   </span>
-                  <span className="font-body text-[11px] text-on-surface-variant/80 truncate mt-0.5 hidden sm:block">
+                  <span className="font-body text-[11px] text-on-surface-variant/80 leading-snug mt-0.5 hidden sm:block">
                     {item.detail}
                   </span>
                 </div>

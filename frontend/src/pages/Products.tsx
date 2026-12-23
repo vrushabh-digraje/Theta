@@ -303,8 +303,8 @@ export const Products: FC = () => {
                     <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent group-hover:from-black/90 transition-colors" />
                     
                     {/* Brand Logo (Left Side) */}
-                    <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-xs px-3 py-2 rounded-xs border border-white/40 shadow-sm flex items-center group-hover:shadow-md transition-shadow">
-                      <img src={brainchildLogo} alt="BrainChild" className="h-6 object-contain" />
+                    <div className="absolute top-4 left-4 flex items-center">
+                      <img src={brainchildLogo} alt="BrainChild" className="h-10 object-contain mix-blend-multiply" />
                     </div>
 
                     {/* Feature Badge (Right Side) */}
@@ -362,9 +362,9 @@ export const Products: FC = () => {
                             'Alarm monitoring and data management functions',
                             'FDA 21 CFR Part 11 compliant electronic records',
                           ].map((hl, i) => (
-                            <div key={i} className="flex items-center gap-2 text-[11px] font-body text-on-surface-variant group-hover:text-primary transition-colors p-1 rounded-xs hover:!bg-secondary/10">
-                              <span className="w-1.5 h-1.5 rounded-full bg-secondary shrink-0 group-hover:scale-125 transition-transform" />
-                              <span className="line-clamp-1">{hl}</span>
+                            <div key={i} className="flex items-start gap-2 text-[11px] font-body text-on-surface-variant group-hover:text-primary transition-colors p-1 rounded-xs hover:!bg-secondary/10">
+                              <span className="w-1.5 h-1.5 rounded-full bg-secondary shrink-0 mt-1.5 group-hover:scale-125 transition-transform" />
+                              <span className="leading-snug">{hl}</span>
                             </div>
                           ))}
                         </div>
@@ -403,8 +403,8 @@ export const Products: FC = () => {
                     <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent group-hover:from-black/90 transition-colors" />
                     
                     {/* Brand Logo (Left Side) */}
-                    <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-xs p-1.5 px-2.5 rounded-xs border border-white/40 shadow-sm flex items-center group-hover:shadow-md transition-shadow">
-                      <img src={thetaLogoCard} alt="THETA Controls" className="h-6 object-contain rounded-2xs" />
+                    <div className="absolute top-4 left-4 flex items-center">
+                      <img src={thetaLogoCard} alt="THETA Controls" className="h-10 object-contain rounded-xs shadow-sm" />
                     </div>
 
                     {/* Feature Badge (Right Side) */}
@@ -461,9 +461,9 @@ export const Products: FC = () => {
                             'Customisable visualisation: graphs, gauges & HTML5 pages',
                             'Keyboard and mouse operation supported',
                           ].map((hl, i) => (
-                            <div key={i} className="flex items-center gap-2 text-[11px] font-body text-on-surface-variant group-hover:text-primary transition-colors p-1 rounded-xs hover:!bg-secondary/10">
-                              <span className="w-1.5 h-1.5 rounded-full bg-secondary shrink-0 group-hover:scale-125 transition-transform" />
-                              <span className="line-clamp-1">{hl}</span>
+                            <div key={i} className="flex items-start gap-2 text-[11px] font-body text-on-surface-variant group-hover:text-primary transition-colors p-1 rounded-xs hover:!bg-secondary/10">
+                              <span className="w-1.5 h-1.5 rounded-full bg-secondary shrink-0 mt-1.5 group-hover:scale-125 transition-transform" />
+                              <span className="leading-snug">{hl}</span>
                             </div>
                           ))}
                         </div>
@@ -502,8 +502,8 @@ export const Products: FC = () => {
                     <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent group-hover:from-black/90 transition-colors" />
                     
                     {/* Brand Logo (Left Side) */}
-                    <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-xs px-3 py-2 rounded-xs border border-white/40 shadow-sm flex items-center group-hover:shadow-md transition-shadow">
-                      <img src={brainchildLogo} alt="BrainChild" className="h-6 object-contain" />
+                    <div className="absolute top-4 left-4 flex items-center">
+                      <img src={brainchildLogo} alt="BrainChild" className="h-10 object-contain mix-blend-multiply" />
                     </div>
 
                     {/* Feature Badge (Right Side) */}
@@ -560,9 +560,9 @@ export const Products: FC = () => {
                             'FDA 21 CFR Part 11 compliant electronic records',
                             'Available on PR10 & PR20 platform models',
                           ].map((hl, i) => (
-                            <div key={i} className="flex items-center gap-2 text-[11px] font-body text-on-surface-variant group-hover:text-primary transition-colors p-1 rounded-xs hover:!bg-secondary/10">
-                              <span className="w-1.5 h-1.5 rounded-full bg-secondary shrink-0 group-hover:scale-125 transition-transform" />
-                              <span className="line-clamp-1">{hl}</span>
+                            <div key={i} className="flex items-start gap-2 text-[11px] font-body text-on-surface-variant group-hover:text-primary transition-colors p-1 rounded-xs hover:!bg-secondary/10">
+                              <span className="w-1.5 h-1.5 rounded-full bg-secondary shrink-0 mt-1.5 group-hover:scale-125 transition-transform" />
+                              <span className="leading-snug">{hl}</span>
                             </div>
                           ))}
                         </div>
@@ -773,7 +773,7 @@ export const Products: FC = () => {
                           <div className="w-8 h-8 rounded-xs bg-secondary text-white flex items-center justify-center shadow-xs">
                             <span className="material-symbols-outlined text-[18px]">{product.icon}</span>
                           </div>
-                          <span className="text-white/95 font-body text-xs font-bold drop-shadow-sm truncate">
+                          <span className="text-white/95 font-body text-xs font-bold drop-shadow-sm leading-snug">
                             {product.name}
                           </span>
                         </div>
@@ -827,15 +827,15 @@ export const Products: FC = () => {
                                 />
                               </div>
                               <div className="min-w-0 flex-1">
-                                <div className="flex items-center gap-1">
-                                  <span className="material-symbols-outlined text-secondary text-[12px] shrink-0">
+                                <div className="flex items-start gap-1">
+                                  <span className="material-symbols-outlined text-secondary text-[12px] shrink-0 mt-0.5">
                                     {sub.icon || 'arrow_right'}
                                   </span>
-                                  <span className="text-[10px] font-bold text-primary group-hover/mini:text-secondary truncate block">
+                                  <span className="text-[10px] font-bold text-primary group-hover/mini:text-secondary leading-snug block">
                                     {sub.name}
                                   </span>
                                 </div>
-                                <span className="text-[9px] text-secondary font-semibold uppercase tracking-wider truncate block">
+                                <span className="text-[9px] text-secondary font-semibold uppercase tracking-wider leading-snug block">
                                   {sub.badge}
                                 </span>
                               </div>
@@ -949,7 +949,7 @@ export const Products: FC = () => {
                           <div className="w-7 h-7 rounded-xs bg-primary text-white flex items-center justify-center shadow-xs">
                             <span className="material-symbols-outlined text-[16px]">{sub.icon || 'category'}</span>
                           </div>
-                          <span className="text-white font-body text-xs font-bold drop-shadow-sm truncate">
+                          <span className="text-white font-body text-xs font-bold drop-shadow-sm leading-snug">
                             {sub.name}
                           </span>
                         </div>

@@ -356,15 +356,15 @@ export const Solutions: FC = () => {
                               />
                             </div>
                             <div className="min-w-0 flex-1">
-                              <div className="flex items-center gap-1">
-                                <span className="material-symbols-outlined text-secondary text-[12px] shrink-0">
+                              <div className="flex items-start gap-1">
+                                <span className="material-symbols-outlined text-secondary text-[12px] shrink-0 mt-0.5">
                                   {sub.icon || 'check_circle'}
                                 </span>
-                                <span className="font-body text-xs font-bold text-primary group-hover/mini:text-secondary transition-colors block leading-tight truncate">
+                                <span className="font-body text-xs font-bold text-primary group-hover/mini:text-secondary transition-colors block leading-tight">
                                   {sub.name}
                                 </span>
                               </div>
-                              <span className="text-[9px] text-secondary font-semibold uppercase tracking-wider truncate block mt-0.5">
+                              <span className="text-[9px] text-secondary font-semibold uppercase tracking-wider leading-snug block mt-0.5">
                                 {sub.badge}
                               </span>
                             </div>

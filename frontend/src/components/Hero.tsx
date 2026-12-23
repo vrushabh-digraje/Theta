@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Reveal } from './Reveal';
 
-import whoImg from '../assets/images/WHO_WE_ARE.jpg';
+import whoImg from '../assets/images/theta_team.jpg';
 import ds1Img from '../assets/images/hero_DS1.jpg';
 import inet1Img from '../assets/images/hero_INet1.jpg';
 import iotImg from '../assets/images/hero_IoT1.jpg';
@@ -74,7 +74,7 @@ export const Hero: React.FC = () => {
               {/* Main Hero Title (SEO Optimized H1) */}
               <h1 className="font-display text-[24px] sm:text-[34px] lg:text-[40px] text-primary leading-[1.1] tracking-tighter mb-4 sm:mb-6 font-semibold select-none">
                 Industrial Automation, Networking &<br className="hidden lg:inline" />
-                Control Solutions Provider in Pune<br className="hidden sm:inline" /> | <span className="text-secondary">THETA CONTROLS</span>
+                Control Solutions Provider in Pune<br className="hidden sm:inline" /> | <span className="text-secondary">THETA GROUP</span>
               </h1>
 
               {/* Description Block */}
@@ -110,14 +110,14 @@ export const Hero: React.FC = () => {
       <div id="who-we-are" className="max-w-[1440px] mx-auto px-frame-margin mt-16 sm:mt-24 pt-4 pb-16 sm:pb-20 grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-12 items-center">
         
         {/* Left Side: Visual Image representation (cols 1 to 6) */}
-        <Reveal className="md:col-span-6 relative premium-frame overflow-hidden bg-surface-container-low select-none">
-          <img 
-            src={whoImg} 
-            alt="Theta Controls Who We Are Visual" 
-            className="w-full h-auto block select-none hover:scale-102 transition-transform duration-700 ease-out"
-          />
-          {/* Inner border frame overlay */}
-          <div className="absolute inset-0 border-[12px] border-surface-container-lowest pointer-events-none"></div>
+        <Reveal className="md:col-span-6 relative premium-frame p-3 bg-surface-container-lowest border border-outline-variant/20 shadow-sm overflow-hidden select-none">
+          <div className="overflow-hidden">
+            <img 
+              src={whoImg} 
+              alt="Theta Group Team" 
+              className="w-full h-auto block select-none hover:scale-102 transition-transform duration-700 ease-out"
+            />
+          </div>
         </Reveal>
 
         {/* Right Side: Corporate answer copy (cols 7 to 12) */}

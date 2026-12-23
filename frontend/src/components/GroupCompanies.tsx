@@ -106,7 +106,7 @@ const companies: GroupCompanyItem[] = [
     link: '/industrial-automation',
     tags: ['Paperless Recorders', 'Power Regulators', 'PID Controllers', 'Aerospace', 'Testing Solutions'],
     metrics: [
-      { label: 'CORE EXPERTISE', value: 'Application Engineering & Field Support', icon: 'support_agent' },
+      { label: 'CORE EXPERTISE', value: 'Application Engineering & Field Support', icon: 'engineering' },
     ],
   },
   {
@@ -226,7 +226,7 @@ export const GroupCompanies: FC = () => {
                         <img
                           src={company.logo}
                           alt={`${company.name} Logo`}
-                          className="max-h-7 max-w-[155px] w-auto h-auto object-contain block"
+                          className="max-h-10 max-w-[200px] w-auto h-auto object-contain block"
                         />
                       </div>
                     ) : (
@@ -247,7 +247,7 @@ export const GroupCompanies: FC = () => {
                     </h3>
 
                     {/* Sub-tagline */}
-                    <p className="font-body text-xs font-semibold text-secondary mb-2.5 tracking-wide line-clamp-1">
+                    <p className="font-body text-xs font-semibold text-secondary mb-2.5 tracking-wide leading-snug">
                       {company.tagline}
                     </p>
 
@@ -300,12 +300,12 @@ export const GroupCompanies: FC = () => {
                           {company.partnerLogos.map((partner) => (
                             <div
                               key={partner.name}
-                              className="bg-white border border-outline-variant/20 rounded-xs px-2.5 py-1.5 h-8 flex items-center justify-center shadow-2xs"
+                              className="bg-white border border-outline-variant/20 rounded-xs px-4 py-1.5 h-12 flex items-center justify-center shadow-2xs"
                             >
                               <img
                                 src={partner.src}
                                 alt={partner.name}
-                                className="max-h-5 max-w-[92px] w-auto object-contain"
+                                className="max-h-9 max-w-[148px] w-auto object-contain"
                               />
                             </div>
                           ))}

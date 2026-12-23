@@ -118,8 +118,8 @@ export const THPLRSeriesDetail: FC = () => {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
 
                   {/* Brand Logo (Left Side) */}
-                  <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-xs p-1.5 px-3 rounded-xs border border-white/40 shadow-sm flex items-center">
-                    <img src={thetaLogo} alt="THETA Controls" className="h-7 object-contain rounded-2xs" />
+                  <div className="absolute top-4 left-4 flex items-center">
+                    <img src={thetaLogo} alt="THETA Controls" className="h-11 object-contain rounded-xs shadow-sm" />
                   </div>
 
                   {/* Feature Badge (Right Side) */}
@@ -347,65 +347,65 @@ export const THPLRSeriesDetail: FC = () => {
                 </th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-slate-300 text-primary">
+            <tbody className="divide-y divide-slate-300 text-on-surface-variant">
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Display</td>
-                <td className="p-4 sm:p-5 font-medium text-primary">3.5-inch TFT colour touchscreen</td>
-                <td className="p-4 sm:p-5 font-medium text-primary">5.7-inch TFT colour touchscreen</td>
+                <td className="p-4 sm:p-5 font-normal text-on-surface-variant">3.5-inch TFT colour touchscreen</td>
+                <td className="p-4 sm:p-5 font-normal text-on-surface-variant">5.7-inch TFT colour touchscreen</td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Resolution</td>
-                <td colSpan={2} className="p-4 sm:p-5 font-medium text-primary text-center">
+                <td colSpan={2} className="p-4 sm:p-5 font-normal text-on-surface-variant text-center">
                   320 × 240 pixels
                 </td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Universal Measurement Inputs</td>
-                <td className="p-4 sm:p-5 font-medium text-primary">Up to 12</td>
-                <td className="p-4 sm:p-5 font-medium text-primary">Up to 18</td>
+                <td className="p-4 sm:p-5 font-normal text-on-surface-variant">Up to 12</td>
+                <td className="p-4 sm:p-5 font-normal text-on-surface-variant">Up to 18</td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Analogue Inputs</td>
-                <td className="p-4 sm:p-5 font-medium text-primary">Up to 48</td>
-                <td className="p-4 sm:p-5 font-medium text-primary">Up to 72</td>
+                <td className="p-4 sm:p-5 font-normal text-on-surface-variant">Up to 48</td>
+                <td className="p-4 sm:p-5 font-normal text-on-surface-variant">Up to 72</td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Digital Inputs</td>
-                <td className="p-4 sm:p-5 font-medium text-primary">Up to 49</td>
-                <td className="p-4 sm:p-5 font-medium text-primary">Up to 73</td>
+                <td className="p-4 sm:p-5 font-normal text-on-surface-variant">Up to 49</td>
+                <td className="p-4 sm:p-5 font-normal text-on-surface-variant">Up to 73</td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Virtual Channels</td>
-                <td className="p-4 sm:p-5 font-medium text-primary">Up to 60</td>
-                <td className="p-4 sm:p-5 font-medium text-primary">Up to 90</td>
+                <td className="p-4 sm:p-5 font-normal text-on-surface-variant">Up to 60</td>
+                <td className="p-4 sm:p-5 font-normal text-on-surface-variant">Up to 90</td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Data Memory</td>
-                <td colSpan={2} className="p-4 sm:p-5 font-medium text-primary text-center">
+                <td colSpan={2} className="p-4 sm:p-5 font-normal text-on-surface-variant text-center">
                   4 GB internal memory
                 </td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Communication Interface</td>
-                <td colSpan={2} className="p-4 sm:p-5 font-medium text-primary text-center">
+                <td colSpan={2} className="p-4 sm:p-5 font-normal text-on-surface-variant text-center">
                   2 × RS-485, 1 × RS-485/232, 2 × USB Host, 1 × Ethernet
                 </td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Recording Interval</td>
-                <td colSpan={2} className="p-4 sm:p-5 font-medium text-primary text-center">
+                <td colSpan={2} className="p-4 sm:p-5 font-normal text-on-surface-variant text-center">
                   0.1 seconds to 24 hours (Configurable)
                 </td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Device Dimensions</td>
-                <td className="p-4 sm:p-5 font-medium text-primary">96 × 96 × 100 mm</td>
-                <td className="p-4 sm:p-5 font-medium text-primary">144 × 144 × 100 mm</td>
+                <td className="p-4 sm:p-5 font-normal text-on-surface-variant">96 × 96 × 100 mm</td>
+                <td className="p-4 sm:p-5 font-normal text-on-surface-variant">144 × 144 × 100 mm</td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Panel Cut-Out</td>
-                <td className="p-4 sm:p-5 font-medium text-primary">90.5 × 90.5 mm</td>
-                <td className="p-4 sm:p-5 font-medium text-primary">137 × 137 mm</td>
+                <td className="p-4 sm:p-5 font-normal text-on-surface-variant">90.5 × 90.5 mm</td>
+                <td className="p-4 sm:p-5 font-normal text-on-surface-variant">137 × 137 mm</td>
               </tr>
             </tbody>
           </table>

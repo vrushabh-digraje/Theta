@@ -118,8 +118,8 @@ export const PRSeriesDetail: FC = () => {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
                   
                   {/* Principal Partner Logo Badge (Left Side) */}
-                  <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-xs px-3.5 py-2 rounded-xs border border-white/40 shadow-sm flex items-center gap-2">
-                    <img src={brainchildLogo} alt="BrainChild" className="h-7 object-contain" />
+                  <div className="absolute top-4 left-4 flex items-center">
+                    <img src={brainchildLogo} alt="BrainChild" className="h-11 object-contain mix-blend-multiply" />
                   </div>
 
                   {/* Feature Badge (Right Side) */}
@@ -366,66 +366,66 @@ export const PRSeriesDetail: FC = () => {
                 </th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-slate-300 text-primary">
+            <tbody className="divide-y divide-slate-300 text-on-surface-variant">
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Display</td>
-                <td className="p-4 sm:p-5 font-medium text-primary">4.3-inch TFT</td>
-                <td className="p-4 sm:p-5 font-medium text-primary">5.6-inch TFT</td>
-                <td className="p-4 sm:p-5 font-medium text-primary">12.1-inch TFT</td>
+                <td className="p-4 sm:p-5 font-normal text-on-surface-variant">4.3-inch TFT</td>
+                <td className="p-4 sm:p-5 font-normal text-on-surface-variant">5.6-inch TFT</td>
+                <td className="p-4 sm:p-5 font-normal text-on-surface-variant">12.1-inch TFT</td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Display Resolution</td>
-                <td className="p-4 sm:p-5 font-medium text-primary">640 × 480</td>
-                <td className="p-4 sm:p-5 font-medium text-primary">640 × 480</td>
-                <td className="p-4 sm:p-5 font-medium text-primary">1024 × 768</td>
+                <td className="p-4 sm:p-5 font-normal text-on-surface-variant">640 × 480</td>
+                <td className="p-4 sm:p-5 font-normal text-on-surface-variant">640 × 480</td>
+                <td className="p-4 sm:p-5 font-normal text-on-surface-variant">1024 × 768</td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Analog Input Channels</td>
-                <td className="p-4 sm:p-5 font-medium text-primary">Up to 6</td>
-                <td className="p-4 sm:p-5 font-medium text-primary">Up to 24</td>
-                <td className="p-4 sm:p-5 font-medium text-primary">Up to 48</td>
+                <td className="p-4 sm:p-5 font-normal text-on-surface-variant">Up to 6</td>
+                <td className="p-4 sm:p-5 font-normal text-on-surface-variant">Up to 24</td>
+                <td className="p-4 sm:p-5 font-normal text-on-surface-variant">Up to 48</td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Input Types</td>
-                <td colSpan={3} className="p-4 sm:p-5 font-medium text-primary text-center">
+                <td colSpan={3} className="p-4 sm:p-5 font-normal text-on-surface-variant text-center">
                   Universal: Thermocouples (TC), RTDs (Pt100), Current (mA), Voltage (V), Millivolt (mV)
                 </td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Fastest Recording Interval</td>
-                <td colSpan={3} className="p-4 sm:p-5 font-medium text-primary text-center">
+                <td colSpan={3} className="p-4 sm:p-5 font-normal text-on-surface-variant text-center">
                   100 ms per dot
                 </td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Internal Flash Memory</td>
-                <td colSpan={3} className="p-4 sm:p-5 font-medium text-primary text-center">
+                <td colSpan={3} className="p-4 sm:p-5 font-normal text-on-surface-variant text-center">
                   256 MB onboard flash
                 </td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Ethernet</td>
-                <td colSpan={3} className="p-4 sm:p-5 font-medium text-primary text-center">
+                <td colSpan={3} className="p-4 sm:p-5 font-normal text-on-surface-variant text-center">
                   Yes (Standard Modbus TCP & Web access)
                 </td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">USB Connectivity</td>
-                <td colSpan={3} className="p-4 sm:p-5 font-medium text-primary text-center">
+                <td colSpan={3} className="p-4 sm:p-5 font-normal text-on-surface-variant text-center">
                   2 Host ports (Data dump & firmware updates)
                 </td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Front Protection</td>
-                <td colSpan={3} className="p-4 sm:p-5 font-medium text-primary text-center">
+                <td colSpan={3} className="p-4 sm:p-5 font-normal text-on-surface-variant text-center">
                   IP65 water and dust tight front fascia
                 </td>
               </tr>
               <tr className="hover:bg-secondary/5 transition-colors cursor-pointer group divide-x divide-slate-300">
                 <td className="p-4 sm:p-5 font-semibold text-primary group-hover:text-secondary transition-colors">Panel Mounting (Cut-out)</td>
-                <td className="p-4 sm:p-5 font-medium text-primary">144 × 144 mm</td>
-                <td className="p-4 sm:p-5 font-medium text-primary">144 × 144 mm</td>
-                <td className="p-4 sm:p-5 font-medium text-primary">288 × 288 mm</td>
+                <td className="p-4 sm:p-5 font-normal text-on-surface-variant">144 × 144 mm</td>
+                <td className="p-4 sm:p-5 font-normal text-on-surface-variant">144 × 144 mm</td>
+                <td className="p-4 sm:p-5 font-normal text-on-surface-variant">288 × 288 mm</td>
               </tr>
             </tbody>
           </table>

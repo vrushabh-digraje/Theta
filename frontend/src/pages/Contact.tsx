@@ -220,7 +220,7 @@ export const Contact: FC = () => {
               <span className="font-body text-[11px] font-bold text-outline uppercase tracking-wider block mb-1">
                 EMAIL US
               </span>
-              <h3 className="font-display text-xl sm:text-2xl font-bold text-primary group-hover:text-secondary transition-colors mb-2 truncate">
+              <h3 className="font-display text-xl sm:text-2xl font-bold text-primary group-hover:text-secondary transition-colors mb-2 break-all">
                 info@thetacontrols.com
               </h3>
               <p className="font-body text-xs sm:text-sm text-on-surface-variant leading-relaxed">
@@ -447,15 +447,15 @@ export const Contact: FC = () => {
                   href="https://maps.app.goo.gl/1DfGK2ze3hKxDLUu5"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="absolute bottom-3 left-3 right-3 sm:right-auto sm:max-w-xs bg-white/95 backdrop-blur-xs border border-outline-variant/30 rounded-xs px-3 py-2 shadow-md flex items-center justify-between gap-3 hover:border-secondary transition-colors group"
+                  className="absolute bottom-3 left-3 right-3 sm:right-auto sm:max-w-md bg-white/95 backdrop-blur-xs border border-outline-variant/30 rounded-xs px-3 py-2 shadow-md flex items-center justify-between gap-3 hover:border-secondary transition-colors group"
                 >
                   <div className="flex items-start gap-2 min-w-0">
                     <span className="material-symbols-outlined text-red-600 text-[20px] shrink-0 mt-0.5">location_on</span>
                     <div className="min-w-0">
-                      <div className="font-display text-xs font-bold text-primary group-hover:text-secondary truncate">
+                      <div className="font-display text-xs font-bold text-primary group-hover:text-secondary leading-snug">
                         THETA Controls (Unit 1)
                       </div>
-                      <div className="font-body text-[10px] text-on-surface-variant truncate">
+                      <div className="font-body text-[10px] text-on-surface-variant leading-snug">
                         Electronic Estate, Pune-Satara Rd, 411009
                       </div>
                     </div>
@@ -540,7 +540,7 @@ export const Contact: FC = () => {
                     <a
                       href={`mailto:${comp.email}`}
                       onClick={(e) => handleSmartEmailClick(comp.email, e)}
-                      className="hover:underline cursor-pointer truncate"
+                      className="hover:underline cursor-pointer break-all"
                     >
                       {comp.email}
                     </a>

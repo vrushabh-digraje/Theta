@@ -114,8 +114,8 @@ export const AerospacePRDetail: FC = () => {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent" />
 
                   {/* Principal Partner Logo Badge (Left Side) */}
-                  <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-xs px-3.5 py-2 rounded-xs border border-white/40 shadow-sm flex items-center gap-2">
-                    <img src={brainchildLogo} alt="BrainChild" className="h-7 object-contain" />
+                  <div className="absolute top-4 left-4 flex items-center">
+                    <img src={brainchildLogo} alt="BrainChild" className="h-11 object-contain mix-blend-multiply" />
                   </div>
 
                   {/* Feature Badge (Right Side) */}

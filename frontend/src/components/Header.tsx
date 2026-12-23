@@ -209,7 +209,7 @@ export const Header: FC = () => {
                         <span className="material-symbols-outlined text-[15px] text-secondary/70 group-hover:text-secondary shrink-0">
                           {item.icon}
                         </span>
-                        <span className="truncate">{item.name}</span>
+                        <span className="leading-snug">{item.name}</span>
                       </Link>
                     ))}
                   </div>
@@ -226,7 +226,7 @@ export const Header: FC = () => {
                         <span className="material-symbols-outlined text-[15px] text-secondary/70 group-hover:text-secondary shrink-0">
                           {item.icon}
                         </span>
-                        <span className="truncate">{item.name}</span>
+                        <span className="leading-snug">{item.name}</span>
                       </Link>
                     ))}
 
@@ -302,7 +302,7 @@ export const Header: FC = () => {
                                   {item.icon}
                                 </span>
                                 <div className="min-w-0">
-                                  <span className="font-body text-xs font-bold text-primary group-hover:text-secondary transition-colors block truncate">
+                                  <span className="font-body text-xs font-bold text-primary group-hover:text-secondary transition-colors block leading-snug">
                                     {item.name}
                                   </span>
                                   <span className="font-body text-[10px] text-outline block">
@@ -385,7 +385,7 @@ export const Header: FC = () => {
                       <span className="font-body text-xs font-bold text-primary group-hover:text-secondary transition-colors block leading-snug">
                         {company.name}
                       </span>
-                      <span className="font-body text-[10px] text-on-surface-variant/80 block line-clamp-1">
+                      <span className="font-body text-[10px] text-on-surface-variant/80 block leading-snug">
                         {company.tagline}
                       </span>
                     </div>
