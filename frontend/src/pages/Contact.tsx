@@ -59,15 +59,6 @@ const THETA_COMPANIES: CompanyRouting[] = [
     link: '/industrial-automation',
   },
   {
-    id: 'kontrelek-instruments',
-    name: 'Kontrelek Instruments',
-    email: 'webleads@kontrelek.com',
-    address: 'Unit 44, Electronic Estate, Pune - Satara Road, Pune - 411009, Maharashtra, India.',
-    icon: 'speed',
-    logo: kontrelekLogo,
-    link: '/products',
-  },
-  {
     id: 'theta-measurement-control',
     name: 'Theta Measurement and Control Solutions Private Limited',
     email: 'Sales@tmcs.in',
@@ -75,6 +66,15 @@ const THETA_COMPANIES: CompanyRouting[] = [
     icon: 'analytics',
     logo: tmcsLogo,
     link: '/solutions',
+  },
+  {
+    id: 'kontrelek-instruments',
+    name: 'Kontrelek Instruments',
+    email: 'webleads@kontrelek.com',
+    address: 'Unit 44, Electronic Estate, Pune - Satara Road, Pune - 411009, Maharashtra, India.',
+    icon: 'speed',
+    logo: kontrelekLogo,
+    link: '/products',
   },
 ];
 

@@ -50,16 +50,16 @@ const groupCompanies = [
     icon: 'domain',
   },
   {
+    name: 'Theta Measurement & Control Solutions Pvt Ltd',
+    tagline: 'NI Alliance Partner, ATE & DAQ Systems',
+    link: '/system-integration',
+    icon: 'precision_manufacturing',
+  },
+  {
     name: 'Kontrelek Instruments',
     tagline: 'Precision Instrumentation & Monitoring',
     link: '/products',
     icon: 'speed',
-  },
-  {
-    name: 'Theta Measurement and Control Solutions Pvt Ltd',
-    tagline: 'NI Alliance Partner, ATE & DAQ Systems',
-    link: '/system-integration',
-    icon: 'precision_manufacturing',
   },
 ];
 

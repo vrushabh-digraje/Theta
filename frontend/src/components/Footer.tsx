@@ -125,13 +125,13 @@ export const Footer: FC = () => {
                   </Link>
                 </li>
                 <li>
-                  <Link to="/products" className="hover:text-secondary transition-colors block text-sm leading-snug">
-                    Kontrelek Instruments
+                  <Link to="/system-integration" className="hover:text-secondary transition-colors block text-sm leading-snug">
+                    Theta Measurement &amp; Control Solutions Pvt Ltd
                   </Link>
                 </li>
                 <li>
-                  <Link to="/system-integration" className="hover:text-secondary transition-colors block text-sm leading-snug">
-                    Theta Measurement and Control Solutions Pvt Ltd
+                  <Link to="/products" className="hover:text-secondary transition-colors block text-sm leading-snug">
+                    Kontrelek Instruments
                   </Link>
                 </li>
               </ul>

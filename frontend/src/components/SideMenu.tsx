@@ -363,20 +363,20 @@ export const SideMenu: React.FC = () => {
                 Theta Controls and Systems Pvt Ltd
               </Link>
               <Link 
+                to="/system-integration" 
+                onClick={handleCloseMenu}
+                className="group flex items-center gap-3 text-on-surface-variant/80 font-body text-[11px] font-semibold tracking-widest uppercase hover:text-secondary transition-colors"
+              >
+                <span className="material-symbols-outlined text-[16px] text-on-surface-variant/60 group-hover:text-secondary shrink-0">precision_manufacturing</span>
+                Theta Measurement &amp; Control Solutions Pvt Ltd
+              </Link>
+              <Link 
                 to="/products" 
                 onClick={handleCloseMenu}
                 className="group flex items-center gap-3 text-on-surface-variant/80 font-body text-[11px] font-semibold tracking-widest uppercase hover:text-secondary transition-colors"
               >
                 <span className="material-symbols-outlined text-[16px] text-on-surface-variant/60 group-hover:text-secondary shrink-0">speed</span>
                 Kontrelek Instruments
-              </Link>
-              <Link 
-                to="/system-integration" 
-                onClick={handleCloseMenu}
-                className="group flex items-center gap-3 text-on-surface-variant/80 font-body text-[11px] font-semibold tracking-widest uppercase hover:text-secondary transition-colors"
-              >
-                <span className="material-symbols-outlined text-[16px] text-on-surface-variant/60 group-hover:text-secondary shrink-0">precision_manufacturing</span>
-                Theta Measurement and Control Solutions Pvt Ltd
               </Link>
             </div>
           </div>

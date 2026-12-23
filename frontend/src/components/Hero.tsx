@@ -74,29 +74,29 @@ export const Hero: React.FC = () => {
               {/* Main Hero Title (SEO Optimized H1) */}
               <h1 className="font-display text-[24px] sm:text-[34px] lg:text-[40px] text-primary leading-[1.1] tracking-tighter mb-4 sm:mb-6 font-semibold select-none">
                 Industrial Automation, Networking &<br className="hidden lg:inline" />
-                Control Solutions Provider in Pune<br className="hidden sm:inline" /> | <span className="text-secondary">THETA Controls</span>
+                Control Solutions Provider in Pune<br className="hidden sm:inline" /> | <span className="text-secondary">THETA CONTROLS</span>
               </h1>
 
               {/* Description Block */}
               <p className="font-body text-xs sm:text-sm lg:text-base text-on-surface-variant leading-relaxed select-none mb-6 sm:mb-8">
-                Theta Controls is an IIT-graduate-led, CRISIL-rated (MSME 2B) engineering firm specializing 
-                in communication, monitoring, and control solutions. We deliver resilient architectures 
-                engineered for zero-downtime reliability.
+                Theta Group brings you a Range of Products and Services related to Industrial Test,
+                Measurement, Control and Networking. We offer Reliable and State-of-the-Art Equipment
+                and Solutions, together with excellent After-Sales Support.
               </p>
 
               {/* Action Buttons with Interactive Hover scale, shadow, and color transition */}
               <div className="flex flex-wrap gap-4 select-none">
-                <a 
-                  href="#what-we-do"
+                <Link 
+                  to="/products"
                   className="bg-primary text-on-primary font-body text-[10px] sm:text-xs font-semibold px-6 sm:px-8 py-3.5 sm:py-4 tracking-widest hover:bg-secondary hover:text-on-secondary hover:scale-[1.03] active:scale-[0.97] transition-all duration-300 shadow-xs hover:shadow-md uppercase cursor-pointer text-center"
                 >
-                  EXPLORE SOLUTIONS
-                </a>
+                  EXPLORE PRODUCTS
+                </Link>
                 <Link 
-                  to="/contact"
+                  to="/solutions"
                   className="border border-primary text-primary font-body text-[10px] sm:text-xs font-semibold px-6 sm:px-8 py-3.5 sm:py-4 tracking-widest hover:bg-primary hover:text-on-primary hover:scale-[1.03] active:scale-[0.97] transition-all duration-300 shadow-xs hover:shadow-md uppercase cursor-pointer text-center"
                 >
-                  TALK TO SALES
+                  EXPLORE SERVICES
                 </Link>
               </div>
 
@@ -128,13 +128,18 @@ export const Hero: React.FC = () => {
           </h2>
           
           {/* Verified SEO Copy Text from final draft with clean justified alignment */}
-          <p className="font-body text-sm sm:text-base text-on-surface-variant leading-relaxed select-none text-justify">
-            THETA Controls is a Pune-based industrial automation and networking company 
-            established in 1981, specializing in process control instruments, PC-based system 
-            integration, industrial networking, and defence electronics. Led by an IIT graduate and a 75-
-            member engineering team, THETA designs, manufactures, and integrates control solutions 
-            for oil & gas, chemical, manufacturing, defence, and smart city projects.
-          </p>
+          <div className="space-y-4 font-body text-sm sm:text-base text-on-surface-variant leading-relaxed select-none text-justify">
+            <p>
+              Theta Group is now over 40 years young, and brings you a Range of Products and Services
+              related to Industrial Test, Measurement, Control and Networking. We offer Reliable and
+              State-of-the-Art Equipment and Solutions, together with excellent After-Sales Support.
+            </p>
+            <p>
+              What started with Theta Controls, as a 4 persons unit, is now over 150 heads, mostly
+              engineers, and we operate out of 5 companies, each offering a select range of products
+              and services. All companies are based in Pune.
+            </p>
+          </div>
         </Reveal>
 
       </div>

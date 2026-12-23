@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { Reveal, RevealGroup, RevealItem } from './Reveal';
 
 // Division Imagery matching each unit's engineering field
-import controlsImg from '../assets/images/hero_PAut1.jpg';
+import controlsImg from '../assets/images/tcspl/tcspl_banner.png';
 import defenceImg from '../assets/images/hero_DS1.jpg';
 import networkingImg from '../assets/images/hero_INet1.jpg';
 import iotImg from '../assets/images/hero_IoT1.jpg';
@@ -16,10 +16,19 @@ import thetaControlsSystemsLogo from '../assets/images/companies/theta_controls_
 import kontrelekLogo from '../assets/images/companies/kontrelek_instruments.jpg';
 import tmcsLogo from '../assets/images/companies/tmcs_logo.jpg';
 
+// Principal Logos for Partner Brands Badge Experiment (Card 2)
+import hirschmannLogo from '../assets/images/principals/hirschmann.png';
+import beldenLogo from '../assets/images/principals/belden.png';
+
 interface MetricItem {
   label: string;
   value: string;
   icon: string;
+}
+
+interface PartnerLogoItem {
+  name: string;
+  src: string;
 }
 
 interface GroupCompanyItem {
@@ -31,10 +40,12 @@ interface GroupCompanyItem {
   description: string;
   icon: string;
   image: string;
+  imageContain?: boolean;
   logo?: string;
   logoText?: string;
   link: string;
   tags: string[];
+  partnerLogos?: PartnerLogoItem[];
   metrics: MetricItem[];
 }
 
@@ -44,17 +55,17 @@ const companies: GroupCompanyItem[] = [
     badge: '01 / CONTROLS & DEFENCE',
     imageLabel: 'DEFENCE & IOT',
     name: 'Theta Controls Pvt Ltd',
-    tagline: 'Industrial Electronics, Defence & IoT',
+    tagline: 'Industrial & Defence Electronics, IoT',
     description:
-      'Ruggedized tactical motor drives, ROV defence subsystems, IoT telemetry gateways, and precision digital inspection solutions.',
+      'Design and Manufacturing a range of Embedded and Power Electronics products, for Defence as well as Industry. We are ToT partners of ROV-Daksh. We also offer custom IoT solutions.',
     icon: 'settings_suggest',
     image: defenceImg,
     logo: thetaControlsLogo,
     logoText: 'Est. 1981',
     link: '/defence-systems',
-    tags: ['ROV Systems', 'IoT Gateways', 'Digital Microscopes'],
+    tags: ['Defence', 'ROV systems', 'IoT solutions'],
     metrics: [
-      { label: 'Core Focus', value: 'Defence & Embedded IoT', icon: 'shield' },
+      { label: 'CORE EXPERTISE', value: 'Embedded and Power Electronics', icon: 'shield' },
     ],
   },
   {
@@ -62,17 +73,21 @@ const companies: GroupCompanyItem[] = [
     badge: '02 / NETWORKING',
     imageLabel: 'INDUSTRIAL NETWORKING',
     name: 'Theta Networking Solutions Pvt Ltd',
-    tagline: 'Industrial Ethernet Switches & Cybersecurity',
+    tagline: 'Industrial Networking Solutions',
     description:
-      'High-availability Hirschmann & Belden industrial switches, cellular routers, firewalls, and mission-critical substation networking.',
+      'Complete Solutions for High-Availability Hirschmann and Belden L2-L3 Switches, Cellular Routers, Firewalls, for mission Critical Networks.',
     icon: 'hub',
     image: networkingImg,
     logo: thetaNetworkingLogo,
     logoText: 'Belden & Hirschmann',
     link: '/industrial-networking',
-    tags: ['Managed Switches', 'Substation Ethernet', 'VPN Firewalls'],
+    tags: ['DIN Rail', 'Rack Mount', 'Substation', 'IP67'],
+    partnerLogos: [
+      { name: 'Hirschmann', src: hirschmannLogo },
+      { name: 'Belden', src: beldenLogo },
+    ],
     metrics: [
-      { label: 'Core Expertise', value: 'Industrial Networking', icon: 'lan' },
+      { label: 'CORE EXPERTISE', value: 'Industrial Networking', icon: 'lan' },
     ],
   },
   {
@@ -85,48 +100,49 @@ const companies: GroupCompanyItem[] = [
       'End-to-end industrial automation and testing solutions built for demanding environments. Backed by an experienced engineering team for product selection, installation, and ongoing service support.',
     icon: 'domain',
     image: controlsImg,
+    imageContain: true,
     logo: thetaControlsSystemsLogo,
     logoText: 'THETA Company Logo',
     link: '/industrial-automation',
-    tags: ['Paperless Recorders', 'Power Regulators', 'PID Controllers', 'Aerospace', 'Software Solutions'],
+    tags: ['Paperless Recorders', 'Power Regulators', 'PID Controllers', 'Aerospace', 'Testing Solutions'],
     metrics: [
       { label: 'CORE EXPERTISE', value: 'Application Engineering & Field Support', icon: 'support_agent' },
     ],
   },
   {
-    id: 'kontrelek-instruments',
-    badge: '04 / INSTRUMENTATION',
-    imageLabel: 'PROCESS INSTRUMENTS',
-    name: 'Kontrelek Instruments',
-    tagline: 'Precision Instrumentation & Field Monitoring',
-    description:
-      'High-reliability industrial process instrumentation, field sensors, and control panel accessories engineered for continuous plant operation.',
-    icon: 'speed',
-    image: iotImg,
-    logo: kontrelekLogo,
-    logoText: 'Kontrelek Instruments',
-    link: '/products',
-    tags: ['Process Instruments', 'Field Sensors', 'Panel Accessories'],
-    metrics: [
-      { label: 'Core Expertise', value: 'Process Instrumentation', icon: 'sensors' },
-    ],
-  },
-  {
     id: 'theta-measurement-control',
-    badge: '05 / TEST & MEASUREMENT',
+    badge: '04 / TEST & MEASUREMENT',
     imageLabel: 'TEST & AUTOMATION',
-    name: 'Theta Measurement and Control Solutions Pvt Ltd',
-    tagline: 'Turnkey Integration & Automated Test Equipment',
+    name: 'Theta Measurement & Control Solutions Pvt Ltd',
+    tagline: 'Turnkey Integration and Automatic Test Equipment',
     description:
-      'National Instruments Silver Alliance Partner delivering high-speed DAQ rigs, PXI instrumentation, and automated End-of-Line (EOL) testers.',
+      'National Instruments Silver Alliance Partner, delivering Automated Test Equipment (End of line Testers), High speed DAQ, and custom solutions.',
     icon: 'precision_manufacturing',
     image: testImg,
     logo: tmcsLogo,
     logoText: 'NI Silver Alliance Partner',
     link: '/system-integration',
-    tags: ['NI Silver Alliance', 'LabVIEW DAQ', 'EOL Testers'],
+    tags: ['ATE / EOL testers', 'High Speed DAQ', 'LabView'],
     metrics: [
-      { label: 'Alliance', value: 'NI Silver Partner', icon: 'workspace_premium' },
+      { label: 'CORE EXPERTISE', value: 'High speed Instrumentation and Control', icon: 'workspace_premium' },
+    ],
+  },
+  {
+    id: 'kontrelek-instruments',
+    badge: '05 / INSTRUMENTATION',
+    imageLabel: 'PROCESS INSTRUMENTS',
+    name: 'Kontrelek Instruments',
+    tagline: 'Precision Instrumentation & Field Monitoring',
+    description:
+      'Highly versatile Portable Digital Microscopes, with a wide range of resolution, lighting, and working distance.',
+    icon: 'speed',
+    image: iotImg,
+    logo: kontrelekLogo,
+    logoText: 'Kontrelek Instruments',
+    link: '/products',
+    tags: ['Microscopes', 'Mounting accessories', 'Software'],
+    metrics: [
+      { label: 'CORE EXPERTISE', value: 'Vision', icon: 'sensors' },
     ],
   },
 ];
@@ -170,14 +186,38 @@ export const GroupCompanies: FC = () => {
                 to={company.link}
                 className="flex flex-col w-full h-full bg-surface-container-lowest border border-outline-variant/20 hover:border-secondary rounded-xs overflow-hidden shadow-xs hover:shadow-xl transition-all duration-300 hover:-translate-y-1.5 group cursor-pointer text-left decoration-none"
               >
-                {/* Card Media Header: Related Image Banner + Logo Badge + Division Badge */}
-                <div className="relative h-44 w-full overflow-hidden bg-surface-container-low shrink-0">
+                {/* Card Media Header: Related Image Banner + Logo Badge */}
+                <div
+                  className="relative h-44 w-full overflow-hidden bg-surface-container-low shrink-0"
+                  style={
+                    company.imageContain
+                      ? {
+                          background:
+                            'radial-gradient(ellipse at center, #dfebf5 0%, #cfe2f0 58%, #c6dceb 100%)',
+                        }
+                      : undefined
+                  }
+                >
                   <img
                     src={company.image}
                     alt={company.name}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
+                    className={`w-full h-full group-hover:scale-105 transition-transform duration-500 ease-out ${
+                      company.imageContain ? 'object-contain' : 'object-cover'
+                    }`}
+                    style={
+                      company.imageContain
+                        ? {
+                            maskImage:
+                              'linear-gradient(to right, transparent 0%, black 7%, black 93%, transparent 100%)',
+                            WebkitMaskImage:
+                              'linear-gradient(to right, transparent 0%, black 7%, black 93%, transparent 100%)',
+                          }
+                        : undefined
+                    }
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent pointer-events-none" />
+                  {!company.imageContain && (
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent pointer-events-none" />
+                  )}
 
                   {/* Brand Logo / Trust Badge (Top-Right) */}
                   <div className="absolute top-3 right-3 flex items-center">
@@ -249,6 +289,29 @@ export const GroupCompanies: FC = () => {
                         </span>
                       ))}
                     </div>
+
+                    {/* Small Partner Company Logos (Currently enabled on Theta Networking Solutions card) */}
+                    {company.partnerLogos && company.partnerLogos.length > 0 && (
+                      <div className="mb-4 pt-3 border-t border-outline-variant/15">
+                        <span className="font-body text-[10px] text-outline uppercase tracking-wider block mb-2">
+                          Partner Brands
+                        </span>
+                        <div className="flex flex-wrap items-center gap-2.5">
+                          {company.partnerLogos.map((partner) => (
+                            <div
+                              key={partner.name}
+                              className="bg-white border border-outline-variant/20 rounded-xs px-2.5 py-1.5 h-8 flex items-center justify-center shadow-2xs"
+                            >
+                              <img
+                                src={partner.src}
+                                alt={partner.name}
+                                className="max-h-5 max-w-[92px] w-auto object-contain"
+                              />
+                            </div>
+                          ))}
+                        </div>
+                      </div>
+                    )}
                   </div>
 
                   {/* Bottom Action Link with Arrow */}
