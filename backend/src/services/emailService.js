@@ -25,7 +25,7 @@ export const sendInquiryEmails = async (inquiry) => {
 
     // 1. Email to Company Desk
     const deskMailOptions = {
-      from: `"THETA Controls Web Portal" <${process.env.SMTP_USER || 'noreply@thetacontrols.com'}>`,
+      from: `"Theta Group" <${process.env.SMTP_USER || 'noreply@thetacontrols.com'}>`,
       to: inquiry.targetEmail,
       cc: 'info@thetacontrols.com',
       replyTo: inquiry.email,
@@ -122,10 +122,10 @@ export const sendApplicationEmails = async (application, file) => {
 
     // 1. Email to HR
     const hrMailOptions = {
-      from: `"THETA Careers Portal" <${process.env.SMTP_USER || 'noreply@thetacontrols.com'}>`,
+      from: `"Theta Group Careers" <${process.env.SMTP_USER || 'noreply@thetacontrols.com'}>`,
       to: 'careers@thetacontrols.com',
       replyTo: application.email,
-      subject: `[Job Application] [${application.jobTitle}] - ${application.fullName}`,
+      subject: `[${application.jobTitle === 'General Application' ? 'General Query' : application.jobTitle}] - ${application.fullName}`,
       attachments,
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 650px; margin: auto; border: 1px solid #e0e0e0; border-radius: 6px; overflow: hidden;">

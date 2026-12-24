@@ -2,7 +2,7 @@ import { FC, useState, useEffect } from 'react';
 import labHeroImg from '../assets/images/hero_split_electronics.jpg';
 import plantImg1 from '../assets/images/hero_PAut1.jpg';
 import plantImg2 from '../assets/images/hero_DS1.jpg';
-import teamImg from '../assets/images/WHO_WE_ARE.jpg';
+import teamImg from '../assets/images/theta_team.jpg';
 import { handleSmartEmailClick } from '../utils/email';
 
 interface JobOpening {
@@ -297,33 +297,33 @@ export const Careers: FC = () => {
           <div className="inline-flex items-center gap-2 bg-secondary/20 border border-secondary/40 px-3.5 py-1 rounded-full mb-4 backdrop-blur-xs">
             <span className="material-symbols-outlined text-secondary text-[16px]">work</span>
             <span className="font-body text-[11px] font-bold text-secondary uppercase tracking-widest">
-              Careers & Opportunities
+              CAREERS AT THETA GROUP
             </span>
           </div>
 
           <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight max-w-4xl mx-auto mb-4 leading-tight">
-            Build Cutting-Edge Instrumentation & Automation Systems
+            Where Real-World Engineering Stories Begin
           </h1>
 
           <p className="font-body text-sm sm:text-base text-white/80 max-w-2xl mx-auto mb-10 leading-relaxed">
-            Join a 75+ member engineering team delivering mission-critical industrial automation, defense controllers, and precision recorders across India and global markets.
+            What started 30+ years ago with power electronics is now a 100+ strong team across 5 companies—solving real challenges in automation, defense, networking, and test systems.
           </p>
 
           {/* 3 Stats Counters */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-2xl mx-auto">
             <div className="p-4 sm:p-5 bg-white/5 hover:bg-white/10 backdrop-blur-md rounded-xs border border-white/15 transition-all">
               <div className="font-display text-3xl sm:text-4xl font-bold text-white mb-0.5">30+</div>
-              <div className="font-body text-xs text-white/70 uppercase tracking-wider">Years of Innovation</div>
+              <div className="font-body text-xs text-white/70 uppercase tracking-wider">YEARS OF INNOVATION</div>
             </div>
 
             <div className="p-4 sm:p-5 bg-white/5 hover:bg-white/10 backdrop-blur-md rounded-xs border border-white/15 transition-all">
               <div className="font-display text-3xl sm:text-4xl font-bold text-white mb-0.5">500+</div>
-              <div className="font-body text-xs text-white/70 uppercase tracking-wider">Turnkey Projects</div>
+              <div className="font-body text-xs text-white/70 uppercase tracking-wider">SYSTEMS IN THE FIELD</div>
             </div>
 
             <div className="p-4 sm:p-5 bg-white/5 hover:bg-white/10 backdrop-blur-md rounded-xs border border-white/15 transition-all">
               <div className="font-display text-3xl sm:text-4xl font-bold text-white mb-0.5">5</div>
-              <div className="font-body text-xs text-white/70 uppercase tracking-wider">Group Companies</div>
+              <div className="font-body text-xs text-white/70 uppercase tracking-wider">SPECIALIZED GROUP COMPANIES</div>
             </div>
           </div>
         </div>
@@ -333,10 +333,10 @@ export const Careers: FC = () => {
       <section className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-frame-margin py-16 sm:py-20 border-b border-outline-variant/15">
         <div className="text-center max-w-2xl mx-auto mb-12">
           <h2 className="font-display text-2xl sm:text-3xl font-bold text-primary mb-2">
-            Why Build Your Career at THETA
+            Grow With People Who Love Building
           </h2>
           <p className="font-body text-xs sm:text-sm text-on-surface-variant leading-relaxed">
-            Collaborate directly with senior instrumentation leaders in an engineering-led environment designed for mastery and tangible industrial impact.
+            We’ve always seen ourselves as problem-solvers first, not just suppliers. At THETA Group, you’ll work side by side with mentors who’ve spent decades turning tricky ideas into systems that last.
           </p>
         </div>
 
@@ -347,10 +347,10 @@ export const Careers: FC = () => {
                 <span className="material-symbols-outlined text-[26px]">memory</span>
               </div>
               <h3 className="font-display text-base sm:text-lg font-bold text-primary group-hover:text-secondary transition-colors mb-2">
-                Siemens & NI Hardware Rigs
+                Five Domains, One Engineering Hub
               </h3>
               <p className="font-body text-xs text-on-surface-variant leading-relaxed">
-                Work hands-on with LabVIEW PXI, Siemens S7-1500, SCADA, and embedded ARM architectures.
+                Explore process automation, industrial networking, defense electronics, NI LabVIEW ATE rigs, and optical inspection systems—all in one ecosystem.
               </p>
             </div>
           </div>
@@ -361,7 +361,7 @@ export const Careers: FC = () => {
                 <span className="material-symbols-outlined text-[26px]">rocket_launch</span>
               </div>
               <h3 className="font-display text-base sm:text-lg font-bold text-primary group-hover:text-secondary transition-colors mb-2">
-                Defense & High-Rel Projects
+                Defense &amp; Mission-Critical Systems
               </h3>
               <p className="font-body text-xs text-on-surface-variant leading-relaxed">
                 Build mission-critical control subsystems for DRDO, robotic manipulators, and aerospace test beds.
@@ -405,10 +405,10 @@ export const Careers: FC = () => {
           
           <div className="text-center max-w-2xl mx-auto mb-12">
             <h2 className="font-display text-2xl sm:text-3xl font-bold text-primary mb-2">
-              Current Open Opportunities
+              Write Your Next Chapter With Us
             </h2>
             <p className="font-body text-xs sm:text-sm text-on-surface-variant leading-relaxed">
-              Explore open engineering roles at our Pune facilities. Click on any job card for complete role specifications or to apply directly.
+              Our teams work out of Pune across five specialized companies. Pick a role that sparks your curiosity to see what you’ll build—and how you’ll grow.
             </p>
           </div>
 
@@ -443,7 +443,7 @@ export const Careers: FC = () => {
                   </div>
 
                   {/* Short Description */}
-                  <p className="font-body text-xs text-on-surface-variant leading-relaxed mb-4 line-clamp-3">
+                  <p className="font-body text-xs text-on-surface-variant leading-relaxed mb-4">
                     {job.shortDescription}
                   </p>
 
@@ -483,47 +483,55 @@ export const Careers: FC = () => {
             ))}
           </div>
 
-          {/* Direct HR & Recruitment Desk (Single dedicated email position on Careers page) */}
-          <div className="mt-12 p-5 sm:p-6 bg-surface-container-lowest border border-outline-variant/20 rounded-xs shadow-xs max-w-2xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
-            <div className="flex items-center gap-3.5">
-              <div className="w-11 h-11 rounded-xs bg-primary/10 text-primary flex items-center justify-center shrink-0">
-                <span className="material-symbols-outlined text-[24px]">mail</span>
-              </div>
-              <div>
-                <h4 className="font-display text-sm sm:text-base font-bold text-primary">
-                  Direct HR & Careers Desk
-                </h4>
-                <p className="font-body text-xs text-on-surface-variant">
-                  For direct applications or recruitment inquiries, email our team:
-                </p>
-              </div>
-            </div>
-            <a
-              href="mailto:careers@thetacontrols.com"
-              onClick={(e) => handleSmartEmailClick('careers@thetacontrols.com', e)}
-              className="font-mono text-xs sm:text-sm font-bold text-secondary hover:underline px-4 py-2.5 bg-surface-container-low hover:bg-secondary/10 border border-outline-variant/30 rounded-xs shrink-0 transition-colors cursor-pointer flex items-center gap-2"
+          {/* Open Application & HR Desk */}
+          <div className="mt-12 p-7 sm:p-9 bg-gradient-to-b from-white to-[#e6ebf2] text-[#0b1c30] border border-[#cbd2de] rounded-xs shadow-md max-w-3xl mx-auto text-center">
+            <span className="font-body text-[11px] font-bold text-secondary uppercase tracking-widest block mb-2">
+              OPEN APPLICATION &amp; HR DESK
+            </span>
+            <h3 className="font-display text-xl sm:text-2xl font-bold text-[#0b1c30] mb-3">
+              Don’t See Your Role Yet—or Just Want to Say Hi?
+            </h3>
+            <p className="font-body text-xs sm:text-sm text-[#44474a] leading-relaxed max-w-2xl mx-auto mb-6">
+              Some of our favorite teammates reached out before a role even existed. Tell us what you love building, and we’ll see where you fit across our 5 THETA Group companies.
+            </p>
+
+            <button
+              type="button"
+              onClick={() => handleOpenApplyModal()}
+              className="inline-flex items-center justify-center gap-2 px-7 py-3 bg-secondary hover:bg-primary text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs transition-colors shadow-xs cursor-pointer"
             >
-              <span>careers@thetacontrols.com</span>
-              <span className="material-symbols-outlined text-[16px]">open_in_new</span>
-            </a>
+              <span>SHARE YOUR RESUME</span>
+              <span className="material-symbols-outlined text-[16px]">arrow_forward</span>
+            </button>
+
+            <p className="font-body text-xs text-[#44474a] mt-4">
+              Prefer email? Write directly to{' '}
+              <a
+                href="mailto:careers@thetacontrols.com"
+                onClick={(e) => handleSmartEmailClick('careers@thetacontrols.com', e)}
+                className="font-mono font-bold text-secondary hover:underline cursor-pointer"
+              >
+                careers@thetacontrols.com
+              </a>
+            </p>
           </div>
 
         </div>
       </section>
 
-      {/* 4. LIFE AT THETA & TALENT COMMUNITY */}
+      {/* 4. LIFE AT THETA GROUP */}
       <section className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-frame-margin py-16 sm:py-20">
         <div className="text-center max-w-2xl mx-auto mb-10">
           <h2 className="font-display text-2xl sm:text-3xl font-bold text-primary mb-2">
-            Life at THETA Controls
+            Life at THETA Group
           </h2>
           <p className="font-body text-xs sm:text-sm text-on-surface-variant leading-relaxed">
-            A collaborative workspace where engineering rigor meets continuous innovation and team camaraderie.
+            Over 100 engineers and problem-solvers working side by side—sharing workbench breakthroughs, field stories, and everyday wins.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
-          <div className="overflow-hidden rounded-xs bg-surface-container-low border border-outline-variant/20 aspect-4/3 sm:aspect-auto">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-5xl mx-auto items-stretch">
+          <div className="overflow-hidden rounded-xs bg-surface-container-low border border-outline-variant/20 aspect-4/3">
             <img
               src={plantImg1}
               alt="Automation Engineering Floor"
@@ -531,7 +539,7 @@ export const Careers: FC = () => {
             />
           </div>
 
-          <div className="overflow-hidden rounded-xs bg-surface-container-low border border-outline-variant/20 aspect-4/3 sm:aspect-auto">
+          <div className="overflow-hidden rounded-xs bg-surface-container-low border border-outline-variant/20 aspect-4/3">
             <img
               src={teamImg}
               alt="THETA Team & Leadership"
@@ -539,35 +547,12 @@ export const Careers: FC = () => {
             />
           </div>
 
-          <div className="overflow-hidden rounded-xs bg-surface-container-low border border-outline-variant/20 aspect-4/3 sm:aspect-auto">
+          <div className="overflow-hidden rounded-xs bg-surface-container-low border border-outline-variant/20 aspect-4/3">
             <img
               src={plantImg2}
               alt="Defence Electronics Assembly"
               className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
             />
-          </div>
-
-          {/* Open Resume Card */}
-          <div className="p-6 bg-gradient-to-br from-primary to-[#001f3f] text-white rounded-xs flex flex-col justify-between shadow-lg">
-            <div>
-              <span className="text-secondary text-[11px] font-bold uppercase tracking-widest block mb-2">
-                General Application
-              </span>
-              <h3 className="font-display text-xl font-bold mb-2">
-                Don’t See a Specific Fit?
-              </h3>
-              <p className="font-body text-xs text-white/80 leading-relaxed mb-6">
-                We are always seeking exceptional engineers and instrumentation specialists. Submit your resume to our talent pool.
-              </p>
-            </div>
-
-            <button
-              type="button"
-              onClick={() => handleOpenApplyModal()}
-              className="w-full py-2.5 bg-secondary hover:bg-white hover:text-primary text-white font-body text-xs font-bold uppercase tracking-wider rounded-xs transition-colors text-center shadow-xs cursor-pointer"
-            >
-              Submit Resume
-            </button>
           </div>
         </div>
       </section>

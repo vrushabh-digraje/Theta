@@ -508,11 +508,11 @@ export const Contact: FC = () => {
             </span>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+          <div className="flex flex-wrap justify-center gap-5 sm:gap-6">
             {THETA_COMPANIES.filter((c) => c.id !== 'i-dont-know').map((comp) => (
               <div
                 key={comp.id}
-                className="p-5 sm:p-6 bg-surface-container-low border border-outline-variant/25 hover:border-secondary hover:shadow-md rounded-xs flex flex-col justify-between gap-4 transition-all duration-200 min-h-[270px]"
+                className="w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] p-5 sm:p-6 bg-surface-container-low border border-outline-variant/25 hover:border-secondary hover:shadow-md rounded-xs flex flex-col justify-between gap-4 transition-all duration-200 min-h-[270px]"
               >
                 <div>
                   {/* Company Logo Container */}
@@ -559,55 +559,6 @@ export const Contact: FC = () => {
                 </div>
               </div>
             ))}
-
-            {/* 6th Card: Theta Group Central Desk */}
-            <div className="p-5 sm:p-6 bg-primary/5 border border-primary/25 hover:border-primary/50 hover:shadow-md rounded-xs flex flex-col justify-between gap-4 transition-all duration-200 min-h-[270px]">
-              <div>
-                {/* Group Logo Container */}
-                <div className="w-full h-24 bg-white border border-primary/20 rounded-xs p-3 mb-4 flex items-center justify-center shadow-2xs">
-                  <img
-                    src={thetaGroupLogo}
-                    alt="Theta Group Logo"
-                    className="max-h-full max-w-full object-contain"
-                  />
-                </div>
-
-                <h4 className="font-display text-sm sm:text-base font-bold text-primary leading-snug mb-1">
-                  Theta Group
-                </h4>
-                <p className="text-[11px] text-outline mb-2.5">
-                  Common email address &amp; general inquiries
-                </p>
-
-                <div className="text-xs text-on-surface-variant flex items-start gap-2 leading-relaxed">
-                  <span className="material-symbols-outlined text-[16px] text-primary shrink-0 mt-0.5">location_on</span>
-                  <span>Unit 1, Electronic Estate, Pune - Satara Road, Pune - 411009, Maharashtra, India.</span>
-                </div>
-              </div>
-
-              <div className="pt-3 border-t border-primary/15 flex items-center justify-between gap-2">
-                <div className="text-xs font-mono font-bold text-secondary flex items-center gap-1.5 min-w-0">
-                  <span className="material-symbols-outlined text-[16px] shrink-0">mail</span>
-                  <a
-                    href="mailto:info@thetacontrols.com"
-                    onClick={(e) => handleSmartEmailClick('info@thetacontrols.com', e)}
-                    className="hover:underline cursor-pointer truncate"
-                  >
-                    info@thetacontrols.com
-                  </a>
-                </div>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setFormData((prev) => ({ ...prev, selectedCompany: 'I Don’t Know' }));
-                    window.scrollTo({ top: 0, behavior: 'smooth' });
-                  }}
-                  className="text-[11px] text-primary hover:text-secondary font-bold uppercase tracking-wider cursor-pointer shrink-0"
-                >
-                  Select &uarr;
-                </button>
-              </div>
-            </div>
           </div>
         </div>
 
